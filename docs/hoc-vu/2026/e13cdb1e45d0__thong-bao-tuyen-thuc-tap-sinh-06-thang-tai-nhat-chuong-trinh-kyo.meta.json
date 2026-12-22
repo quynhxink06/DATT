@@ -1,0 +1,29 @@
+{
+  "doc_id": "e13cdb1e45d0",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1A4Uq-oGYxtVId__HnwCgirUtE-rNyhvN",
+  "target_url": "https://drive.google.com/file/d/1A4Uq-oGYxtVId__HnwCgirUtE-rNyhvN/view?usp=share_link",
+  "target_title": "Legacy embedded document",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-tuyen-thuc-tap-sinh-06-thang-tai-nhat-chuong-trinh-kyodai-jtb-dot-11",
+  "source_title": "THÔNG BÁO TUYỂN THỰC TẬP SINH 06 THÁNG TẠI NHẬT, CHƯƠNG TRÌNH KYODAI-JTB - ĐỢT 11 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-tuyen-thuc-tap-sinh-06-thang-tai-nhat-chuong-trinh-kyodai-jtb-dot-11",
+      "source_title": "THÔNG BÁO TUYỂN THỰC TẬP SINH 06 THÁNG TẠI NHẬT, CHƯƠNG TRÌNH KYODAI-JTB - ĐỢT 11 - Thang Long University"
+    }
+  ],
+  "link_type": "document",
+  "topic": "học vụ",
+  "topic_slug": "hoc-vu",
+  "year": "2026",
+  "discovered_at": "2026-12-09T21:58:44+07:00",
+  "docx_path": "docs/hoc-vu/2026/e13cdb1e45d0__thong-bao-tuyen-thuc-tap-sinh-06-thang-tai-nhat-chuong-trinh-kyo.docx",
+  "meta_path": "docs/hoc-vu/2026/e13cdb1e45d0__thong-bao-tuyen-thuc-tap-sinh-06-thang-tai-nhat-chuong-trinh-kyo.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1A4Uq-oGYxtVId__HnwCgirUtE-rNyhvN",
+  "final_url": "https://drive.usercontent.google.com/download?id=1A4Uq-oGYxtVId__HnwCgirUtE-rNyhvN&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T08:52:29+07:00",
+  "status": "ok",
+  "extraction_method": "pypdf_text",
+  "error": ""
+}

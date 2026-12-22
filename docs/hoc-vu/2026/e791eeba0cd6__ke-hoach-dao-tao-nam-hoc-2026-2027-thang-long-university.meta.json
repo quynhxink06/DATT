@@ -1,0 +1,29 @@
+{
+  "doc_id": "e791eeba0cd6",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1OkYI0H__0tmOFHaMvZVrsMJAu7G--zb3",
+  "target_url": "https://drive.google.com/file/d/1OkYI0H__0tmOFHaMvZVrsMJAu7G--zb3/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/ke-hoach-dao-tao-nam-hoc-2026-2027",
+  "source_title": "KẾ HOẠCH ĐÀO TẠO NĂM HỌC 2026 - 2027 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/ke-hoach-dao-tao-nam-hoc-2026-2027",
+      "source_title": "KẾ HOẠCH ĐÀO TẠO NĂM HỌC 2026 - 2027 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "hoc-vu",
+  "year": "2026",
+  "discovered_at": "2026-12-08T23:45:00+07:00",
+  "docx_path": "docs/hoc-vu/2026/e791eeba0cd6__ke-hoach-dao-tao-nam-hoc-2026-2027-thang-long-university.docx",
+  "meta_path": "docs/hoc-vu/2026/e791eeba0cd6__ke-hoach-dao-tao-nam-hoc-2026-2027-thang-long-university.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1OkYI0H__0tmOFHaMvZVrsMJAu7G--zb3",
+  "final_url": "https://drive.usercontent.google.com/download?id=1OkYI0H__0tmOFHaMvZVrsMJAu7G--zb3&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-09T21:46:08+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pdf2docx_low_text_length",
+  "error": ""
+}

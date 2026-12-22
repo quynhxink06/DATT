@@ -1,0 +1,33 @@
+{
+  "doc_id": "5c89b47971b8",
+  "drive_kind": "gsheet",
+  "drive_file_id": "1O-MZgvfDnmPUpzaqed_LfvrG1CBzx4B-",
+  "target_url": "https://docs.google.com/spreadsheets/d/1O-MZgvfDnmPUpzaqed_LfvrG1CBzx4B-/edit?gid=835751587#gid=835751587",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/hoc-giao-duc-quoc-phong-an-ninh-danh-cho-sinh-vien-khoa-35",
+  "source_title": "Học Giáo dục Quốc phòng An ninh dành cho sinh viên khóa ≤ 35 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/hoc-giao-duc-quoc-phong-an-ninh-danh-cho-sinh-vien-khoa-35",
+      "source_title": "Học Giáo dục Quốc phòng An ninh dành cho sinh viên khóa ≤ 35 - Thang Long University"
+    },
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/ke-hoach-dua-don-sinh-vien-di-hoc-quoc-phong-an-ninh-tai-trung-tam-giao-duc-quoc-phong-va-an-ninh",
+      "source_title": "KẾ HOẠCH ĐƯA - ĐÓN SINH VIÊN ĐI HỌC QUỐC PHÒNG AN NINH TẠI TRUNG TÂM GIÁO DỤC QUỐC PHÒNG VÀ AN NINH - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "hoc-vu",
+  "year": "2026",
+  "discovered_at": "2026-12-09T21:25:18+07:00",
+  "docx_path": "docs/hoc-vu/2026/5c89b47971b8__hoc-giao-duc-quoc-phong-an-ninh-danh-cho-sinh-vien-khoa-35-thang.docx",
+  "meta_path": "docs/hoc-vu/2026/5c89b47971b8__hoc-giao-duc-quoc-phong-an-ninh-danh-cho-sinh-vien-khoa-35-thang.meta.json",
+  "download_url": "https://docs.google.com/spreadsheets/d/1O-MZgvfDnmPUpzaqed_LfvrG1CBzx4B-/export?format=xlsx",
+  "final_url": "https://doc-10-9c-sheets.googleusercontent.com/export/3ropqptqom1b57lc45egbob1oo/vljmi799hrf32pvgoj6t7hhgtg/1796866160000/112771084637634554364/*/1O-MZgvfDnmPUpzaqed_LfvrG1CBzx4B-?format=xlsx",
+  "detected_type": "xlsx",
+  "converted_at": "2026-12-10T08:29:20+07:00",
+  "status": "ok",
+  "extraction_method": "openpyxl_to_docx",
+  "error": ""
+}

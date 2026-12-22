@@ -1,0 +1,29 @@
+{
+  "doc_id": "1cfbcc227dab",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1pJbQe1hgqqLzTH6PRlDT7rUyUC4AU1lj",
+  "target_url": "https://drive.google.com/file/d/1pJbQe1hgqqLzTH6PRlDT7rUyUC4AU1lj/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-ket-qua-phuc-tra-bai-thi-tieng-anh-vuot-cap-danh-cho-sinh-vien-khoa-37",
+  "source_title": "THÔNG BÁO Kết qủa phúc tra bài thi Tiếng Anh vượt cấp dành cho sinh viên khoá 37 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-ket-qua-phuc-tra-bai-thi-tieng-anh-vuot-cap-danh-cho-sinh-vien-khoa-37",
+      "source_title": "THÔNG BÁO Kết qủa phúc tra bài thi Tiếng Anh vượt cấp dành cho sinh viên khoá 37 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "hoc-vu",
+  "year": "2026",
+  "discovered_at": "2026-12-09T21:09:20+07:00",
+  "docx_path": "docs/hoc-vu/2026/1cfbcc227dab__thong-bao-ket-qua-phuc-tra-bai-thi-tieng-anh-vuot-cap-danh-cho-s.docx",
+  "meta_path": "docs/hoc-vu/2026/1cfbcc227dab__thong-bao-ket-qua-phuc-tra-bai-thi-tieng-anh-vuot-cap-danh-cho-s.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1pJbQe1hgqqLzTH6PRlDT7rUyUC4AU1lj",
+  "final_url": "https://drive.usercontent.google.com/download?id=1pJbQe1hgqqLzTH6PRlDT7rUyUC4AU1lj&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T08:08:39+07:00",
+  "status": "ok",
+  "extraction_method": "pdf2docx",
+  "error": ""
+}

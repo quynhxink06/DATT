@@ -1,0 +1,29 @@
+{
+  "doc_id": "5eb26cefeac7",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1LW4U62zwPFGx8GSCGEeM8zw7HUfvIFGq",
+  "target_url": "https://drive.google.com/file/d/1LW4U62zwPFGx8GSCGEeM8zw7HUfvIFGq/preview",
+  "target_title": "Legacy embedded document",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-tuyen-thuc-tap-sinh-tai-nhat-chuong-trinh-alsimexco-dot-5",
+  "source_title": "THÔNG BÁO TUYỂN THỰC TẬP SINH TẠI NHẬT (CHƯƠNG TRÌNH ALSIMEXCO - ĐỢT 5) - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-tuyen-thuc-tap-sinh-tai-nhat-chuong-trinh-alsimexco-dot-5",
+      "source_title": "THÔNG BÁO TUYỂN THỰC TẬP SINH TẠI NHẬT (CHƯƠNG TRÌNH ALSIMEXCO - ĐỢT 5) - Thang Long University"
+    }
+  ],
+  "link_type": "document",
+  "topic": "học vụ",
+  "topic_slug": "hoc-vu",
+  "year": "2026",
+  "discovered_at": "2026-12-09T22:25:03+07:00",
+  "docx_path": "docs/hoc-vu/2026/5eb26cefeac7__thong-bao-tuyen-thuc-tap-sinh-tai-nhat-chuong-trinh-alsimexco-do.docx",
+  "meta_path": "docs/hoc-vu/2026/5eb26cefeac7__thong-bao-tuyen-thuc-tap-sinh-tai-nhat-chuong-trinh-alsimexco-do.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1LW4U62zwPFGx8GSCGEeM8zw7HUfvIFGq",
+  "final_url": "https://drive.usercontent.google.com/download?id=1LW4U62zwPFGx8GSCGEeM8zw7HUfvIFGq&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T09:21:47+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pdf2docx_low_text_length",
+  "error": ""
+}

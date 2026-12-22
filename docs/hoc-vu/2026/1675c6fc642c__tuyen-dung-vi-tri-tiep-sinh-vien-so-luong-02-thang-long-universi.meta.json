@@ -1,0 +1,29 @@
+{
+  "doc_id": "1675c6fc642c",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1pURhslFM1gbIP1As5R6kDsMXCWdgyHR1",
+  "target_url": "https://drive.google.com/file/d/1pURhslFM1gbIP1As5R6kDsMXCWdgyHR1/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/tuyen-dung-vi-tri-tiep-sinh-vien-so-luong-02",
+  "source_title": "Tuyển dụng vị trí Tiếp sinh viên (Số lượng 02) - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/tuyen-dung-vi-tri-tiep-sinh-vien-so-luong-02",
+      "source_title": "Tuyển dụng vị trí Tiếp sinh viên (Số lượng 02) - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "hoc-vu",
+  "year": "2026",
+  "discovered_at": "2026-12-09T22:51:33+07:00",
+  "docx_path": "docs/hoc-vu/2026/1675c6fc642c__tuyen-dung-vi-tri-tiep-sinh-vien-so-luong-02-thang-long-universi.docx",
+  "meta_path": "docs/hoc-vu/2026/1675c6fc642c__tuyen-dung-vi-tri-tiep-sinh-vien-so-luong-02-thang-long-universi.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1pURhslFM1gbIP1As5R6kDsMXCWdgyHR1",
+  "final_url": "https://drive.usercontent.google.com/download?id=1pURhslFM1gbIP1As5R6kDsMXCWdgyHR1&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T08:13:25+07:00",
+  "status": "ok",
+  "extraction_method": "pdf2docx",
+  "error": ""
+}

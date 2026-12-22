@@ -1,0 +1,29 @@
+{
+  "doc_id": "590d577be4d4",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1lVF78nm0efwWr0DHo9WEXe2eIAezTERy",
+  "target_url": "https://drive.google.com/file/d/1lVF78nm0efwWr0DHo9WEXe2eIAezTERy/preview",
+  "target_title": "Legacy embedded document",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-v-v-cai-dat-the-bhyt-dien-tu-va-hoan-tra-tien-bhyt-cho-sinh-vien-khoa-k36-da-co-the-doi-tuong-khac",
+  "source_title": "THÔNG BÁO V/v Cài đặt thẻ BHYT điện tử và hoàn trả tiền BHYT cho sinh viên khoá K36 đã có thẻ đối tượng khác - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-v-v-cai-dat-the-bhyt-dien-tu-va-hoan-tra-tien-bhyt-cho-sinh-vien-khoa-k36-da-co-the-doi-tuong-khac",
+      "source_title": "THÔNG BÁO V/v Cài đặt thẻ BHYT điện tử và hoàn trả tiền BHYT cho sinh viên khoá K36 đã có thẻ đối tượng khác - Thang Long University"
+    }
+  ],
+  "link_type": "document",
+  "topic": "học vụ",
+  "topic_slug": "hoc-vu",
+  "year": "2026",
+  "discovered_at": "2026-12-09T21:56:59+07:00",
+  "docx_path": "docs/hoc-vu/2026/590d577be4d4__thong-bao-v-v-cai-dat-the-bhyt-dien-tu-va-hoan-tra-tien-bhyt-cho.docx",
+  "meta_path": "docs/hoc-vu/2026/590d577be4d4__thong-bao-v-v-cai-dat-the-bhyt-dien-tu-va-hoan-tra-tien-bhyt-cho.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1lVF78nm0efwWr0DHo9WEXe2eIAezTERy",
+  "final_url": "https://drive.usercontent.google.com/download?id=1lVF78nm0efwWr0DHo9WEXe2eIAezTERy&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T08:51:30+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pdf2docx_low_text_length",
+  "error": ""
+}

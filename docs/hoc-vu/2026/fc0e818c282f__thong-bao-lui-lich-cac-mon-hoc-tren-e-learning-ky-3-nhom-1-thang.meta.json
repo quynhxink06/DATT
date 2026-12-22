@@ -1,0 +1,29 @@
+{
+  "doc_id": "fc0e818c282f",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1_iI908_bqB6IK6YKkIavTSxytyKli1IH",
+  "target_url": "https://drive.google.com/file/d/1_iI908_bqB6IK6YKkIavTSxytyKli1IH/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-lui-lich-cac-mon-hoc-tren-e-learning-ky-3-nhom-1",
+  "source_title": "THÔNG BÁO Lùi lịch các môn học trên E-Learning kỳ 3 nhóm 1 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-lui-lich-cac-mon-hoc-tren-e-learning-ky-3-nhom-1",
+      "source_title": "THÔNG BÁO Lùi lịch các môn học trên E-Learning kỳ 3 nhóm 1 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "hoc-vu",
+  "year": "2026",
+  "discovered_at": "2026-12-09T23:43:29+07:00",
+  "docx_path": "docs/hoc-vu/2026/fc0e818c282f__thong-bao-lui-lich-cac-mon-hoc-tren-e-learning-ky-3-nhom-1-thang.docx",
+  "meta_path": "docs/hoc-vu/2026/fc0e818c282f__thong-bao-lui-lich-cac-mon-hoc-tren-e-learning-ky-3-nhom-1-thang.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1_iI908_bqB6IK6YKkIavTSxytyKli1IH",
+  "final_url": "https://drive.usercontent.google.com/download?id=1_iI908_bqB6IK6YKkIavTSxytyKli1IH&export=download",
+  "detected_type": "docx",
+  "converted_at": "2026-12-10T09:47:18+07:00",
+  "status": "ok",
+  "extraction_method": "direct_docx",
+  "error": ""
+}

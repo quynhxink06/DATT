@@ -1,0 +1,29 @@
+{
+  "doc_id": "1a476f7c48b5",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1Ys0hwLhJB7TyStw0jWzYsb9QboQ-2Av_",
+  "target_url": "https://drive.google.com/file/d/1Ys0hwLhJB7TyStw0jWzYsb9QboQ-2Av_/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-tuyen-cong-tac-vien-trung-tam-e-learning",
+  "source_title": "THÔNG BÁO TUYỂN CỘNG TÁC VIÊN TRUNG TÂM E-LEARNING - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-tuyen-cong-tac-vien-trung-tam-e-learning",
+      "source_title": "THÔNG BÁO TUYỂN CỘNG TÁC VIÊN TRUNG TÂM E-LEARNING - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "hoc-vu",
+  "year": "2026",
+  "discovered_at": "2026-12-09T21:49:11+07:00",
+  "docx_path": "docs/hoc-vu/2026/1a476f7c48b5__thong-bao-tuyen-cong-tac-vien-trung-tam-e-learning-thang-long-un.docx",
+  "meta_path": "docs/hoc-vu/2026/1a476f7c48b5__thong-bao-tuyen-cong-tac-vien-trung-tam-e-learning-thang-long-un.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1Ys0hwLhJB7TyStw0jWzYsb9QboQ-2Av_",
+  "final_url": "https://drive.usercontent.google.com/download?id=1Ys0hwLhJB7TyStw0jWzYsb9QboQ-2Av_&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T08:42:59+07:00",
+  "status": "ok",
+  "extraction_method": "pdf2docx",
+  "error": ""
+}

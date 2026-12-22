@@ -1,0 +1,29 @@
+{
+  "doc_id": "7388d0ed967c",
+  "drive_kind": "drive_file",
+  "drive_file_id": "14XJ3PbahVEwSITPfFu0IBUAq8pTWuPa2",
+  "target_url": "https://drive.google.com/file/d/14XJ3PbahVEwSITPfFu0IBUAq8pTWuPa2/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/lich-tuan-sinh-hoat-cong-dan-sinh-vien-nam-hoc-2026-2027-danh-cho-sinh-vien-k39",
+  "source_title": "LỊCH \"TUẦN SINH HOẠT CÔNG DÂN - SINH VIÊN\" NĂM HỌC 2026 - 2027 DÀNH CHO SINH VIÊN K39 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/lich-tuan-sinh-hoat-cong-dan-sinh-vien-nam-hoc-2026-2027-danh-cho-sinh-vien-k39",
+      "source_title": "LỊCH \"TUẦN SINH HOẠT CÔNG DÂN - SINH VIÊN\" NĂM HỌC 2026 - 2027 DÀNH CHO SINH VIÊN K39 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "hoc-vu",
+  "year": "2026",
+  "discovered_at": "2026-12-08T23:45:00+07:00",
+  "docx_path": "docs/hoc-vu/2026/7388d0ed967c__lich-tuan-sinh-hoat-cong-dan-sinh-vien-nam-hoc-2026-2027-danh-ch.docx",
+  "meta_path": "docs/hoc-vu/2026/7388d0ed967c__lich-tuan-sinh-hoat-cong-dan-sinh-vien-nam-hoc-2026-2027-danh-ch.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=14XJ3PbahVEwSITPfFu0IBUAq8pTWuPa2",
+  "final_url": "https://drive.usercontent.google.com/download?id=14XJ3PbahVEwSITPfFu0IBUAq8pTWuPa2&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-09T21:46:15+07:00",
+  "status": "ok",
+  "extraction_method": "pdf2docx",
+  "error": ""
+}

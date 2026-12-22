@@ -1,0 +1,29 @@
+{
+  "doc_id": "5f78ab49bcc1",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1-ltM8T9CUgUDvH3LQsSB9jrSB-9Bfb0C",
+  "target_url": "https://drive.google.com/file/d/1-ltM8T9CUgUDvH3LQsSB9jrSB-9Bfb0C/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-don-sinh-vien-k33-hoc-giao-duc-quoc-phong-va-an-ninh-tai-truong",
+  "source_title": "THÔNG BÁO Đón sinh viên K33 học Giáo dục quốc phòng và an ninh tại Trường - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-don-sinh-vien-k33-hoc-giao-duc-quoc-phong-va-an-ninh-tai-truong",
+      "source_title": "THÔNG BÁO Đón sinh viên K33 học Giáo dục quốc phòng và an ninh tại Trường - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "hoc-vu",
+  "year": "2026",
+  "discovered_at": "2026-12-09T22:58:23+07:00",
+  "docx_path": "docs/hoc-vu/2026/5f78ab49bcc1__thong-bao-don-sinh-vien-k33-hoc-giao-duc-quoc-phong-va-an-ninh-t.docx",
+  "meta_path": "docs/hoc-vu/2026/5f78ab49bcc1__thong-bao-don-sinh-vien-k33-hoc-giao-duc-quoc-phong-va-an-ninh-t.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1-ltM8T9CUgUDvH3LQsSB9jrSB-9Bfb0C",
+  "final_url": "https://drive.usercontent.google.com/download?id=1-ltM8T9CUgUDvH3LQsSB9jrSB-9Bfb0C&export=download",
+  "detected_type": "docx",
+  "converted_at": "2026-12-10T08:26:45+07:00",
+  "status": "ok",
+  "extraction_method": "direct_docx",
+  "error": ""
+}

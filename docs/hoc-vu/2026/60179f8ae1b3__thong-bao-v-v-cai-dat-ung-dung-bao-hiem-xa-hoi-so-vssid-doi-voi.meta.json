@@ -1,0 +1,29 @@
+{
+  "doc_id": "60179f8ae1b3",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1vfJ5VMTTV70b7SRiPQvty_3kT8tmtavZ",
+  "target_url": "https://drive.google.com/file/d/1vfJ5VMTTV70b7SRiPQvty_3kT8tmtavZ/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-v-v-cai-dat-ung-dung-bao-hiem-xa-hoi-so-vssid-doi-voi-sinh-vien",
+  "source_title": "Thông báo v/v cài đặt ứng dụng Bảo hiểm xã hội số VssID đối với Sinh viên - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-v-v-cai-dat-ung-dung-bao-hiem-xa-hoi-so-vssid-doi-voi-sinh-vien",
+      "source_title": "Thông báo v/v cài đặt ứng dụng Bảo hiểm xã hội số VssID đối với Sinh viên - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "hoc-vu",
+  "year": "2026",
+  "discovered_at": "2026-12-09T23:40:05+07:00",
+  "docx_path": "docs/hoc-vu/2026/60179f8ae1b3__thong-bao-v-v-cai-dat-ung-dung-bao-hiem-xa-hoi-so-vssid-doi-voi.docx",
+  "meta_path": "docs/hoc-vu/2026/60179f8ae1b3__thong-bao-v-v-cai-dat-ung-dung-bao-hiem-xa-hoi-so-vssid-doi-voi.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1vfJ5VMTTV70b7SRiPQvty_3kT8tmtavZ",
+  "final_url": "https://drive.usercontent.google.com/download?id=1vfJ5VMTTV70b7SRiPQvty_3kT8tmtavZ&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T09:44:40+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pdf2docx_low_text_length",
+  "error": ""
+}

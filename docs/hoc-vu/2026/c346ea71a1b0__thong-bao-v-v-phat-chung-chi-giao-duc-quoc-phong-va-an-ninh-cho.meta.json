@@ -1,0 +1,29 @@
+{
+  "doc_id": "c346ea71a1b0",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1kyZXuP-sY0HozuRAskVzo3OKfRo78Ox6",
+  "target_url": "https://drive.google.com/file/d/1kyZXuP-sY0HozuRAskVzo3OKfRo78Ox6/preview",
+  "target_title": "Legacy embedded document",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-v-v-phat-chung-chi-giao-duc-quoc-phong-va-an-ninh-cho-sinh-vien-khoa-35-36-va-sinh-vien-khoa-cu-hoc-cung-khoa-35-36",
+  "source_title": "THÔNG BÁO V/v phát chứng chỉ Giáo dục Quốc phòng và An ninh cho sinh viên khóa 35, 36 và sinh viên khoá cũ học cùng khóa 35, 36 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-v-v-phat-chung-chi-giao-duc-quoc-phong-va-an-ninh-cho-sinh-vien-khoa-35-36-va-sinh-vien-khoa-cu-hoc-cung-khoa-35-36",
+      "source_title": "THÔNG BÁO V/v phát chứng chỉ Giáo dục Quốc phòng và An ninh cho sinh viên khóa 35, 36 và sinh viên khoá cũ học cùng khóa 35, 36 - Thang Long University"
+    }
+  ],
+  "link_type": "document",
+  "topic": "học vụ",
+  "topic_slug": "hoc-vu",
+  "year": "2026",
+  "discovered_at": "2026-12-09T20:42:28+07:00",
+  "docx_path": "docs/hoc-vu/2026/c346ea71a1b0__thong-bao-v-v-phat-chung-chi-giao-duc-quoc-phong-va-an-ninh-cho.docx",
+  "meta_path": "docs/hoc-vu/2026/c346ea71a1b0__thong-bao-v-v-phat-chung-chi-giao-duc-quoc-phong-va-an-ninh-cho.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1kyZXuP-sY0HozuRAskVzo3OKfRo78Ox6",
+  "final_url": "https://drive.usercontent.google.com/download?id=1kyZXuP-sY0HozuRAskVzo3OKfRo78Ox6&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T06:54:42+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pdf2docx_low_text_length",
+  "error": ""
+}

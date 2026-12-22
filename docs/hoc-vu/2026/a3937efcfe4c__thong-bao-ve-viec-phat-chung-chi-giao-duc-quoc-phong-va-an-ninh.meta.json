@@ -1,0 +1,29 @@
+{
+  "doc_id": "a3937efcfe4c",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1IMOTqXHrDwqWkpKwCH8by7FMUS2_oDxi",
+  "target_url": "https://drive.google.com/file/d/1IMOTqXHrDwqWkpKwCH8by7FMUS2_oDxi/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-ve-viec-phat-chung-chi-giao-duc-quoc-phong-va-an-ninh-cho-sinh-vien-khoa-37-va-sinh-vien-khoa-cu-hoc-cung-khoa-37",
+  "source_title": "THÔNG BÁO Về việc phát chứng chỉ Giáo dục Quốc phòng và An ninh cho sinh viên khóa 37 và sinh viên khóa cũ học cùng khóa 37 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-ve-viec-phat-chung-chi-giao-duc-quoc-phong-va-an-ninh-cho-sinh-vien-khoa-37-va-sinh-vien-khoa-cu-hoc-cung-khoa-37",
+      "source_title": "THÔNG BÁO Về việc phát chứng chỉ Giáo dục Quốc phòng và An ninh cho sinh viên khóa 37 và sinh viên khóa cũ học cùng khóa 37 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "hoc-vu",
+  "year": "2026",
+  "discovered_at": "2026-12-09T00:07:00+07:00",
+  "docx_path": "docs/hoc-vu/2026/a3937efcfe4c__thong-bao-ve-viec-phat-chung-chi-giao-duc-quoc-phong-va-an-ninh.docx",
+  "meta_path": "docs/hoc-vu/2026/a3937efcfe4c__thong-bao-ve-viec-phat-chung-chi-giao-duc-quoc-phong-va-an-ninh.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1IMOTqXHrDwqWkpKwCH8by7FMUS2_oDxi",
+  "final_url": "https://drive.usercontent.google.com/download?id=1IMOTqXHrDwqWkpKwCH8by7FMUS2_oDxi&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-09T22:08:40+07:00",
+  "status": "ok",
+  "extraction_method": "pdf2docx",
+  "error": ""
+}

@@ -1,0 +1,29 @@
+{
+  "doc_id": "59f570335401",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1z52lcPi0hS75AoAdgw16CgDcUake6jMK",
+  "target_url": "https://drive.google.com/file/d/1z52lcPi0hS75AoAdgw16CgDcUake6jMK/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-ve-viec-thay-doi-don-vi-in-the-sinh-vien",
+  "source_title": "THÔNG BÁO Về việc thay đổi đơn vị in thẻ sinh viên - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-ve-viec-thay-doi-don-vi-in-the-sinh-vien",
+      "source_title": "THÔNG BÁO Về việc thay đổi đơn vị in thẻ sinh viên - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "hoc-vu",
+  "year": "2026",
+  "discovered_at": "2026-12-09T21:43:34+07:00",
+  "docx_path": "docs/hoc-vu/2026/59f570335401__thong-bao-ve-viec-thay-doi-don-vi-in-the-sinh-vien-thang-long-un.docx",
+  "meta_path": "docs/hoc-vu/2026/59f570335401__thong-bao-ve-viec-thay-doi-don-vi-in-the-sinh-vien-thang-long-un.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1z52lcPi0hS75AoAdgw16CgDcUake6jMK",
+  "final_url": "https://drive.usercontent.google.com/download?id=1z52lcPi0hS75AoAdgw16CgDcUake6jMK&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T08:37:03+07:00",
+  "status": "ok",
+  "extraction_method": "pdf2docx",
+  "error": ""
+}

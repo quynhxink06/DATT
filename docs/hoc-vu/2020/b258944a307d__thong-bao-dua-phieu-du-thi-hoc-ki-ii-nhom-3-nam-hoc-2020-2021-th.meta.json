@@ -1,0 +1,29 @@
+{
+  "doc_id": "b258944a307d",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1J7xj52i9ZQzB8syp2f8oLfhhzwcEVhMX",
+  "target_url": "https://drive.google.com/file/d/1J7xj52i9ZQzB8syp2f8oLfhhzwcEVhMX/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-dua-phieu-du-thi-hoc-ki-ii-nhom-3-nam-hoc-2020-2021",
+  "source_title": "THÔNG BÁO Đưa phiếu dự thi học kì II, nhóm 3, năm học 2020 - 2021 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-dua-phieu-du-thi-hoc-ki-ii-nhom-3-nam-hoc-2020-2021",
+      "source_title": "THÔNG BÁO Đưa phiếu dự thi học kì II, nhóm 3, năm học 2020 - 2021 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "hoc-vu",
+  "year": "2020",
+  "discovered_at": "2026-12-09T23:40:05+07:00",
+  "docx_path": "docs/hoc-vu/2020/b258944a307d__thong-bao-dua-phieu-du-thi-hoc-ki-ii-nhom-3-nam-hoc-2020-2021-th.docx",
+  "meta_path": "docs/hoc-vu/2020/b258944a307d__thong-bao-dua-phieu-du-thi-hoc-ki-ii-nhom-3-nam-hoc-2020-2021-th.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1J7xj52i9ZQzB8syp2f8oLfhhzwcEVhMX",
+  "final_url": "https://drive.usercontent.google.com/download?id=1J7xj52i9ZQzB8syp2f8oLfhhzwcEVhMX&export=download",
+  "detected_type": "docx",
+  "converted_at": "2026-12-10T09:44:59+07:00",
+  "status": "ok",
+  "extraction_method": "direct_docx",
+  "error": ""
+}

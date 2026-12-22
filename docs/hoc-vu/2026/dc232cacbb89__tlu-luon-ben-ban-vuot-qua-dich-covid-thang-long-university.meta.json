@@ -1,0 +1,29 @@
+{
+  "doc_id": "dc232cacbb89",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1G8DhlTlyF7KGtQmAU_Ktml0on4E1Zac8",
+  "target_url": "https://drive.google.com/file/d/1G8DhlTlyF7KGtQmAU_Ktml0on4E1Zac8/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/tlu-luon-ben-ban-vuot-qua-dich-covid",
+  "source_title": "TLU luôn bên bạn vượt qua dịch COVID - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/tlu-luon-ben-ban-vuot-qua-dich-covid",
+      "source_title": "TLU luôn bên bạn vượt qua dịch COVID - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "hoc-vu",
+  "year": "2026",
+  "discovered_at": "2026-12-09T23:18:31+07:00",
+  "docx_path": "docs/hoc-vu/2026/dc232cacbb89__tlu-luon-ben-ban-vuot-qua-dich-covid-thang-long-university.docx",
+  "meta_path": "docs/hoc-vu/2026/dc232cacbb89__tlu-luon-ben-ban-vuot-qua-dich-covid-thang-long-university.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1G8DhlTlyF7KGtQmAU_Ktml0on4E1Zac8",
+  "final_url": "https://drive.usercontent.google.com/download?id=1G8DhlTlyF7KGtQmAU_Ktml0on4E1Zac8&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T09:01:49+07:00",
+  "status": "ok",
+  "extraction_method": "pdf2docx",
+  "error": ""
+}

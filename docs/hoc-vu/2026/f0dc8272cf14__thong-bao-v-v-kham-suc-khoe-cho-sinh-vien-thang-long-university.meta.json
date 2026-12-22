@@ -1,0 +1,29 @@
+{
+  "doc_id": "f0dc8272cf14",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1R9m-ex4OQBKpXLcVLgj9QYcr_ce2H_uE",
+  "target_url": "https://drive.google.com/file/d/1R9m-ex4OQBKpXLcVLgj9QYcr_ce2H_uE/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-v-v-kham-suc-khoe-cho-sinh-vien",
+  "source_title": "THÔNG BÁO V/v Khám sức khoẻ cho sinh viên - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-v-v-kham-suc-khoe-cho-sinh-vien",
+      "source_title": "THÔNG BÁO V/v Khám sức khoẻ cho sinh viên - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "hoc-vu",
+  "year": "2026",
+  "discovered_at": "2026-12-09T00:29:00+07:00",
+  "docx_path": "docs/hoc-vu/2026/f0dc8272cf14__thong-bao-v-v-kham-suc-khoe-cho-sinh-vien-thang-long-university.docx",
+  "meta_path": "docs/hoc-vu/2026/f0dc8272cf14__thong-bao-v-v-kham-suc-khoe-cho-sinh-vien-thang-long-university.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1R9m-ex4OQBKpXLcVLgj9QYcr_ce2H_uE",
+  "final_url": "https://drive.usercontent.google.com/download?id=1R9m-ex4OQBKpXLcVLgj9QYcr_ce2H_uE&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T06:36:39+07:00",
+  "status": "ok",
+  "extraction_method": "pdf2docx",
+  "error": ""
+}

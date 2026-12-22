@@ -1,0 +1,29 @@
+{
+  "doc_id": "31d3ef3cc375",
+  "drive_kind": "gsheet",
+  "drive_file_id": "15oMNl67VZqC42DzqyBzZQTXI_JmJ88aJ",
+  "target_url": "https://docs.google.com/spreadsheets/d/15oMNl67VZqC42DzqyBzZQTXI_JmJ88aJ/edit?usp=drive_link&ouid=112771084637634554364&rtpof=true&sd=true",
+  "target_title": "Legacy embedded document",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-tuyen-thuc-tap-sinh-07-thang-tai-nhat-chuong-trinh-itm-dot-4",
+  "source_title": "THÔNG BÁO TUYỂN THỰC TẬP SINH 07 THÁNG TẠI NHẬT, CHƯƠNG TRÌNH ITM-ĐỢT 4 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-tuyen-thuc-tap-sinh-07-thang-tai-nhat-chuong-trinh-itm-dot-4",
+      "source_title": "THÔNG BÁO TUYỂN THỰC TẬP SINH 07 THÁNG TẠI NHẬT, CHƯƠNG TRÌNH ITM-ĐỢT 4 - Thang Long University"
+    }
+  ],
+  "link_type": "document",
+  "topic": "học vụ",
+  "topic_slug": "hoc-vu",
+  "year": "2026",
+  "discovered_at": "2026-12-09T22:20:23+07:00",
+  "docx_path": "docs/hoc-vu/2026/31d3ef3cc375__thong-bao-tuyen-thuc-tap-sinh-07-thang-tai-nhat-chuong-trinh-itm.docx",
+  "meta_path": "docs/hoc-vu/2026/31d3ef3cc375__thong-bao-tuyen-thuc-tap-sinh-07-thang-tai-nhat-chuong-trinh-itm.meta.json",
+  "download_url": "https://docs.google.com/spreadsheets/d/15oMNl67VZqC42DzqyBzZQTXI_JmJ88aJ/export?format=xlsx",
+  "final_url": "https://doc-10-9c-sheets.googleusercontent.com/export/2plit517she982ovllbgk7mlc8/nhbgqt3c4lqgs269vav15kgdt8/1796868955000/112771084637634554364/*/15oMNl67VZqC42DzqyBzZQTXI_JmJ88aJ?format=xlsx",
+  "detected_type": "xlsx",
+  "converted_at": "2026-12-10T09:15:58+07:00",
+  "status": "ok",
+  "extraction_method": "openpyxl_compact_text",
+  "error": ""
+}

@@ -1,0 +1,29 @@
+{
+  "doc_id": "d31e275fa2c9",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1SQxabZoLWI0yAZ_xbo-83kPeiyIn_rmY",
+  "target_url": "https://drive.google.com/file/d/1SQxabZoLWI0yAZ_xbo-83kPeiyIn_rmY/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-to-chuc-thi-ki-nang-noi-ki-thi-danh-gia-phan-loai-trinh-do-tieng-anh-dau-vao-khoa-38",
+  "source_title": "THÔNG BÁO Tổ chức thi kĩ năng nói kì thi đánh giá, phân loại trình độ tiếng Anh đầu vào khoá 38",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-to-chuc-thi-ki-nang-noi-ki-thi-danh-gia-phan-loai-trinh-do-tieng-anh-dau-vao-khoa-38",
+      "source_title": "THÔNG BÁO Tổ chức thi kĩ năng nói kì thi đánh giá, phân loại trình độ tiếng Anh đầu vào khoá 38"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "hoc-vu",
+  "year": "2026",
+  "discovered_at": "2026-12-09T00:27:00+07:00",
+  "docx_path": "docs/hoc-vu/2026/d31e275fa2c9__thong-bao-to-chuc-thi-ki-nang-noi-ki-thi-danh-gia-phan-loai-trin.docx",
+  "meta_path": "docs/hoc-vu/2026/d31e275fa2c9__thong-bao-to-chuc-thi-ki-nang-noi-ki-thi-danh-gia-phan-loai-trin.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1SQxabZoLWI0yAZ_xbo-83kPeiyIn_rmY",
+  "final_url": "https://drive.usercontent.google.com/download?id=1SQxabZoLWI0yAZ_xbo-83kPeiyIn_rmY&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-09T22:32:53+07:00",
+  "status": "ok",
+  "extraction_method": "pdf2docx",
+  "error": ""
+}

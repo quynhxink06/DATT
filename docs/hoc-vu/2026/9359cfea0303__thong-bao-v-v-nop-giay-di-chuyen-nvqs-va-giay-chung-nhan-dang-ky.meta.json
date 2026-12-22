@@ -1,0 +1,29 @@
+{
+  "doc_id": "9359cfea0303",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1CtRlWQSnYMHZMSL8SPewDpSTeTVKae0X",
+  "target_url": "https://drive.google.com/file/d/1CtRlWQSnYMHZMSL8SPewDpSTeTVKae0X/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-v-v-nop-giay-di-chuyen-nvqs-va-giay-chung-nhan-dang-ky-nvqs-cua-nam-sinh-vien-khoa-35",
+  "source_title": "THÔNG BÁO v/v nộp Giấy di chuyển NVQS và Giấy chứng nhận đăng ký NVQS của nam sinh viên khóa 35 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-v-v-nop-giay-di-chuyen-nvqs-va-giay-chung-nhan-dang-ky-nvqs-cua-nam-sinh-vien-khoa-35",
+      "source_title": "THÔNG BÁO v/v nộp Giấy di chuyển NVQS và Giấy chứng nhận đăng ký NVQS của nam sinh viên khóa 35 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "hoc-vu",
+  "year": "2026",
+  "discovered_at": "2026-12-09T22:46:41+07:00",
+  "docx_path": "docs/hoc-vu/2026/9359cfea0303__thong-bao-v-v-nop-giay-di-chuyen-nvqs-va-giay-chung-nhan-dang-ky.docx",
+  "meta_path": "docs/hoc-vu/2026/9359cfea0303__thong-bao-v-v-nop-giay-di-chuyen-nvqs-va-giay-chung-nhan-dang-ky.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1CtRlWQSnYMHZMSL8SPewDpSTeTVKae0X",
+  "final_url": "https://drive.usercontent.google.com/download?id=1CtRlWQSnYMHZMSL8SPewDpSTeTVKae0X&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T07:06:28+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pdf2docx_low_text_length",
+  "error": ""
+}

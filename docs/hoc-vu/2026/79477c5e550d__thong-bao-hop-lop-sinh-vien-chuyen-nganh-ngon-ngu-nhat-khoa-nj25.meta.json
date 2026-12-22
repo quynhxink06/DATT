@@ -1,0 +1,29 @@
+{
+  "doc_id": "79477c5e550d",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1DXq5LEEorHl2DuXLGSg9Wm2D9y_DY1ob",
+  "target_url": "https://drive.google.com/file/d/1DXq5LEEorHl2DuXLGSg9Wm2D9y_DY1ob/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-hop-lop-sinh-vien-chuyen-nganh-ngon-ngu-nhat-khoa-nj25-nj31-431",
+  "source_title": "THÔNG BÁO Họp lớp sinh viên chuyên ngành Ngôn ngữ Nhật khóa NJ25 - NJ31 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-hop-lop-sinh-vien-chuyen-nganh-ngon-ngu-nhat-khoa-nj25-nj31-431",
+      "source_title": "THÔNG BÁO Họp lớp sinh viên chuyên ngành Ngôn ngữ Nhật khóa NJ25 - NJ31 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "hoc-vu",
+  "year": "2026",
+  "discovered_at": "2026-12-09T23:36:38+07:00",
+  "docx_path": "docs/hoc-vu/2026/79477c5e550d__thong-bao-hop-lop-sinh-vien-chuyen-nganh-ngon-ngu-nhat-khoa-nj25.docx",
+  "meta_path": "docs/hoc-vu/2026/79477c5e550d__thong-bao-hop-lop-sinh-vien-chuyen-nganh-ngon-ngu-nhat-khoa-nj25.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1DXq5LEEorHl2DuXLGSg9Wm2D9y_DY1ob",
+  "final_url": "https://drive.usercontent.google.com/download?id=1DXq5LEEorHl2DuXLGSg9Wm2D9y_DY1ob&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T09:42:04+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pdf2docx_low_text_length",
+  "error": ""
+}

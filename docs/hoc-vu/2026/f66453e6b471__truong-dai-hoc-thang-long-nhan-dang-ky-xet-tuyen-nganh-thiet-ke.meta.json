@@ -1,0 +1,29 @@
+{
+  "doc_id": "f66453e6b471",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1G3S4cnkjp2gt3TqpvIx5rVyAHuoNx6l9",
+  "target_url": "https://drive.google.com/file/d/1G3S4cnkjp2gt3TqpvIx5rVyAHuoNx6l9/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/truong-dai-hoc-thang-long-nhan-dang-ky-xet-tuyen-nganh-thiet-ke-do-hoa-dot-2",
+  "source_title": "TRƯỜNG ĐẠI HỌC THĂNG LONG NHẬN ĐĂNG KÝ XÉT TUYỂN NGÀNH THIẾT KẾ ĐỒ HOẠ (ĐỢT 2) - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/truong-dai-hoc-thang-long-nhan-dang-ky-xet-tuyen-nganh-thiet-ke-do-hoa-dot-2",
+      "source_title": "TRƯỜNG ĐẠI HỌC THĂNG LONG NHẬN ĐĂNG KÝ XÉT TUYỂN NGÀNH THIẾT KẾ ĐỒ HOẠ (ĐỢT 2) - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "hoc-vu",
+  "year": "2026",
+  "discovered_at": "2026-12-09T21:19:28+07:00",
+  "docx_path": "docs/hoc-vu/2026/f66453e6b471__truong-dai-hoc-thang-long-nhan-dang-ky-xet-tuyen-nganh-thiet-ke.docx",
+  "meta_path": "docs/hoc-vu/2026/f66453e6b471__truong-dai-hoc-thang-long-nhan-dang-ky-xet-tuyen-nganh-thiet-ke.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1G3S4cnkjp2gt3TqpvIx5rVyAHuoNx6l9",
+  "final_url": "https://drive.usercontent.google.com/download?id=1G3S4cnkjp2gt3TqpvIx5rVyAHuoNx6l9&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T08:20:16+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pdf2docx_low_text_length",
+  "error": ""
+}

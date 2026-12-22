@@ -1,0 +1,29 @@
+{
+  "doc_id": "97db8f74b749",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1qOpt8hOJrlT3sTmezfTk4PLcszAG3uGu",
+  "target_url": "https://drive.google.com/file/d/1qOpt8hOJrlT3sTmezfTk4PLcszAG3uGu/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-ve-viec-bao-tri-he-thong-e-learning",
+  "source_title": "THÔNG BÁO Về việc Bảo trì hệ thống E-Learning - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-ve-viec-bao-tri-he-thong-e-learning",
+      "source_title": "THÔNG BÁO Về việc Bảo trì hệ thống E-Learning - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "hoc-vu",
+  "year": "2026",
+  "discovered_at": "2026-12-09T20:52:52+07:00",
+  "docx_path": "docs/hoc-vu/2026/97db8f74b749__thong-bao-ve-viec-bao-tri-he-thong-e-learning-thang-long-univers.docx",
+  "meta_path": "docs/hoc-vu/2026/97db8f74b749__thong-bao-ve-viec-bao-tri-he-thong-e-learning-thang-long-univers.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1qOpt8hOJrlT3sTmezfTk4PLcszAG3uGu",
+  "final_url": "https://drive.usercontent.google.com/download?id=1qOpt8hOJrlT3sTmezfTk4PLcszAG3uGu&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T06:58:17+07:00",
+  "status": "ok",
+  "extraction_method": "pdf2docx",
+  "error": ""
+}

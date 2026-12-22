@@ -1,0 +1,29 @@
+{
+  "doc_id": "4e44360687d7",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1SgB1gmEJvKh3QRIar-udov4pwEHGQXz3",
+  "target_url": "https://drive.google.com/file/d/1SgB1gmEJvKh3QRIar-udov4pwEHGQXz3/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-hop-lop-sinh-vien-chuyen-nganh-ngon-ngu-anh-khoa-ne28-ne29",
+  "source_title": "THÔNG BÁO Họp lớp sinh viên chuyên ngành Ngôn ngữ Anh Khóa NE28, NE29 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-hop-lop-sinh-vien-chuyen-nganh-ngon-ngu-anh-khoa-ne28-ne29",
+      "source_title": "THÔNG BÁO Họp lớp sinh viên chuyên ngành Ngôn ngữ Anh Khóa NE28, NE29 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "hoc-vu",
+  "year": "2026",
+  "discovered_at": "2026-12-09T23:36:38+07:00",
+  "docx_path": "docs/hoc-vu/2026/4e44360687d7__thong-bao-hop-lop-sinh-vien-chuyen-nganh-ngon-ngu-anh-khoa-ne28.docx",
+  "meta_path": "docs/hoc-vu/2026/4e44360687d7__thong-bao-hop-lop-sinh-vien-chuyen-nganh-ngon-ngu-anh-khoa-ne28.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1SgB1gmEJvKh3QRIar-udov4pwEHGQXz3",
+  "final_url": "https://drive.usercontent.google.com/download?id=1SgB1gmEJvKh3QRIar-udov4pwEHGQXz3&export=download",
+  "detected_type": "docx",
+  "converted_at": "2026-12-10T09:42:13+07:00",
+  "status": "ok",
+  "extraction_method": "direct_docx",
+  "error": ""
+}

@@ -1,0 +1,29 @@
+{
+  "doc_id": "e4ff7bfd43d0",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1_Xf8cxgVLSzihUd8RUBo7sCSKJsHKqnQ",
+  "target_url": "https://drive.google.com/file/d/1_Xf8cxgVLSzihUd8RUBo7sCSKJsHKqnQ/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-v-v-nghi-ky-niem-36-nam-thanh-lap-truong",
+  "source_title": "THÔNG BÁO V/v nghỉ Kỷ niệm 36 năm thành lập Trường - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-v-v-nghi-ky-niem-36-nam-thanh-lap-truong",
+      "source_title": "THÔNG BÁO V/v nghỉ Kỷ niệm 36 năm thành lập Trường - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "hoc-vu",
+  "year": "2026",
+  "discovered_at": "2026-12-09T20:58:58+07:00",
+  "docx_path": "docs/hoc-vu/2026/e4ff7bfd43d0__thong-bao-v-v-nghi-ky-niem-36-nam-thanh-lap-truong-thang-long-un.docx",
+  "meta_path": "docs/hoc-vu/2026/e4ff7bfd43d0__thong-bao-v-v-nghi-ky-niem-36-nam-thanh-lap-truong-thang-long-un.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1_Xf8cxgVLSzihUd8RUBo7sCSKJsHKqnQ",
+  "final_url": "https://drive.usercontent.google.com/download?id=1_Xf8cxgVLSzihUd8RUBo7sCSKJsHKqnQ&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T07:03:14+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pdf2docx_low_text_length",
+  "error": ""
+}

@@ -1,0 +1,29 @@
+{
+  "doc_id": "421b56bb2942",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1BCT8cnTXmgRWWnyqXn8rAgUndXYBs3h1",
+  "target_url": "https://drive.google.com/file/d/1BCT8cnTXmgRWWnyqXn8rAgUndXYBs3h1/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/danh-sach-sinh-vien-k33-thieu-giay-to",
+  "source_title": "Danh sách Sinh viên K33 thiếu giấy tờ - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/danh-sach-sinh-vien-k33-thieu-giay-to",
+      "source_title": "Danh sách Sinh viên K33 thiếu giấy tờ - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "hoc-vu",
+  "year": "2026",
+  "discovered_at": "2026-12-09T23:43:29+07:00",
+  "docx_path": "docs/hoc-vu/2026/421b56bb2942__danh-sach-sinh-vien-k33-thieu-giay-to-thang-long-university.docx",
+  "meta_path": "docs/hoc-vu/2026/421b56bb2942__danh-sach-sinh-vien-k33-thieu-giay-to-thang-long-university.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1BCT8cnTXmgRWWnyqXn8rAgUndXYBs3h1",
+  "final_url": "https://drive.usercontent.google.com/download?id=1BCT8cnTXmgRWWnyqXn8rAgUndXYBs3h1&export=download",
+  "detected_type": "xlsx",
+  "converted_at": "2026-12-10T09:47:50+07:00",
+  "status": "ok",
+  "extraction_method": "openpyxl_compact_text",
+  "error": ""
+}

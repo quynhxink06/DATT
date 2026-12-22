@@ -1,0 +1,29 @@
+{
+  "doc_id": "42f53456cb31",
+  "drive_kind": "drive_file",
+  "drive_file_id": "10HqJOYl8mEK0hAf9j8WveMUWYfa1CWOz",
+  "target_url": "https://drive.google.com/file/d/10HqJOYl8mEK0hAf9j8WveMUWYfa1CWOz/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-hop-lop-online-k31-tro-ve-truoc-hoc-ky-2-nhom-1-nam-hoc-2020-2021",
+  "source_title": "THÔNG BÁO Họp lớp Online K31 trở về trước Học kỳ 2 Nhóm 1 Năm học 2020 - 2021 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-hop-lop-online-k31-tro-ve-truoc-hoc-ky-2-nhom-1-nam-hoc-2020-2021",
+      "source_title": "THÔNG BÁO Họp lớp Online K31 trở về trước Học kỳ 2 Nhóm 1 Năm học 2020 - 2021 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "hoc-vu",
+  "year": "2020",
+  "discovered_at": "2026-12-09T23:59:26+07:00",
+  "docx_path": "docs/hoc-vu/2020/42f53456cb31__thong-bao-hop-lop-online-k31-tro-ve-truoc-hoc-ky-2-nhom-1-nam-ho.docx",
+  "meta_path": "docs/hoc-vu/2020/42f53456cb31__thong-bao-hop-lop-online-k31-tro-ve-truoc-hoc-ky-2-nhom-1-nam-ho.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=10HqJOYl8mEK0hAf9j8WveMUWYfa1CWOz",
+  "final_url": "https://drive.usercontent.google.com/download?id=10HqJOYl8mEK0hAf9j8WveMUWYfa1CWOz&export=download",
+  "detected_type": "xlsx",
+  "converted_at": "2026-12-10T09:59:08+07:00",
+  "status": "ok",
+  "extraction_method": "openpyxl_to_docx",
+  "error": ""
+}

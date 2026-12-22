@@ -1,0 +1,29 @@
+{
+  "doc_id": "222276096510",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1FlGd_K7B-hidkLanOWiZLTQKh_bh-jXf",
+  "target_url": "https://drive.google.com/file/d/1FlGd_K7B-hidkLanOWiZLTQKh_bh-jXf/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-tuyen-chuyen-vien-thanh-tra-noi-bo",
+  "source_title": "THÔNG BÁO TUYỂN CHUYÊN VIÊN THANH TRA NỘI BỘ - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-tuyen-chuyen-vien-thanh-tra-noi-bo",
+      "source_title": "THÔNG BÁO TUYỂN CHUYÊN VIÊN THANH TRA NỘI BỘ - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "hoc-vu",
+  "year": "2026",
+  "discovered_at": "2026-12-09T21:47:13+07:00",
+  "docx_path": "docs/hoc-vu/2026/222276096510__thong-bao-tuyen-chuyen-vien-thanh-tra-noi-bo-thang-long-universi.docx",
+  "meta_path": "docs/hoc-vu/2026/222276096510__thong-bao-tuyen-chuyen-vien-thanh-tra-noi-bo-thang-long-universi.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1FlGd_K7B-hidkLanOWiZLTQKh_bh-jXf",
+  "final_url": "https://drive.usercontent.google.com/download?id=1FlGd_K7B-hidkLanOWiZLTQKh_bh-jXf&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T08:38:33+07:00",
+  "status": "ok",
+  "extraction_method": "pdf2docx",
+  "error": ""
+}

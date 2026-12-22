@@ -1,0 +1,33 @@
+{
+  "doc_id": "d895871800df",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1lUnsaV3xQov379rnqln39F_Kj50pGzGu",
+  "target_url": "https://drive.google.com/file/d/1lUnsaV3xQov379rnqln39F_Kj50pGzGu/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-tin-danh-muc-nganh-duoc-phep-dao-tao-chuyen-khoa-cap-ii-1934",
+  "source_title": "Thông tin danh mục ngành được phép đào tạo chuyên khoa cấp II - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-tin-danh-muc-nganh-duoc-phep-dao-tao-chuyen-khoa-cap-ii-1934",
+      "source_title": "Thông tin danh mục ngành được phép đào tạo chuyên khoa cấp II - Thang Long University"
+    },
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-tin-danh-muc-nganh-duoc-phep-dao-tao-chuyen-khoa-cap-ii",
+      "source_title": "Thông tin danh mục ngành được phép đào tạo Chuyên khoa cấp II - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "hoc-vu",
+  "year": "2026",
+  "discovered_at": "2026-12-09T20:23:25+07:00",
+  "docx_path": "docs/hoc-vu/2026/d895871800df__thong-tin-danh-muc-nganh-duoc-phep-dao-tao-chuyen-khoa-cap-ii-th.docx",
+  "meta_path": "docs/hoc-vu/2026/d895871800df__thong-tin-danh-muc-nganh-duoc-phep-dao-tao-chuyen-khoa-cap-ii-th.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1lUnsaV3xQov379rnqln39F_Kj50pGzGu",
+  "final_url": "https://drive.usercontent.google.com/download?id=1lUnsaV3xQov379rnqln39F_Kj50pGzGu&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-09T23:04:25+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pdf2docx_low_text_length",
+  "error": ""
+}

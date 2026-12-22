@@ -1,0 +1,29 @@
+{
+  "doc_id": "e91c7f6c89de",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1GYDe52CL_i-WMEHkt_vwmxJhaMkEhh7G",
+  "target_url": "https://drive.google.com/file/d/1GYDe52CL_i-WMEHkt_vwmxJhaMkEhh7G/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-v-v-hoc-truc-tiep-tai-truong-2017",
+  "source_title": "THÔNG BÁO V/v học trực tiếp tại trường - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-v-v-hoc-truc-tiep-tai-truong-2017",
+      "source_title": "THÔNG BÁO V/v học trực tiếp tại trường - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "hoc-vu",
+  "year": "2026",
+  "discovered_at": "2026-12-09T00:30:00+07:00",
+  "docx_path": "docs/hoc-vu/2026/e91c7f6c89de__thong-bao-v-v-hoc-truc-tiep-tai-truong-thang-long-university.docx",
+  "meta_path": "docs/hoc-vu/2026/e91c7f6c89de__thong-bao-v-v-hoc-truc-tiep-tai-truong-thang-long-university.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1GYDe52CL_i-WMEHkt_vwmxJhaMkEhh7G",
+  "final_url": "https://drive.usercontent.google.com/download?id=1GYDe52CL_i-WMEHkt_vwmxJhaMkEhh7G&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T06:36:42+07:00",
+  "status": "ok",
+  "extraction_method": "pdf2docx",
+  "error": ""
+}

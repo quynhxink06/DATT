@@ -1,0 +1,29 @@
+{
+  "doc_id": "7f302b1930a2",
+  "drive_kind": "drive_file",
+  "drive_file_id": "182CTP-_exyxJznwOsS6G3DEw1hDR9Q5q",
+  "target_url": "https://drive.google.com/file/d/182CTP-_exyxJznwOsS6G3DEw1hDR9Q5q/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/cac-dieu-kien-dam-bao-chat-luong",
+  "source_title": "Các điều kiện đảm bảo chất lượng - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/cac-dieu-kien-dam-bao-chat-luong",
+      "source_title": "Các điều kiện đảm bảo chất lượng - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "hoc-vu",
+  "year": "2026",
+  "discovered_at": "2026-12-09T23:01:32+07:00",
+  "docx_path": "docs/hoc-vu/2026/7f302b1930a2__cac-dieu-kien-dam-bao-chat-luong-thang-long-university.docx",
+  "meta_path": "docs/hoc-vu/2026/7f302b1930a2__cac-dieu-kien-dam-bao-chat-luong-thang-long-university.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=182CTP-_exyxJznwOsS6G3DEw1hDR9Q5q",
+  "final_url": "https://drive.usercontent.google.com/download?id=182CTP-_exyxJznwOsS6G3DEw1hDR9Q5q&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T08:32:33+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pypdf_low_text_length",
+  "error": ""
+}

@@ -1,0 +1,29 @@
+{
+  "doc_id": "83a63e112dc3",
+  "drive_kind": "gsheet",
+  "drive_file_id": "1eUFIg_kFy-NDBUv1KT6KetFxhoHcoRyg",
+  "target_url": "https://docs.google.com/spreadsheets/d/1eUFIg_kFy-NDBUv1KT6KetFxhoHcoRyg/edit?usp=drive_link&ouid=112771084637634554364&rtpof=true&sd=true",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-hop-co-van-hoc-tap-k35-tro-ve-truoc-hinh-thuc-hop-online-hk3n1",
+  "source_title": "THÔNG BÁO Họp cố vấn học tập K35 trở về trước (hình thức họp online) - HK3N1 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-hop-co-van-hoc-tap-k35-tro-ve-truoc-hinh-thuc-hop-online-hk3n1",
+      "source_title": "THÔNG BÁO Họp cố vấn học tập K35 trở về trước (hình thức họp online) - HK3N1 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "hoc-vu",
+  "year": "2026",
+  "discovered_at": "2026-12-09T20:57:05+07:00",
+  "docx_path": "docs/hoc-vu/2026/83a63e112dc3__thong-bao-hop-co-van-hoc-tap-k35-tro-ve-truoc-hinh-thuc-hop-onli.docx",
+  "meta_path": "docs/hoc-vu/2026/83a63e112dc3__thong-bao-hop-co-van-hoc-tap-k35-tro-ve-truoc-hinh-thuc-hop-onli.meta.json",
+  "download_url": "https://docs.google.com/spreadsheets/d/1eUFIg_kFy-NDBUv1KT6KetFxhoHcoRyg/export?format=xlsx",
+  "final_url": "https://doc-0o-9c-sheets.googleusercontent.com/export/3ropqptqom1b57lc45egbob1oo/l8aqcrm7bnssc77eqd34nl9c8o/1796860885000/112771084637634554364/*/1eUFIg_kFy-NDBUv1KT6KetFxhoHcoRyg?format=xlsx",
+  "detected_type": "xlsx",
+  "converted_at": "2026-12-10T07:01:22+07:00",
+  "status": "ok",
+  "extraction_method": "openpyxl_to_docx",
+  "error": ""
+}

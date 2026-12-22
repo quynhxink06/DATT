@@ -1,0 +1,29 @@
+{
+  "doc_id": "dd072b5c7a84",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1e0gKP5OmxIxregH0ZZsf17WIMinmvGXh",
+  "target_url": "https://drive.google.com/file/d/1e0gKP5OmxIxregH0ZZsf17WIMinmvGXh/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-v-v-thuc-hien-hoc-truc-tuyen-do-anh-huong-cua-con-bao-so-11-matmo-lan-2",
+  "source_title": "THÔNG BÁO V/v Thực hiện học trực tuyến do ảnh hưởng của cơn bão số 11 (Matmo) lần 2",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-v-v-thuc-hien-hoc-truc-tuyen-do-anh-huong-cua-con-bao-so-11-matmo-lan-2",
+      "source_title": "THÔNG BÁO V/v Thực hiện học trực tuyến do ảnh hưởng của cơn bão số 11 (Matmo) lần 2"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "hoc-vu",
+  "year": "2026",
+  "discovered_at": "2026-12-09T00:30:00+07:00",
+  "docx_path": "docs/hoc-vu/2026/dd072b5c7a84__thong-bao-v-v-thuc-hien-hoc-truc-tuyen-do-anh-huong-cua-con-bao.docx",
+  "meta_path": "docs/hoc-vu/2026/dd072b5c7a84__thong-bao-v-v-thuc-hien-hoc-truc-tuyen-do-anh-huong-cua-con-bao.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1e0gKP5OmxIxregH0ZZsf17WIMinmvGXh",
+  "final_url": "https://drive.usercontent.google.com/download?id=1e0gKP5OmxIxregH0ZZsf17WIMinmvGXh&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-09T22:42:11+07:00",
+  "status": "ok",
+  "extraction_method": "pdf2docx",
+  "error": ""
+}

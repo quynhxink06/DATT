@@ -1,0 +1,29 @@
+{
+  "doc_id": "645e3b57ac3f",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1kercC4O4sH0-QRh9Z54IjwfiNPeZYj-V",
+  "target_url": "https://drive.google.com/file/d/1kercC4O4sH0-QRh9Z54IjwfiNPeZYj-V/preview",
+  "target_title": "Legacy embedded document",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-v-v-hoc-giao-duc-quoc-phong-an-ninh-danh-cho-sinh-vien-k33",
+  "source_title": "THÔNG BÁO V/v Học Giáo dục Quốc phòng An ninh dành cho sinh viên K33 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-v-v-hoc-giao-duc-quoc-phong-an-ninh-danh-cho-sinh-vien-k33",
+      "source_title": "THÔNG BÁO V/v Học Giáo dục Quốc phòng An ninh dành cho sinh viên K33 - Thang Long University"
+    }
+  ],
+  "link_type": "document",
+  "topic": "học vụ",
+  "topic_slug": "hoc-vu",
+  "year": "2026",
+  "discovered_at": "2026-12-09T23:06:43+07:00",
+  "docx_path": "docs/hoc-vu/2026/645e3b57ac3f__thong-bao-v-v-hoc-giao-duc-quoc-phong-an-ninh-danh-cho-sinh-vien.docx",
+  "meta_path": "docs/hoc-vu/2026/645e3b57ac3f__thong-bao-v-v-hoc-giao-duc-quoc-phong-an-ninh-danh-cho-sinh-vien.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1kercC4O4sH0-QRh9Z54IjwfiNPeZYj-V",
+  "final_url": "https://drive.usercontent.google.com/download?id=1kercC4O4sH0-QRh9Z54IjwfiNPeZYj-V&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T08:45:33+07:00",
+  "status": "ok",
+  "extraction_method": "pdf2docx",
+  "error": ""
+}

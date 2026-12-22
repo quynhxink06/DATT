@@ -1,0 +1,29 @@
+{
+  "doc_id": "2329c9acf1c5",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1ntroQYs-Jr_B1H9Peq0L8bJbHlfFncq3",
+  "target_url": "https://drive.google.com/file/d/1ntroQYs-Jr_B1H9Peq0L8bJbHlfFncq3/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/lich-thu-ho-so-nhap-hoc-truc-tiep-khoa-36",
+  "source_title": "Lịch thu hồ sơ nhập học trực tiếp Khóa 36 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/lich-thu-ho-so-nhap-hoc-truc-tiep-khoa-36",
+      "source_title": "Lịch thu hồ sơ nhập học trực tiếp Khóa 36 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "hoc-vu",
+  "year": "2026",
+  "discovered_at": "2026-12-09T22:07:43+07:00",
+  "docx_path": "docs/hoc-vu/2026/2329c9acf1c5__lich-thu-ho-so-nhap-hoc-truc-tiep-khoa-36-thang-long-university.docx",
+  "meta_path": "docs/hoc-vu/2026/2329c9acf1c5__lich-thu-ho-so-nhap-hoc-truc-tiep-khoa-36-thang-long-university.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1ntroQYs-Jr_B1H9Peq0L8bJbHlfFncq3",
+  "final_url": "https://drive.usercontent.google.com/download?id=1ntroQYs-Jr_B1H9Peq0L8bJbHlfFncq3&export=download",
+  "detected_type": "docx",
+  "converted_at": "2026-12-10T09:03:32+07:00",
+  "status": "ok",
+  "extraction_method": "direct_docx",
+  "error": ""
+}

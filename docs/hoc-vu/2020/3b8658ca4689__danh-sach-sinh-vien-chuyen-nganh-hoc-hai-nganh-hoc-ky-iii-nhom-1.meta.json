@@ -1,0 +1,29 @@
+{
+  "doc_id": "3b8658ca4689",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1loaw4EIh7gGnPFCBlWkBHAGjTb0hNe8M",
+  "target_url": "https://drive.google.com/file/d/1loaw4EIh7gGnPFCBlWkBHAGjTb0hNe8M/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/danh-sach-sinh-vien-chuyen-nganh-hoc-hai-nganh-hoc-ky-iii-nhom-1-2-nam-hoc-2020-2021",
+  "source_title": "Danh sách sinh viên chuyển ngành, học hai ngành học kỳ III, nhóm 1, 2 năm học 2020 - 2021 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/danh-sach-sinh-vien-chuyen-nganh-hoc-hai-nganh-hoc-ky-iii-nhom-1-2-nam-hoc-2020-2021",
+      "source_title": "Danh sách sinh viên chuyển ngành, học hai ngành học kỳ III, nhóm 1, 2 năm học 2020 - 2021 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "hoc-vu",
+  "year": "2020",
+  "discovered_at": "2026-12-09T23:28:37+07:00",
+  "docx_path": "docs/hoc-vu/2020/3b8658ca4689__danh-sach-sinh-vien-chuyen-nganh-hoc-hai-nganh-hoc-ky-iii-nhom-1.docx",
+  "meta_path": "docs/hoc-vu/2020/3b8658ca4689__danh-sach-sinh-vien-chuyen-nganh-hoc-hai-nganh-hoc-ky-iii-nhom-1.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1loaw4EIh7gGnPFCBlWkBHAGjTb0hNe8M",
+  "final_url": "https://drive.usercontent.google.com/download?id=1loaw4EIh7gGnPFCBlWkBHAGjTb0hNe8M&export=download",
+  "detected_type": "docx",
+  "converted_at": "2026-12-10T09:27:54+07:00",
+  "status": "ok",
+  "extraction_method": "direct_docx",
+  "error": ""
+}

@@ -1,0 +1,29 @@
+{
+  "doc_id": "c69f81806c39",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1A3-9Pb8Om-Xkldt8ANeedFCbhx0i6qL_",
+  "target_url": "https://drive.google.com/file/d/1A3-9Pb8Om-Xkldt8ANeedFCbhx0i6qL_/preview",
+  "target_title": "Legacy embedded document",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-v-v-phat-tien-ho-tro-sinh-vien-co-gia-dinh-bi-anh-huong-thiet-hai-do-con-bao-so-3-yagi-gay-ra",
+  "source_title": "THÔNG BÁO V/v Phát tiền hỗ trợ sinh viên có gia đình bị ảnh hưởng, thiệt hại do cơn bão số 3 YAGI gây ra - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-v-v-phat-tien-ho-tro-sinh-vien-co-gia-dinh-bi-anh-huong-thiet-hai-do-con-bao-so-3-yagi-gay-ra",
+      "source_title": "THÔNG BÁO V/v Phát tiền hỗ trợ sinh viên có gia đình bị ảnh hưởng, thiệt hại do cơn bão số 3 YAGI gây ra - Thang Long University"
+    }
+  ],
+  "link_type": "document",
+  "topic": "học vụ",
+  "topic_slug": "hoc-vu",
+  "year": "2026",
+  "discovered_at": "2026-12-09T21:07:26+07:00",
+  "docx_path": "docs/hoc-vu/2026/c69f81806c39__thong-bao-v-v-phat-tien-ho-tro-sinh-vien-co-gia-dinh-bi-anh-huon.docx",
+  "meta_path": "docs/hoc-vu/2026/c69f81806c39__thong-bao-v-v-phat-tien-ho-tro-sinh-vien-co-gia-dinh-bi-anh-huon.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1A3-9Pb8Om-Xkldt8ANeedFCbhx0i6qL_",
+  "final_url": "https://drive.usercontent.google.com/download?id=1A3-9Pb8Om-Xkldt8ANeedFCbhx0i6qL_&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T07:09:24+07:00",
+  "status": "ok",
+  "extraction_method": "pdf2docx",
+  "error": ""
+}

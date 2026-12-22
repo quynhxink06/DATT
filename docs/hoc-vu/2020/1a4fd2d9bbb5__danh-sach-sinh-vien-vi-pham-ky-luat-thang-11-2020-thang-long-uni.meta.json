@@ -1,0 +1,29 @@
+{
+  "doc_id": "1a4fd2d9bbb5",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1LYporpP1bgo3szAT4kxme8Jw7DhxISEe",
+  "target_url": "https://drive.google.com/file/d/1LYporpP1bgo3szAT4kxme8Jw7DhxISEe/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/danh-sach-sinh-vien-vi-pham-ky-luat-thang-11-2020",
+  "source_title": "Danh sách sinh viên vi phạm kỷ luật tháng 11/2020 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/danh-sach-sinh-vien-vi-pham-ky-luat-thang-11-2020",
+      "source_title": "Danh sách sinh viên vi phạm kỷ luật tháng 11/2020 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "hoc-vu",
+  "year": "2020",
+  "discovered_at": "2026-12-09T23:50:52+07:00",
+  "docx_path": "docs/hoc-vu/2020/1a4fd2d9bbb5__danh-sach-sinh-vien-vi-pham-ky-luat-thang-11-2020-thang-long-uni.docx",
+  "meta_path": "docs/hoc-vu/2020/1a4fd2d9bbb5__danh-sach-sinh-vien-vi-pham-ky-luat-thang-11-2020-thang-long-uni.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1LYporpP1bgo3szAT4kxme8Jw7DhxISEe",
+  "final_url": "https://drive.usercontent.google.com/download?id=1LYporpP1bgo3szAT4kxme8Jw7DhxISEe&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T09:52:33+07:00",
+  "status": "ok",
+  "extraction_method": "pdf2docx",
+  "error": ""
+}
