@@ -1,0 +1,29 @@
+{
+  "doc_id": "32cc0a6c5505",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1LsykrNIs4TcGLmsGoI0AeE0QwVQlD-rq",
+  "target_url": "https://drive.google.com/file/d/1LsykrNIs4TcGLmsGoI0AeE0QwVQlD-rq/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-v-v-phe-duyet-danh-sach-trung-tuyen-he-lien-thong-dai-hoc-nganh-dieu-duong-nam-hoc-2025-2026-khoa-7",
+  "source_title": "QUYẾT ĐỊNH V/v phê duyệt danh sách trúng tuyển hệ liên thông đại học ngành Điều dưỡng năm học 2025 - 2026 (Khóa 7)",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-v-v-phe-duyet-danh-sach-trung-tuyen-he-lien-thong-dai-hoc-nganh-dieu-duong-nam-hoc-2025-2026-khoa-7",
+      "source_title": "QUYẾT ĐỊNH V/v phê duyệt danh sách trúng tuyển hệ liên thông đại học ngành Điều dưỡng năm học 2025 - 2026 (Khóa 7)"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "quy-che-quy-dinh",
+  "year": "2025",
+  "discovered_at": "2026-12-09T00:30:00+07:00",
+  "docx_path": "docs/quy-che-quy-dinh/2025/32cc0a6c5505__quyet-dinh-v-v-phe-duyet-danh-sach-trung-tuyen-he-lien-thong-dai.docx",
+  "meta_path": "docs/quy-che-quy-dinh/2025/32cc0a6c5505__quyet-dinh-v-v-phe-duyet-danh-sach-trung-tuyen-he-lien-thong-dai.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1LsykrNIs4TcGLmsGoI0AeE0QwVQlD-rq",
+  "final_url": "https://drive.usercontent.google.com/download?id=1LsykrNIs4TcGLmsGoI0AeE0QwVQlD-rq&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-09T22:42:18+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pdf2docx_low_text_length",
+  "error": ""
+}

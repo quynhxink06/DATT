@@ -1,0 +1,29 @@
+{
+  "doc_id": "6a67f8d1e04d",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1gnBZdQjdZutr-b-ZE6coRMQO69RXgNKj",
+  "target_url": "https://drive.google.com/file/d/1gnBZdQjdZutr-b-ZE6coRMQO69RXgNKj/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-v-v-cong-nhan-hoc-vien-cao-hoc-khoa-13-nam-2024-dot-2",
+  "source_title": "QUYẾT ĐỊNH V/v Công nhận học viên cao học khoá 13 năm 2024 (Đợt 2) - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-v-v-cong-nhan-hoc-vien-cao-hoc-khoa-13-nam-2024-dot-2",
+      "source_title": "QUYẾT ĐỊNH V/v Công nhận học viên cao học khoá 13 năm 2024 (Đợt 2) - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "quy chế",
+  "topic_slug": "quy-che-quy-dinh",
+  "year": "2024",
+  "discovered_at": "2026-12-09T20:57:05+07:00",
+  "docx_path": "docs/quy-che-quy-dinh/2024/6a67f8d1e04d__quyet-dinh-v-v-cong-nhan-hoc-vien-cao-hoc-khoa-13-nam-2024-dot-2.docx",
+  "meta_path": "docs/quy-che-quy-dinh/2024/6a67f8d1e04d__quyet-dinh-v-v-cong-nhan-hoc-vien-cao-hoc-khoa-13-nam-2024-dot-2.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1gnBZdQjdZutr-b-ZE6coRMQO69RXgNKj",
+  "final_url": "https://drive.usercontent.google.com/download?id=1gnBZdQjdZutr-b-ZE6coRMQO69RXgNKj&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T07:01:17+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pdf2docx_low_text_length",
+  "error": ""
+}

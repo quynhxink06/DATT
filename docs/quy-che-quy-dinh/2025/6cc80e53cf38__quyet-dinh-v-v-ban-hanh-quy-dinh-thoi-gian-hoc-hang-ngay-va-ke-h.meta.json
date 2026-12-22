@@ -1,0 +1,29 @@
+{
+  "doc_id": "6cc80e53cf38",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1zPqYAnem5ynAZQxe1eErMtWBGkzlV8LX",
+  "target_url": "https://drive.google.com/file/d/1zPqYAnem5ynAZQxe1eErMtWBGkzlV8LX/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-v-v-ban-hanh-quy-dinh-thoi-gian-hoc-hang-ngay-va-ke-hoach-dao-tao-nam-hoc-2025-2026",
+  "source_title": "QUYẾT ĐỊNH V/v Ban hành Quy định thời gian học hàng ngày và Kế hoạch đào tạo năm học 2025 - 2026",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-v-v-ban-hanh-quy-dinh-thoi-gian-hoc-hang-ngay-va-ke-hoach-dao-tao-nam-hoc-2025-2026",
+      "source_title": "QUYẾT ĐỊNH V/v Ban hành Quy định thời gian học hàng ngày và Kế hoạch đào tạo năm học 2025 - 2026"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "quy-che-quy-dinh",
+  "year": "2025",
+  "discovered_at": "2026-12-09T00:34:00+07:00",
+  "docx_path": "docs/quy-che-quy-dinh/2025/6cc80e53cf38__quyet-dinh-v-v-ban-hanh-quy-dinh-thoi-gian-hoc-hang-ngay-va-ke-h.docx",
+  "meta_path": "docs/quy-che-quy-dinh/2025/6cc80e53cf38__quyet-dinh-v-v-ban-hanh-quy-dinh-thoi-gian-hoc-hang-ngay-va-ke-h.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1zPqYAnem5ynAZQxe1eErMtWBGkzlV8LX",
+  "final_url": "https://drive.usercontent.google.com/download?id=1zPqYAnem5ynAZQxe1eErMtWBGkzlV8LX&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-09T23:01:57+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pdf2docx_low_text_length",
+  "error": ""
+}

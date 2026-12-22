@@ -1,0 +1,29 @@
+{
+  "doc_id": "d7f8d728f910",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1WmI-I4lNby0aQTO8eHRNdjUxcQ5-cDx5",
+  "target_url": "https://drive.google.com/file/d/1WmI-I4lNby0aQTO8eHRNdjUxcQ5-cDx5/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-ve-viec-phe-duyet-danh-sach-trung-tuyen-do-tien-si-nam-2025",
+  "source_title": "QUYẾT ĐỊNH Về việc phê duyệt danh sách trúng tuyển độ tiến sĩ năm 2025 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-ve-viec-phe-duyet-danh-sach-trung-tuyen-do-tien-si-nam-2025",
+      "source_title": "QUYẾT ĐỊNH Về việc phê duyệt danh sách trúng tuyển độ tiến sĩ năm 2025 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "quy chế",
+  "topic_slug": "quy-che-quy-dinh",
+  "year": "2025",
+  "discovered_at": "2026-12-09T00:23:00+07:00",
+  "docx_path": "docs/quy-che-quy-dinh/2025/d7f8d728f910__quyet-dinh-ve-viec-phe-duyet-danh-sach-trung-tuyen-do-tien-si-na.docx",
+  "meta_path": "docs/quy-che-quy-dinh/2025/d7f8d728f910__quyet-dinh-ve-viec-phe-duyet-danh-sach-trung-tuyen-do-tien-si-na.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1WmI-I4lNby0aQTO8eHRNdjUxcQ5-cDx5",
+  "final_url": "https://drive.usercontent.google.com/download?id=1WmI-I4lNby0aQTO8eHRNdjUxcQ5-cDx5&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-09T22:28:49+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pdf2docx_low_text_length",
+  "error": ""
+}

@@ -1,0 +1,29 @@
+{
+  "doc_id": "a24e162d35fa",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1cvGGs2TmImugUHhQbfi5v5l6Pu6mj_BZ",
+  "target_url": "https://drive.google.com/file/d/1cvGGs2TmImugUHhQbfi5v5l6Pu6mj_BZ/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-ve-viec-dieu-chinh-ke-hoach-dao-tao-nam-hoc-2025-2026",
+  "source_title": "QUYẾT ĐỊNH Về việc điều chỉnh kế hoạch đào tạo năm học 2025 - 2026 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-ve-viec-dieu-chinh-ke-hoach-dao-tao-nam-hoc-2025-2026",
+      "source_title": "QUYẾT ĐỊNH Về việc điều chỉnh kế hoạch đào tạo năm học 2025 - 2026 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "quy chế",
+  "topic_slug": "quy-che-quy-dinh",
+  "year": "2025",
+  "discovered_at": "2026-12-09T00:12:00+07:00",
+  "docx_path": "docs/quy-che-quy-dinh/2025/a24e162d35fa__quyet-dinh-ve-viec-dieu-chinh-ke-hoach-dao-tao-nam-hoc-2025-2026.docx",
+  "meta_path": "docs/quy-che-quy-dinh/2025/a24e162d35fa__quyet-dinh-ve-viec-dieu-chinh-ke-hoach-dao-tao-nam-hoc-2025-2026.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1cvGGs2TmImugUHhQbfi5v5l6Pu6mj_BZ",
+  "final_url": "https://drive.usercontent.google.com/download?id=1cvGGs2TmImugUHhQbfi5v5l6Pu6mj_BZ&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-09T22:22:20+07:00",
+  "status": "ok",
+  "extraction_method": "pdf2docx",
+  "error": ""
+}

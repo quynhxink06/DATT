@@ -1,0 +1,29 @@
+{
+  "doc_id": "91bc2b1c576d",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1lP-sQAW51OTH0x14mYQStX7kUpiw3G0W",
+  "target_url": "https://drive.google.com/file/d/1lP-sQAW51OTH0x14mYQStX7kUpiw3G0W/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-cong-nhan-thi-sinh-trung-tuyen-phan-thi-nang-khieu-am-nhac-tuyen-sinh-dai-hoc-nganh-thanh-nhac-nam-2025-dot-2",
+  "source_title": "QUYẾT ĐỊNH Công nhận thí sinh trúng tuyển phần thi năng khiếu âm nhạc tuyển sinh đại học ngành Thanh nhạc năm 2025 (Đợt 2)",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-cong-nhan-thi-sinh-trung-tuyen-phan-thi-nang-khieu-am-nhac-tuyen-sinh-dai-hoc-nganh-thanh-nhac-nam-2025-dot-2",
+      "source_title": "QUYẾT ĐỊNH Công nhận thí sinh trúng tuyển phần thi năng khiếu âm nhạc tuyển sinh đại học ngành Thanh nhạc năm 2025 (Đợt 2)"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "quy-che-quy-dinh",
+  "year": "2025",
+  "discovered_at": "2026-12-09T00:34:00+07:00",
+  "docx_path": "docs/quy-che-quy-dinh/2025/91bc2b1c576d__quyet-dinh-cong-nhan-thi-sinh-trung-tuyen-phan-thi-nang-khieu-am.docx",
+  "meta_path": "docs/quy-che-quy-dinh/2025/91bc2b1c576d__quyet-dinh-cong-nhan-thi-sinh-trung-tuyen-phan-thi-nang-khieu-am.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1lP-sQAW51OTH0x14mYQStX7kUpiw3G0W",
+  "final_url": "https://drive.usercontent.google.com/download?id=1lP-sQAW51OTH0x14mYQStX7kUpiw3G0W&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-09T23:01:34+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pdf2docx_low_text_length",
+  "error": ""
+}

@@ -1,0 +1,29 @@
+{
+  "doc_id": "d58f6fdc6f57",
+  "drive_kind": "drive_file",
+  "drive_file_id": "18vfxCYxGR_R7cE9qzi9czKyiRNNMnMs1",
+  "target_url": "https://drive.google.com/file/d/18vfxCYxGR_R7cE9qzi9czKyiRNNMnMs1/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/huong-dan-thi-danh-gia-phan-loai-trinh-do-tieng-anh-dau-vao-2025",
+  "source_title": "Hướng dẫn thi đánh giá, phân loại trình độ tiếng Anh đầu vào 2025",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/huong-dan-thi-danh-gia-phan-loai-trinh-do-tieng-anh-dau-vao-2025",
+      "source_title": "Hướng dẫn thi đánh giá, phân loại trình độ tiếng Anh đầu vào 2025"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "quy-che-quy-dinh",
+  "year": "2025",
+  "discovered_at": "2026-12-09T00:32:00+07:00",
+  "docx_path": "docs/quy-che-quy-dinh/2025/d58f6fdc6f57__huong-dan-thi-danh-gia-phan-loai-trinh-do-tieng-anh-dau-vao-2025.docx",
+  "meta_path": "docs/quy-che-quy-dinh/2025/d58f6fdc6f57__huong-dan-thi-danh-gia-phan-loai-trinh-do-tieng-anh-dau-vao-2025.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=18vfxCYxGR_R7cE9qzi9czKyiRNNMnMs1",
+  "final_url": "https://drive.usercontent.google.com/download?id=18vfxCYxGR_R7cE9qzi9czKyiRNNMnMs1&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-09T22:58:07+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pdf2docx_low_text_length",
+  "error": ""
+}

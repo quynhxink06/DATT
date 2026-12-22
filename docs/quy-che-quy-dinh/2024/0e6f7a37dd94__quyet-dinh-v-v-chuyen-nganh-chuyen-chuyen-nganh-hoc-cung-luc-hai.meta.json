@@ -1,0 +1,29 @@
+{
+  "doc_id": "0e6f7a37dd94",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1RJuMkf5KZHPOGS4tncgDovixZjR9OZI7",
+  "target_url": "https://drive.google.com/file/d/1RJuMkf5KZHPOGS4tncgDovixZjR9OZI7/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-v-v-chuyen-nganh-chuyen-chuyen-nganh-hoc-cung-luc-hai-nganh-cho-sinh-vien-dai-hoc-hoc-ky-i-nhom-1-nam-hoc-2024-2025",
+  "source_title": "QUYẾT ĐỊNH V/v Chuyển ngành, chuyển chuyên ngành, học cùng lúc hai ngành cho sinh viên đại học, Học kỳ I nhóm 1, năm học 2024 - 2025 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-v-v-chuyen-nganh-chuyen-chuyen-nganh-hoc-cung-luc-hai-nganh-cho-sinh-vien-dai-hoc-hoc-ky-i-nhom-1-nam-hoc-2024-2025",
+      "source_title": "QUYẾT ĐỊNH V/v Chuyển ngành, chuyển chuyên ngành, học cùng lúc hai ngành cho sinh viên đại học, Học kỳ I nhóm 1, năm học 2024 - 2025 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "quy chế",
+  "topic_slug": "quy-che-quy-dinh",
+  "year": "2024",
+  "discovered_at": "2026-12-09T21:09:20+07:00",
+  "docx_path": "docs/quy-che-quy-dinh/2024/0e6f7a37dd94__quyet-dinh-v-v-chuyen-nganh-chuyen-chuyen-nganh-hoc-cung-luc-hai.docx",
+  "meta_path": "docs/quy-che-quy-dinh/2024/0e6f7a37dd94__quyet-dinh-v-v-chuyen-nganh-chuyen-chuyen-nganh-hoc-cung-luc-hai.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1RJuMkf5KZHPOGS4tncgDovixZjR9OZI7",
+  "final_url": "https://drive.usercontent.google.com/download?id=1RJuMkf5KZHPOGS4tncgDovixZjR9OZI7&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T08:08:18+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pdf2docx_low_text_length",
+  "error": ""
+}

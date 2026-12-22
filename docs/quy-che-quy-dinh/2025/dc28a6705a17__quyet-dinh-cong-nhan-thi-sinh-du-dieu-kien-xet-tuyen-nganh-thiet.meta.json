@@ -1,0 +1,29 @@
+{
+  "doc_id": "dc28a6705a17",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1tgrpAFnoti-UcNGUpLv4ASj-jcorrsnT",
+  "target_url": "https://drive.google.com/file/d/1tgrpAFnoti-UcNGUpLv4ASj-jcorrsnT/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-cong-nhan-thi-sinh-du-dieu-kien-xet-tuyen-nganh-thiet-ke-do-hoa-nam-2025-thi-sinh-thi-nang-khieu-tai-truong-dai-hoc-thang-long",
+  "source_title": "QUYẾT ĐỊNH Công nhận thí sinh đủ điều kiện xét tuyển ngành Thiết kế đồ họa năm 2025 (Thí sinh thi năng khiếu tại Trường Đại học Thăng Long)",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-cong-nhan-thi-sinh-du-dieu-kien-xet-tuyen-nganh-thiet-ke-do-hoa-nam-2025-thi-sinh-thi-nang-khieu-tai-truong-dai-hoc-thang-long",
+      "source_title": "QUYẾT ĐỊNH Công nhận thí sinh đủ điều kiện xét tuyển ngành Thiết kế đồ họa năm 2025 (Thí sinh thi năng khiếu tại Trường Đại học Thăng Long)"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "quy-che-quy-dinh",
+  "year": "2025",
+  "discovered_at": "2026-12-09T00:34:00+07:00",
+  "docx_path": "docs/quy-che-quy-dinh/2025/dc28a6705a17__quyet-dinh-cong-nhan-thi-sinh-du-dieu-kien-xet-tuyen-nganh-thiet.docx",
+  "meta_path": "docs/quy-che-quy-dinh/2025/dc28a6705a17__quyet-dinh-cong-nhan-thi-sinh-du-dieu-kien-xet-tuyen-nganh-thiet.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1tgrpAFnoti-UcNGUpLv4ASj-jcorrsnT",
+  "final_url": "https://drive.usercontent.google.com/download?id=1tgrpAFnoti-UcNGUpLv4ASj-jcorrsnT&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-09T23:02:43+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pdf2docx_low_text_length",
+  "error": ""
+}

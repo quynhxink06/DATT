@@ -1,0 +1,29 @@
+{
+  "doc_id": "7cc48c8d0615",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1gk5v8Y5MSzIklbeciHenO8fYE7r2Awy1",
+  "target_url": "https://drive.google.com/file/d/1gk5v8Y5MSzIklbeciHenO8fYE7r2Awy1/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-v-v-xu-ly-ky-luat-sinh-vien-thang-3-2024",
+  "source_title": "Quyết định v/v Xử lý kỷ luật sinh viên tháng 3/2024 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-v-v-xu-ly-ky-luat-sinh-vien-thang-3-2024",
+      "source_title": "Quyết định v/v Xử lý kỷ luật sinh viên tháng 3/2024 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "quy chế",
+  "topic_slug": "quy-che-quy-dinh",
+  "year": "2024",
+  "discovered_at": "2026-12-09T21:39:37+07:00",
+  "docx_path": "docs/quy-che-quy-dinh/2024/7cc48c8d0615__quyet-dinh-v-v-xu-ly-ky-luat-sinh-vien-thang-3-2024-thang-long-u.docx",
+  "meta_path": "docs/quy-che-quy-dinh/2024/7cc48c8d0615__quyet-dinh-v-v-xu-ly-ky-luat-sinh-vien-thang-3-2024-thang-long-u.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1gk5v8Y5MSzIklbeciHenO8fYE7r2Awy1",
+  "final_url": "https://drive.usercontent.google.com/download?id=1gk5v8Y5MSzIklbeciHenO8fYE7r2Awy1&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T08:35:47+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pdf2docx_low_text_length",
+  "error": ""
+}

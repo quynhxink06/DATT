@@ -1,0 +1,29 @@
+{
+  "doc_id": "fd6ca4ce02c7",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1wtzo8nWp_PPnCau9WS-o1n2SYeOdxuCX",
+  "target_url": "https://drive.google.com/file/d/1wtzo8nWp_PPnCau9WS-o1n2SYeOdxuCX/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-v-v-cong-nhan-hoc-vien-chuyen-khoa-cap-ii-nam-2024-dot-2",
+  "source_title": "QUYẾT ĐỊNH V/v Công nhận học viên chuyên khoa cấp II năm 2024 (Đợt 2) - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-v-v-cong-nhan-hoc-vien-chuyen-khoa-cap-ii-nam-2024-dot-2",
+      "source_title": "QUYẾT ĐỊNH V/v Công nhận học viên chuyên khoa cấp II năm 2024 (Đợt 2) - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "quy chế",
+  "topic_slug": "quy-che-quy-dinh",
+  "year": "2024",
+  "discovered_at": "2026-12-09T20:57:05+07:00",
+  "docx_path": "docs/quy-che-quy-dinh/2024/fd6ca4ce02c7__quyet-dinh-v-v-cong-nhan-hoc-vien-chuyen-khoa-cap-ii-nam-2024-do.docx",
+  "meta_path": "docs/quy-che-quy-dinh/2024/fd6ca4ce02c7__quyet-dinh-v-v-cong-nhan-hoc-vien-chuyen-khoa-cap-ii-nam-2024-do.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1wtzo8nWp_PPnCau9WS-o1n2SYeOdxuCX",
+  "final_url": "https://drive.usercontent.google.com/download?id=1wtzo8nWp_PPnCau9WS-o1n2SYeOdxuCX&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T07:01:13+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pdf2docx_low_text_length",
+  "error": ""
+}

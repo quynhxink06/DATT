@@ -1,0 +1,29 @@
+{
+  "doc_id": "9bc29eef29e0",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1okFSxrtFAfM9VulyX27erJStXV1uplKe",
+  "target_url": "https://drive.google.com/file/d/1okFSxrtFAfM9VulyX27erJStXV1uplKe/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quy-che-tuyen-sinh-trinh-do-dai-hoc-2025",
+  "source_title": "QUY CHẾ TUYỂN SINH TRÌNH ĐỘ ĐẠI HỌC 2025 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quy-che-tuyen-sinh-trinh-do-dai-hoc-2025",
+      "source_title": "QUY CHẾ TUYỂN SINH TRÌNH ĐỘ ĐẠI HỌC 2025 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "quy chế",
+  "topic_slug": "quy-che-quy-dinh",
+  "year": "2025",
+  "discovered_at": "2026-12-09T20:33:42+07:00",
+  "docx_path": "docs/quy-che-quy-dinh/2025/9bc29eef29e0__quy-che-tuyen-sinh-trinh-do-dai-hoc-2025-thang-long-university.docx",
+  "meta_path": "docs/quy-che-quy-dinh/2025/9bc29eef29e0__quy-che-tuyen-sinh-trinh-do-dai-hoc-2025-thang-long-university.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1okFSxrtFAfM9VulyX27erJStXV1uplKe",
+  "final_url": "https://drive.usercontent.google.com/download?id=1okFSxrtFAfM9VulyX27erJStXV1uplKe&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T06:42:32+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pypdf_low_text_length",
+  "error": ""
+}

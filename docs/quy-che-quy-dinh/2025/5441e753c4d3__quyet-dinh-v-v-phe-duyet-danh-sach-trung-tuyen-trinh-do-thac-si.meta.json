@@ -1,0 +1,29 @@
+{
+  "doc_id": "5441e753c4d3",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1FdQWSKVlDREX2E3TbFwDfpVuxmk5dzpM",
+  "target_url": "https://drive.google.com/file/d/1FdQWSKVlDREX2E3TbFwDfpVuxmk5dzpM/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-v-v-phe-duyet-danh-sach-trung-tuyen-trinh-do-thac-si-dot-2-nam-2025",
+  "source_title": "QUYẾT ĐỊNH V/v Phê duyệt danh sách trúng tuyển trình độ thạc sĩ đợt 2, năm 2025 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-v-v-phe-duyet-danh-sach-trung-tuyen-trinh-do-thac-si-dot-2-nam-2025",
+      "source_title": "QUYẾT ĐỊNH V/v Phê duyệt danh sách trúng tuyển trình độ thạc sĩ đợt 2, năm 2025 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "quy chế",
+  "topic_slug": "quy-che-quy-dinh",
+  "year": "2025",
+  "discovered_at": "2026-12-09T00:23:00+07:00",
+  "docx_path": "docs/quy-che-quy-dinh/2025/5441e753c4d3__quyet-dinh-v-v-phe-duyet-danh-sach-trung-tuyen-trinh-do-thac-si.docx",
+  "meta_path": "docs/quy-che-quy-dinh/2025/5441e753c4d3__quyet-dinh-v-v-phe-duyet-danh-sach-trung-tuyen-trinh-do-thac-si.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1FdQWSKVlDREX2E3TbFwDfpVuxmk5dzpM",
+  "final_url": "https://drive.usercontent.google.com/download?id=1FdQWSKVlDREX2E3TbFwDfpVuxmk5dzpM&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-09T22:28:57+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pdf2docx_low_text_length",
+  "error": ""
+}
