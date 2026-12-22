@@ -1,0 +1,29 @@
+{
+  "doc_id": "843dfa6df87f",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1udrBc3xd2mXL0teuF3MlKn73tYkFIwQ3",
+  "target_url": "https://drive.google.com/file/d/1udrBc3xd2mXL0teuF3MlKn73tYkFIwQ3/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/danh-sach-sinh-vien-tot-nghiep-dai-hoc-he-chinh-quy-thang-03-nam-2019",
+  "source_title": "Danh sách sinh viên tốt nghiệp Đại học hệ chính quy tháng 03 năm 2019 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/danh-sach-sinh-vien-tot-nghiep-dai-hoc-he-chinh-quy-thang-03-nam-2019",
+      "source_title": "Danh sách sinh viên tốt nghiệp Đại học hệ chính quy tháng 03 năm 2019 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "tot-nghiep",
+  "year": "2019",
+  "discovered_at": "2026-12-10T00:19:27+07:00",
+  "docx_path": "docs/tot-nghiep/2019/843dfa6df87f__danh-sach-sinh-vien-tot-nghiep-dai-hoc-he-chinh-quy-thang-03-nam.docx",
+  "meta_path": "docs/tot-nghiep/2019/843dfa6df87f__danh-sach-sinh-vien-tot-nghiep-dai-hoc-he-chinh-quy-thang-03-nam.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1udrBc3xd2mXL0teuF3MlKn73tYkFIwQ3",
+  "final_url": "https://drive.usercontent.google.com/download?id=1udrBc3xd2mXL0teuF3MlKn73tYkFIwQ3&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T10:41:00+07:00",
+  "status": "ok",
+  "extraction_method": "pypdf_text",
+  "error": ""
+}

@@ -1,0 +1,29 @@
+{
+  "doc_id": "9d630da3328a",
+  "drive_kind": "gsheet",
+  "drive_file_id": "1QBWjPxNxLBH-rmnsUaau-mOfYYQQexmQ",
+  "target_url": "https://docs.google.com/spreadsheets/d/1QBWjPxNxLBH-rmnsUaau-mOfYYQQexmQ/edit?usp=share_link&ouid=112771084637634554364&rtpof=true&sd=true",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/danh-sach-giao-vien-huong-dan-khoa-luan-tot-nghiep-hoc-ky-i-nhom-1-nam-hoc-2023-2024",
+  "source_title": "Danh sách giáo viên hướng dẫn khóa luận tốt nghiệp học kỳ I nhóm 1 năm học 2023 - 2024 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/danh-sach-giao-vien-huong-dan-khoa-luan-tot-nghiep-hoc-ky-i-nhom-1-nam-hoc-2023-2024",
+      "source_title": "Danh sách giáo viên hướng dẫn khóa luận tốt nghiệp học kỳ I nhóm 1 năm học 2023 - 2024 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "tot-nghiep",
+  "year": "2023",
+  "discovered_at": "2026-12-09T22:11:29+07:00",
+  "docx_path": "docs/tot-nghiep/2023/9d630da3328a__danh-sach-giao-vien-huong-dan-khoa-luan-tot-nghiep-hoc-ky-i-nhom.docx",
+  "meta_path": "docs/tot-nghiep/2023/9d630da3328a__danh-sach-giao-vien-huong-dan-khoa-luan-tot-nghiep-hoc-ky-i-nhom.meta.json",
+  "download_url": "https://docs.google.com/spreadsheets/d/1QBWjPxNxLBH-rmnsUaau-mOfYYQQexmQ/export?format=xlsx",
+  "final_url": "https://doc-08-9c-sheets.googleusercontent.com/export/3ropqptqom1b57lc45egbob1oo/gqeq0jrvoq23eoee1j1e5p06t4/1796868340000/112771084637634554364/*/1QBWjPxNxLBH-rmnsUaau-mOfYYQQexmQ?format=xlsx",
+  "detected_type": "xlsx",
+  "converted_at": "2026-12-10T09:05:43+07:00",
+  "status": "ok",
+  "extraction_method": "openpyxl_to_docx",
+  "error": ""
+}

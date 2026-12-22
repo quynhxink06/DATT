@@ -1,0 +1,29 @@
+{
+  "doc_id": "5771205c7e60",
+  "drive_kind": "gsheet",
+  "drive_file_id": "1dKHFHBADEEjQfT2Mnsf-bxM3Z4CJ1uwh",
+  "target_url": "https://docs.google.com/spreadsheets/d/1dKHFHBADEEjQfT2Mnsf-bxM3Z4CJ1uwh/edit?usp=drive_link&ouid=112771084637634554364&rtpof=true&sd=true",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/danh-sach-giao-vien-huong-dan-khoa-luan-tot-nghiep-hoc-ky-i-nhom-2-nam-hoc-2023-2024",
+  "source_title": "DANH SÁCH GIÁO VIÊN HƯỚNG DẪN KHÓA LUẬN TỐT NGHIỆP HỌC KỲ I NHÓM 2 NĂM HỌC 2023-2024 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/danh-sach-giao-vien-huong-dan-khoa-luan-tot-nghiep-hoc-ky-i-nhom-2-nam-hoc-2023-2024",
+      "source_title": "DANH SÁCH GIÁO VIÊN HƯỚNG DẪN KHÓA LUẬN TỐT NGHIỆP HỌC KỲ I NHÓM 2 NĂM HỌC 2023-2024 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "tot-nghiep",
+  "year": "2023",
+  "discovered_at": "2026-12-09T22:07:43+07:00",
+  "docx_path": "docs/tot-nghiep/2023/5771205c7e60__danh-sach-giao-vien-huong-dan-khoa-luan-tot-nghiep-hoc-ky-i-nhom.docx",
+  "meta_path": "docs/tot-nghiep/2023/5771205c7e60__danh-sach-giao-vien-huong-dan-khoa-luan-tot-nghiep-hoc-ky-i-nhom.meta.json",
+  "download_url": "https://docs.google.com/spreadsheets/d/1dKHFHBADEEjQfT2Mnsf-bxM3Z4CJ1uwh/export?format=xlsx",
+  "final_url": "https://doc-14-9c-sheets.googleusercontent.com/export/3ropqptqom1b57lc45egbob1oo/4d4jkl2jrkqvdulh39jjrr36ro/1796868235000/112771084637634554364/*/1dKHFHBADEEjQfT2Mnsf-bxM3Z4CJ1uwh?format=xlsx",
+  "detected_type": "xlsx",
+  "converted_at": "2026-12-10T09:03:57+07:00",
+  "status": "ok",
+  "extraction_method": "openpyxl_to_docx",
+  "error": ""
+}

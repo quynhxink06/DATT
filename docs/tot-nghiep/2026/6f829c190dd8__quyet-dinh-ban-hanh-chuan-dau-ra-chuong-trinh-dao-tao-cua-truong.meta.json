@@ -1,0 +1,29 @@
+{
+  "doc_id": "6f829c190dd8",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1TNIhAzOiYXH3uHYmgN8ca5aYh3mCY0KB",
+  "target_url": "https://drive.google.com/file/d/1TNIhAzOiYXH3uHYmgN8ca5aYh3mCY0KB/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-ban-hanh-chuan-dau-ra-chuong-trinh-dao-tao-cua-truong-dai-hoc-thang-long",
+  "source_title": "QUYẾT ĐỊNH Ban hành Chuẩn đầu ra, chương trình đào tạo của Trường Đại học Thăng Long - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-ban-hanh-chuan-dau-ra-chuong-trinh-dao-tao-cua-truong-dai-hoc-thang-long",
+      "source_title": "QUYẾT ĐỊNH Ban hành Chuẩn đầu ra, chương trình đào tạo của Trường Đại học Thăng Long - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "quy chế",
+  "topic_slug": "tot-nghiep",
+  "year": "2026",
+  "discovered_at": "2026-12-10T00:21:08+07:00",
+  "docx_path": "docs/tot-nghiep/2026/6f829c190dd8__quyet-dinh-ban-hanh-chuan-dau-ra-chuong-trinh-dao-tao-cua-truong.docx",
+  "meta_path": "docs/tot-nghiep/2026/6f829c190dd8__quyet-dinh-ban-hanh-chuan-dau-ra-chuong-trinh-dao-tao-cua-truong.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1TNIhAzOiYXH3uHYmgN8ca5aYh3mCY0KB",
+  "final_url": "https://drive.usercontent.google.com/download?id=1TNIhAzOiYXH3uHYmgN8ca5aYh3mCY0KB&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T10:48:41+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pypdf_low_text_length",
+  "error": ""
+}

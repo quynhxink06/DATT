@@ -1,0 +1,29 @@
+{
+  "doc_id": "d43bc77e0ea5",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1rvSSAXG_VTAKLpvxJNHVKMyKdStkWzMG",
+  "target_url": "https://drive.google.com/file/d/1rvSSAXG_VTAKLpvxJNHVKMyKdStkWzMG/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-nop-khoa-luan-tot-nghiep-hoc-ky-iii-nam-hoc-2020-2021",
+  "source_title": "THÔNG BÁO Nộp khóa luận tốt nghiệp Học kỳ III năm học 2020 - 2021 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-nop-khoa-luan-tot-nghiep-hoc-ky-iii-nam-hoc-2020-2021",
+      "source_title": "THÔNG BÁO Nộp khóa luận tốt nghiệp Học kỳ III năm học 2020 - 2021 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "tot-nghiep",
+  "year": "2020",
+  "discovered_at": "2026-12-09T23:30:12+07:00",
+  "docx_path": "docs/tot-nghiep/2020/d43bc77e0ea5__thong-bao-nop-khoa-luan-tot-nghiep-hoc-ky-iii-nam-hoc-2020-2021.docx",
+  "meta_path": "docs/tot-nghiep/2020/d43bc77e0ea5__thong-bao-nop-khoa-luan-tot-nghiep-hoc-ky-iii-nam-hoc-2020-2021.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1rvSSAXG_VTAKLpvxJNHVKMyKdStkWzMG",
+  "final_url": "https://drive.usercontent.google.com/download?id=1rvSSAXG_VTAKLpvxJNHVKMyKdStkWzMG&export=download",
+  "detected_type": "docx",
+  "converted_at": "2026-12-10T09:39:25+07:00",
+  "status": "ok",
+  "extraction_method": "direct_docx",
+  "error": ""
+}

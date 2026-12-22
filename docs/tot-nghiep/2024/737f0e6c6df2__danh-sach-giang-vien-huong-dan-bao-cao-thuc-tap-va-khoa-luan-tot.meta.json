@@ -1,0 +1,29 @@
+{
+  "doc_id": "737f0e6c6df2",
+  "drive_kind": "gsheet",
+  "drive_file_id": "1iUg4GI-5wdWXDvzk4ToEGyI-9WbpYYRN",
+  "target_url": "https://docs.google.com/spreadsheets/d/1iUg4GI-5wdWXDvzk4ToEGyI-9WbpYYRN/edit?usp=sharing&ouid=112771084637634554364&rtpof=true&sd=true",
+  "target_title": "Legacy embedded document",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/danh-sach-giang-vien-huong-dan-bao-cao-thuc-tap-va-khoa-luan-tot-nghiep-ky-2-nhom-1-nam-hoc-2024-2025",
+  "source_title": "Danh sách giảng viên hướng dẫn báo cáo thực tập và khoá luận tốt nghiệp kỳ 2, nhóm 1, năm học 2024 - 2025 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/danh-sach-giang-vien-huong-dan-bao-cao-thuc-tap-va-khoa-luan-tot-nghiep-ky-2-nhom-1-nam-hoc-2024-2025",
+      "source_title": "Danh sách giảng viên hướng dẫn báo cáo thực tập và khoá luận tốt nghiệp kỳ 2, nhóm 1, năm học 2024 - 2025 - Thang Long University"
+    }
+  ],
+  "link_type": "document",
+  "topic": "học vụ",
+  "topic_slug": "tot-nghiep",
+  "year": "2024",
+  "discovered_at": "2026-12-09T21:05:24+07:00",
+  "docx_path": "docs/tot-nghiep/2024/737f0e6c6df2__danh-sach-giang-vien-huong-dan-bao-cao-thuc-tap-va-khoa-luan-tot.docx",
+  "meta_path": "docs/tot-nghiep/2024/737f0e6c6df2__danh-sach-giang-vien-huong-dan-bao-cao-thuc-tap-va-khoa-luan-tot.meta.json",
+  "download_url": "https://docs.google.com/spreadsheets/d/1iUg4GI-5wdWXDvzk4ToEGyI-9WbpYYRN/export?format=xlsx",
+  "final_url": "https://doc-0o-9c-sheets.googleusercontent.com/export/3ropqptqom1b57lc45egbob1oo/0j2k17lbbcv6nq1h3epn8q8uu4/1796861265000/112771084637634554364/*/1iUg4GI-5wdWXDvzk4ToEGyI-9WbpYYRN?format=xlsx",
+  "detected_type": "xlsx",
+  "converted_at": "2026-12-10T07:07:46+07:00",
+  "status": "ok",
+  "extraction_method": "openpyxl_compact_text",
+  "error": ""
+}

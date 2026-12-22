@@ -1,0 +1,29 @@
+{
+  "doc_id": "0916e0ab7385",
+  "drive_kind": "drive_file",
+  "drive_file_id": "17fk70JBlJ0WRTJHTe2UjMC5nSxRm_vto",
+  "target_url": "https://drive.google.com/file/d/17fk70JBlJ0WRTJHTe2UjMC5nSxRm_vto/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/danh-sach-sinh-vien-tot-nghiep-he-dai-hoc-he-vua-lam-vua-hoc-thang-06-nam-2019",
+  "source_title": "Danh sách sinh viên tốt nghiệp hệ Đại học hệ vừa làm vừa học tháng 06 năm 2019 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/danh-sach-sinh-vien-tot-nghiep-he-dai-hoc-he-vua-lam-vua-hoc-thang-06-nam-2019",
+      "source_title": "Danh sách sinh viên tốt nghiệp hệ Đại học hệ vừa làm vừa học tháng 06 năm 2019 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "tot-nghiep",
+  "year": "2019",
+  "discovered_at": "2026-12-10T00:17:54+07:00",
+  "docx_path": "docs/tot-nghiep/2019/0916e0ab7385__danh-sach-sinh-vien-tot-nghiep-he-dai-hoc-he-vua-lam-vua-hoc-tha.docx",
+  "meta_path": "docs/tot-nghiep/2019/0916e0ab7385__danh-sach-sinh-vien-tot-nghiep-he-dai-hoc-he-vua-lam-vua-hoc-tha.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=17fk70JBlJ0WRTJHTe2UjMC5nSxRm_vto",
+  "final_url": "https://drive.usercontent.google.com/download?id=17fk70JBlJ0WRTJHTe2UjMC5nSxRm_vto&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T10:35:28+07:00",
+  "status": "ok",
+  "extraction_method": "pdf2docx",
+  "error": ""
+}

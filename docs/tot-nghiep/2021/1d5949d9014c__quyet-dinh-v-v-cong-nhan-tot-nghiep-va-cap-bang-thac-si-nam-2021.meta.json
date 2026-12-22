@@ -1,0 +1,29 @@
+{
+  "doc_id": "1d5949d9014c",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1w7fXGkoOFUEkV4yypbo-hfznm8t0sfMz",
+  "target_url": "https://drive.google.com/file/d/1w7fXGkoOFUEkV4yypbo-hfznm8t0sfMz/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-v-v-cong-nhan-tot-nghiep-va-cap-bang-thac-si-nam-2021-dot-2",
+  "source_title": "QUYẾT ĐỊNH V/v Công nhận tốt nghiệp và cấp bằng thạc sĩ năm 2021 - đợt 2 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-v-v-cong-nhan-tot-nghiep-va-cap-bang-thac-si-nam-2021-dot-2",
+      "source_title": "QUYẾT ĐỊNH V/v Công nhận tốt nghiệp và cấp bằng thạc sĩ năm 2021 - đợt 2 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "quy chế",
+  "topic_slug": "tot-nghiep",
+  "year": "2021",
+  "discovered_at": "2026-12-09T23:30:12+07:00",
+  "docx_path": "docs/tot-nghiep/2021/1d5949d9014c__quyet-dinh-v-v-cong-nhan-tot-nghiep-va-cap-bang-thac-si-nam-2021.docx",
+  "meta_path": "docs/tot-nghiep/2021/1d5949d9014c__quyet-dinh-v-v-cong-nhan-tot-nghiep-va-cap-bang-thac-si-nam-2021.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1w7fXGkoOFUEkV4yypbo-hfznm8t0sfMz",
+  "final_url": "https://drive.usercontent.google.com/download?id=1w7fXGkoOFUEkV4yypbo-hfznm8t0sfMz&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T09:39:44+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pdf2docx_low_text_length",
+  "error": ""
+}

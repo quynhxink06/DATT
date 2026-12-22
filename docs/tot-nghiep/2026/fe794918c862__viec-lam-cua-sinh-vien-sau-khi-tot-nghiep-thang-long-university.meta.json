@@ -1,0 +1,29 @@
+{
+  "doc_id": "fe794918c862",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1ua8QtzqJNudXiVJYHJ9JRsi_nRw3R6bR",
+  "target_url": "https://drive.google.com/file/d/1ua8QtzqJNudXiVJYHJ9JRsi_nRw3R6bR/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/viec-lam-cua-sinh-vien-sau-khi-tot-nghiep",
+  "source_title": "Việc làm của sinh viên sau khi tốt nghiệp - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/viec-lam-cua-sinh-vien-sau-khi-tot-nghiep",
+      "source_title": "Việc làm của sinh viên sau khi tốt nghiệp - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "tot-nghiep",
+  "year": "2026",
+  "discovered_at": "2026-12-09T23:01:32+07:00",
+  "docx_path": "docs/tot-nghiep/2026/fe794918c862__viec-lam-cua-sinh-vien-sau-khi-tot-nghiep-thang-long-university.docx",
+  "meta_path": "docs/tot-nghiep/2026/fe794918c862__viec-lam-cua-sinh-vien-sau-khi-tot-nghiep-thang-long-university.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1ua8QtzqJNudXiVJYHJ9JRsi_nRw3R6bR",
+  "final_url": "https://drive.usercontent.google.com/download?id=1ua8QtzqJNudXiVJYHJ9JRsi_nRw3R6bR&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T08:33:21+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pdf2docx_low_text_length",
+  "error": ""
+}

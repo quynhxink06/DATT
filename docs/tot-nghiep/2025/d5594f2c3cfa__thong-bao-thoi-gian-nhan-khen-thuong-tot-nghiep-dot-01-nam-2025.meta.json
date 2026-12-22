@@ -1,0 +1,29 @@
+{
+  "doc_id": "d5594f2c3cfa",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1e7HLlNAZnCS89MIZXUhRiAz8bdkKosXH",
+  "target_url": "https://drive.google.com/file/d/1e7HLlNAZnCS89MIZXUhRiAz8bdkKosXH/preview",
+  "target_title": "Legacy embedded document",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-thoi-gian-nhan-khen-thuong-tot-nghiep-dot-01-nam-2025",
+  "source_title": "THÔNG BÁO Thời gian nhận khen thưởng tốt nghiệp đợt 01 năm 2025 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-thoi-gian-nhan-khen-thuong-tot-nghiep-dot-01-nam-2025",
+      "source_title": "THÔNG BÁO Thời gian nhận khen thưởng tốt nghiệp đợt 01 năm 2025 - Thang Long University"
+    }
+  ],
+  "link_type": "document",
+  "topic": "học vụ",
+  "topic_slug": "tot-nghiep",
+  "year": "2025",
+  "discovered_at": "2026-12-09T20:36:34+07:00",
+  "docx_path": "docs/tot-nghiep/2025/d5594f2c3cfa__thong-bao-thoi-gian-nhan-khen-thuong-tot-nghiep-dot-01-nam-2025.docx",
+  "meta_path": "docs/tot-nghiep/2025/d5594f2c3cfa__thong-bao-thoi-gian-nhan-khen-thuong-tot-nghiep-dot-01-nam-2025.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1e7HLlNAZnCS89MIZXUhRiAz8bdkKosXH",
+  "final_url": "https://drive.usercontent.google.com/download?id=1e7HLlNAZnCS89MIZXUhRiAz8bdkKosXH&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T06:46:31+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pdf2docx_low_text_length",
+  "error": ""
+}

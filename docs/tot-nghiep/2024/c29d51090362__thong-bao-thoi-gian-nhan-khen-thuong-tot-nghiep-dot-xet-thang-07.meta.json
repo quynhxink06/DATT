@@ -1,0 +1,29 @@
+{
+  "doc_id": "c29d51090362",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1pHXm643hSJYh4aL3bURjOrvaEb8oghq5",
+  "target_url": "https://drive.google.com/file/d/1pHXm643hSJYh4aL3bURjOrvaEb8oghq5/preview",
+  "target_title": "Legacy embedded document",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-thoi-gian-nhan-khen-thuong-tot-nghiep-dot-xet-thang-07-2024",
+  "source_title": "THÔNG BÁO Thời gian nhận khen thưởng tốt nghiệp đợt xét tháng 07/2024 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-thoi-gian-nhan-khen-thuong-tot-nghiep-dot-xet-thang-07-2024",
+      "source_title": "THÔNG BÁO Thời gian nhận khen thưởng tốt nghiệp đợt xét tháng 07/2024 - Thang Long University"
+    }
+  ],
+  "link_type": "document",
+  "topic": "học vụ",
+  "topic_slug": "tot-nghiep",
+  "year": "2024",
+  "discovered_at": "2026-12-09T21:07:26+07:00",
+  "docx_path": "docs/tot-nghiep/2024/c29d51090362__thong-bao-thoi-gian-nhan-khen-thuong-tot-nghiep-dot-xet-thang-07.docx",
+  "meta_path": "docs/tot-nghiep/2024/c29d51090362__thong-bao-thoi-gian-nhan-khen-thuong-tot-nghiep-dot-xet-thang-07.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1pHXm643hSJYh4aL3bURjOrvaEb8oghq5",
+  "final_url": "https://drive.usercontent.google.com/download?id=1pHXm643hSJYh4aL3bURjOrvaEb8oghq5&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T07:08:11+07:00",
+  "status": "ok",
+  "extraction_method": "pdf2docx",
+  "error": ""
+}

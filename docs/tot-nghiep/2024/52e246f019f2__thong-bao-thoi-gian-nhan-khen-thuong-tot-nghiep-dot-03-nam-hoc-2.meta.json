@@ -1,0 +1,29 @@
+{
+  "doc_id": "52e246f019f2",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1OiJfNnzdtNoXgZoh1U2Zu8yLt5Kzpx_i",
+  "target_url": "https://drive.google.com/file/d/1OiJfNnzdtNoXgZoh1U2Zu8yLt5Kzpx_i/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-thoi-gian-nhan-khen-thuong-tot-nghiep-dot-03-nam-hoc-2024-2025",
+  "source_title": "THÔNG BÁO Thời gian nhận khen thưởng tốt nghiệp đợt 03 năm học 2024 - 2025",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-thoi-gian-nhan-khen-thuong-tot-nghiep-dot-03-nam-hoc-2024-2025",
+      "source_title": "THÔNG BÁO Thời gian nhận khen thưởng tốt nghiệp đợt 03 năm học 2024 - 2025"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "tot-nghiep",
+  "year": "2024",
+  "discovered_at": "2026-12-09T00:26:00+07:00",
+  "docx_path": "docs/tot-nghiep/2024/52e246f019f2__thong-bao-thoi-gian-nhan-khen-thuong-tot-nghiep-dot-03-nam-hoc-2.docx",
+  "meta_path": "docs/tot-nghiep/2024/52e246f019f2__thong-bao-thoi-gian-nhan-khen-thuong-tot-nghiep-dot-03-nam-hoc-2.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1OiJfNnzdtNoXgZoh1U2Zu8yLt5Kzpx_i",
+  "final_url": "https://drive.usercontent.google.com/download?id=1OiJfNnzdtNoXgZoh1U2Zu8yLt5Kzpx_i&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-09T22:32:15+07:00",
+  "status": "ok",
+  "extraction_method": "pdf2docx",
+  "error": ""
+}

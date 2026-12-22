@@ -1,0 +1,29 @@
+{
+  "doc_id": "db4db29f4342",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1Khg1CgFbyYxsb7eYlo6-Beg1OKOxbclp",
+  "target_url": "https://drive.google.com/file/d/1Khg1CgFbyYxsb7eYlo6-Beg1OKOxbclp/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-ke-hoach-tot-nghiep-thac-si-thang-12-nam-2023",
+  "source_title": "Thông báo Kế hoạch tốt nghiệp Thạc sĩ tháng 12 năm 2023 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-ke-hoach-tot-nghiep-thac-si-thang-12-nam-2023",
+      "source_title": "Thông báo Kế hoạch tốt nghiệp Thạc sĩ tháng 12 năm 2023 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "tot-nghiep",
+  "year": "2023",
+  "discovered_at": "2026-12-09T21:55:01+07:00",
+  "docx_path": "docs/tot-nghiep/2023/db4db29f4342__thong-bao-ke-hoach-tot-nghiep-thac-si-thang-12-nam-2023-thang-lo.docx",
+  "meta_path": "docs/tot-nghiep/2023/db4db29f4342__thong-bao-ke-hoach-tot-nghiep-thac-si-thang-12-nam-2023-thang-lo.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1Khg1CgFbyYxsb7eYlo6-Beg1OKOxbclp",
+  "final_url": "https://drive.usercontent.google.com/download?id=1Khg1CgFbyYxsb7eYlo6-Beg1OKOxbclp&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T08:50:04+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pdf2docx_low_text_length",
+  "error": ""
+}

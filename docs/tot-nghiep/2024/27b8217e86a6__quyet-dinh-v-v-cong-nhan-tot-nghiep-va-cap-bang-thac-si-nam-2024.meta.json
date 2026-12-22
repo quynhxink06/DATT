@@ -1,0 +1,29 @@
+{
+  "doc_id": "27b8217e86a6",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1cJfM3oACd2G189qRcZZEJU4-UwY1V1p4",
+  "target_url": "https://drive.google.com/file/d/1cJfM3oACd2G189qRcZZEJU4-UwY1V1p4/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-v-v-cong-nhan-tot-nghiep-va-cap-bang-thac-si-nam-2024-dot-1",
+  "source_title": "QUYẾT ĐỊNH V/v Công nhận tốt nghiệp và cấp bằng thạc sĩ năm 2024 - đợt 1 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-v-v-cong-nhan-tot-nghiep-va-cap-bang-thac-si-nam-2024-dot-1",
+      "source_title": "QUYẾT ĐỊNH V/v Công nhận tốt nghiệp và cấp bằng thạc sĩ năm 2024 - đợt 1 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "quy chế",
+  "topic_slug": "tot-nghiep",
+  "year": "2024",
+  "discovered_at": "2026-12-09T21:34:13+07:00",
+  "docx_path": "docs/tot-nghiep/2024/27b8217e86a6__quyet-dinh-v-v-cong-nhan-tot-nghiep-va-cap-bang-thac-si-nam-2024.docx",
+  "meta_path": "docs/tot-nghiep/2024/27b8217e86a6__quyet-dinh-v-v-cong-nhan-tot-nghiep-va-cap-bang-thac-si-nam-2024.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1cJfM3oACd2G189qRcZZEJU4-UwY1V1p4",
+  "final_url": "https://drive.usercontent.google.com/download?id=1cJfM3oACd2G189qRcZZEJU4-UwY1V1p4&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T08:32:51+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pdf2docx_low_text_length",
+  "error": ""
+}

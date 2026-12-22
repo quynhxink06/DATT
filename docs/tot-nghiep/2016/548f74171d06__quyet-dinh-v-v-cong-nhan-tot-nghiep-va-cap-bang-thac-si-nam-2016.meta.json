@@ -1,0 +1,29 @@
+{
+  "doc_id": "548f74171d06",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1XK8XDbhuXI6s1xIffe9MXMwaGmW2tjzH",
+  "target_url": "https://drive.google.com/file/d/1XK8XDbhuXI6s1xIffe9MXMwaGmW2tjzH/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-v-v-cong-nhan-tot-nghiep-va-cap-bang-thac-si-nam-2016",
+  "source_title": "QUYẾT ĐỊNH V/v công nhận tốt nghiệp và cấp bằng Thạc sĩ năm 2016 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-v-v-cong-nhan-tot-nghiep-va-cap-bang-thac-si-nam-2016",
+      "source_title": "QUYẾT ĐỊNH V/v công nhận tốt nghiệp và cấp bằng Thạc sĩ năm 2016 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "quy chế",
+  "topic_slug": "tot-nghiep",
+  "year": "2016",
+  "discovered_at": "2026-12-10T00:21:08+07:00",
+  "docx_path": "docs/tot-nghiep/2016/548f74171d06__quyet-dinh-v-v-cong-nhan-tot-nghiep-va-cap-bang-thac-si-nam-2016.docx",
+  "meta_path": "docs/tot-nghiep/2016/548f74171d06__quyet-dinh-v-v-cong-nhan-tot-nghiep-va-cap-bang-thac-si-nam-2016.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1XK8XDbhuXI6s1xIffe9MXMwaGmW2tjzH",
+  "final_url": "https://drive.usercontent.google.com/download?id=1XK8XDbhuXI6s1xIffe9MXMwaGmW2tjzH&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T10:51:00+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pdf2docx_low_text_length",
+  "error": ""
+}

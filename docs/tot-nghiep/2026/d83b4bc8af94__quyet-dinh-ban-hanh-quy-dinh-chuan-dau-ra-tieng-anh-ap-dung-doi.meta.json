@@ -1,0 +1,29 @@
+{
+  "doc_id": "d83b4bc8af94",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1syL8ryGhcyu3dLFw93K5_8IN0-M_4o5l",
+  "target_url": "https://drive.google.com/file/d/1syL8ryGhcyu3dLFw93K5_8IN0-M_4o5l/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-ban-hanh-quy-dinh-chuan-dau-ra-tieng-anh-ap-dung-doi-voi-sinh-vien-dai-hoc-chinh-quy-khoa-26",
+  "source_title": "QUYẾT ĐỊNH Ban hành Quy định chuẩn đầu ra Tiếng Anh áp dụng đối với sinh viên Đại học chính quy khoá <=26 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-ban-hanh-quy-dinh-chuan-dau-ra-tieng-anh-ap-dung-doi-voi-sinh-vien-dai-hoc-chinh-quy-khoa-26",
+      "source_title": "QUYẾT ĐỊNH Ban hành Quy định chuẩn đầu ra Tiếng Anh áp dụng đối với sinh viên Đại học chính quy khoá <=26 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "quy chế",
+  "topic_slug": "tot-nghiep",
+  "year": "2026",
+  "discovered_at": "2026-12-10T00:21:08+07:00",
+  "docx_path": "docs/tot-nghiep/2026/d83b4bc8af94__quyet-dinh-ban-hanh-quy-dinh-chuan-dau-ra-tieng-anh-ap-dung-doi.docx",
+  "meta_path": "docs/tot-nghiep/2026/d83b4bc8af94__quyet-dinh-ban-hanh-quy-dinh-chuan-dau-ra-tieng-anh-ap-dung-doi.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1syL8ryGhcyu3dLFw93K5_8IN0-M_4o5l",
+  "final_url": "https://drive.usercontent.google.com/download?id=1syL8ryGhcyu3dLFw93K5_8IN0-M_4o5l&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T10:48:35+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pdf2docx_garbage_ocr_layer(vi_ratio=0.0000,garbage=33/934)",
+  "error": ""
+}

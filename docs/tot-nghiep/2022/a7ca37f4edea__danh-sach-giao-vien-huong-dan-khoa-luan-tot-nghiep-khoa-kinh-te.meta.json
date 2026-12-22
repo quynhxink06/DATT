@@ -1,0 +1,29 @@
+{
+  "doc_id": "a7ca37f4edea",
+  "drive_kind": "gsheet",
+  "drive_file_id": "1dj-Ccjfp9Ystdlf4-2PtguPZ4y6_YCRV",
+  "target_url": "https://docs.google.com/spreadsheets/d/1dj-Ccjfp9Ystdlf4-2PtguPZ4y6_YCRV/edit?usp=share_link&ouid=112771084637634554364&rtpof=true&sd=true",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/danh-sach-giao-vien-huong-dan-khoa-luan-tot-nghiep-khoa-kinh-te-quan-ly-hoc-ky-ii-nhom-2-nam-hoc-2022-2023",
+  "source_title": "DANH SÁCH GIÁO VIÊN HƯỚNG DẪN KHÓA LUẬN TỐT NGHIỆP KHOA KINH TẾ QUẢN LÝ HỌC KỲ II NHÓM 2 NĂM HỌC 2022-2023 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/danh-sach-giao-vien-huong-dan-khoa-luan-tot-nghiep-khoa-kinh-te-quan-ly-hoc-ky-ii-nhom-2-nam-hoc-2022-2023",
+      "source_title": "DANH SÁCH GIÁO VIÊN HƯỚNG DẪN KHÓA LUẬN TỐT NGHIỆP KHOA KINH TẾ QUẢN LÝ HỌC KỲ II NHÓM 2 NĂM HỌC 2022-2023 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "tot-nghiep",
+  "year": "2022",
+  "discovered_at": "2026-12-09T22:36:50+07:00",
+  "docx_path": "docs/tot-nghiep/2022/a7ca37f4edea__danh-sach-giao-vien-huong-dan-khoa-luan-tot-nghiep-khoa-kinh-te.docx",
+  "meta_path": "docs/tot-nghiep/2022/a7ca37f4edea__danh-sach-giao-vien-huong-dan-khoa-luan-tot-nghiep-khoa-kinh-te.meta.json",
+  "download_url": "https://docs.google.com/spreadsheets/d/1dj-Ccjfp9Ystdlf4-2PtguPZ4y6_YCRV/export?format=xlsx",
+  "final_url": "https://doc-0g-9c-sheets.googleusercontent.com/export/3ropqptqom1b57lc45egbob1oo/vmn1a58nr1911cbf9pfne41bf4/1796870265000/112771084637634554364/*/1dj-Ccjfp9Ystdlf4-2PtguPZ4y6_YCRV?format=xlsx",
+  "detected_type": "xlsx",
+  "converted_at": "2026-12-10T09:37:46+07:00",
+  "status": "ok",
+  "extraction_method": "openpyxl_to_docx",
+  "error": ""
+}

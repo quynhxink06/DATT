@@ -1,0 +1,29 @@
+{
+  "doc_id": "37cb9fe64007",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1VlKopjvGGsvy1fMrrk-bAO2536g1NeLu",
+  "target_url": "https://drive.google.com/file/d/1VlKopjvGGsvy1fMrrk-bAO2536g1NeLu/preview",
+  "target_title": "Legacy embedded document",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-to-chuc-thi-chuan-dau-ra-tieng-anh-noi-bo-dot-thang-10-2024",
+  "source_title": "THÔNG BÁO Tổ chức thi chuẩn đầu ra Tiếng Anh nội bộ đợt tháng 10/2024 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-to-chuc-thi-chuan-dau-ra-tieng-anh-noi-bo-dot-thang-10-2024",
+      "source_title": "THÔNG BÁO Tổ chức thi chuẩn đầu ra Tiếng Anh nội bộ đợt tháng 10/2024 - Thang Long University"
+    }
+  ],
+  "link_type": "document",
+  "topic": "học vụ",
+  "topic_slug": "tot-nghiep",
+  "year": "2024",
+  "discovered_at": "2026-12-09T21:07:26+07:00",
+  "docx_path": "docs/tot-nghiep/2024/37cb9fe64007__thong-bao-to-chuc-thi-chuan-dau-ra-tieng-anh-noi-bo-dot-thang-10.docx",
+  "meta_path": "docs/tot-nghiep/2024/37cb9fe64007__thong-bao-to-chuc-thi-chuan-dau-ra-tieng-anh-noi-bo-dot-thang-10.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1VlKopjvGGsvy1fMrrk-bAO2536g1NeLu",
+  "final_url": "https://drive.usercontent.google.com/download?id=1VlKopjvGGsvy1fMrrk-bAO2536g1NeLu&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T07:09:35+07:00",
+  "status": "ok",
+  "extraction_method": "pdf2docx",
+  "error": ""
+}

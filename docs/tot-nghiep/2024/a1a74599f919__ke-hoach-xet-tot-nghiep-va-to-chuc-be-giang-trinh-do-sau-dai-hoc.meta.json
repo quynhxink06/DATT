@@ -1,0 +1,29 @@
+{
+  "doc_id": "a1a74599f919",
+  "drive_kind": "drive_file",
+  "drive_file_id": "10dwPk4LB5sPzTZ1_5lz80heC7RU47FD9",
+  "target_url": "https://drive.google.com/file/d/10dwPk4LB5sPzTZ1_5lz80heC7RU47FD9/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/ke-hoach-xet-tot-nghiep-va-to-chuc-be-giang-trinh-do-sau-dai-hoc-nam-2024",
+  "source_title": "Kế hoạch xét tốt nghiệp và tổ chức bế giảng trình độ sau đại học năm 2024 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/ke-hoach-xet-tot-nghiep-va-to-chuc-be-giang-trinh-do-sau-dai-hoc-nam-2024",
+      "source_title": "Kế hoạch xét tốt nghiệp và tổ chức bế giảng trình độ sau đại học năm 2024 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "tot-nghiep",
+  "year": "2024",
+  "discovered_at": "2026-12-09T21:39:37+07:00",
+  "docx_path": "docs/tot-nghiep/2024/a1a74599f919__ke-hoach-xet-tot-nghiep-va-to-chuc-be-giang-trinh-do-sau-dai-hoc.docx",
+  "meta_path": "docs/tot-nghiep/2024/a1a74599f919__ke-hoach-xet-tot-nghiep-va-to-chuc-be-giang-trinh-do-sau-dai-hoc.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=10dwPk4LB5sPzTZ1_5lz80heC7RU47FD9",
+  "final_url": "https://drive.usercontent.google.com/download?id=10dwPk4LB5sPzTZ1_5lz80heC7RU47FD9&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T08:35:26+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pdf2docx_low_text_length",
+  "error": ""
+}

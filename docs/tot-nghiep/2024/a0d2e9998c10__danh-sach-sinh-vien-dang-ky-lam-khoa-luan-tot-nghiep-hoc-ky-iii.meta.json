@@ -1,0 +1,29 @@
+{
+  "doc_id": "a0d2e9998c10",
+  "drive_kind": "gsheet",
+  "drive_file_id": "1v8tcfwmJvc8EkZSPQunUGAwjWPgPB11O",
+  "target_url": "https://docs.google.com/spreadsheets/d/1v8tcfwmJvc8EkZSPQunUGAwjWPgPB11O/edit?usp=drive_link&ouid=112771084637634554364&rtpof=true&sd=true",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/danh-sach-sinh-vien-dang-ky-lam-khoa-luan-tot-nghiep-hoc-ky-iii-nhom-1-nam-hoc-2024-2025",
+  "source_title": "Danh sách sinh viên đăng ký làm Khóa luận tốt nghiệp Học kỳ III nhóm 1 năm học 2024-2025 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/danh-sach-sinh-vien-dang-ky-lam-khoa-luan-tot-nghiep-hoc-ky-iii-nhom-1-nam-hoc-2024-2025",
+      "source_title": "Danh sách sinh viên đăng ký làm Khóa luận tốt nghiệp Học kỳ III nhóm 1 năm học 2024-2025 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "tot-nghiep",
+  "year": "2024",
+  "discovered_at": "2026-12-09T20:52:52+07:00",
+  "docx_path": "docs/tot-nghiep/2024/a0d2e9998c10__danh-sach-sinh-vien-dang-ky-lam-khoa-luan-tot-nghiep-hoc-ky-iii.docx",
+  "meta_path": "docs/tot-nghiep/2024/a0d2e9998c10__danh-sach-sinh-vien-dang-ky-lam-khoa-luan-tot-nghiep-hoc-ky-iii.meta.json",
+  "download_url": "https://docs.google.com/spreadsheets/d/1v8tcfwmJvc8EkZSPQunUGAwjWPgPB11O/export?format=xlsx",
+  "final_url": "https://doc-10-9c-sheets.googleusercontent.com/export/3ropqptqom1b57lc45egbob1oo/bm2gnij9a9djkdsag10qghd61k/1796860710000/112771084637634554364/*/1v8tcfwmJvc8EkZSPQunUGAwjWPgPB11O?format=xlsx",
+  "detected_type": "xlsx",
+  "converted_at": "2026-12-10T06:58:27+07:00",
+  "status": "ok",
+  "extraction_method": "openpyxl_compact_text",
+  "error": ""
+}

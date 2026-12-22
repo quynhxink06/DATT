@@ -1,0 +1,29 @@
+{
+  "doc_id": "fbee5682f814",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1E9ylDngMYKDO1jUzFaJHoBPvEFwdc3F1",
+  "target_url": "https://drive.google.com/file/d/1E9ylDngMYKDO1jUzFaJHoBPvEFwdc3F1/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-nhan-ho-so-xet-tot-nghiep-he-chinh-quy-dot-thang-1-nam-2024",
+  "source_title": "THÔNG BÁO Nhận hồ sơ xét tốt nghiệp hệ chính quy đợt tháng 1 năm 2024 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-nhan-ho-so-xet-tot-nghiep-he-chinh-quy-dot-thang-1-nam-2024",
+      "source_title": "THÔNG BÁO Nhận hồ sơ xét tốt nghiệp hệ chính quy đợt tháng 1 năm 2024 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "tot-nghiep",
+  "year": "2024",
+  "discovered_at": "2026-12-09T21:53:07+07:00",
+  "docx_path": "docs/tot-nghiep/2024/fbee5682f814__thong-bao-nhan-ho-so-xet-tot-nghiep-he-chinh-quy-dot-thang-1-nam.docx",
+  "meta_path": "docs/tot-nghiep/2024/fbee5682f814__thong-bao-nhan-ho-so-xet-tot-nghiep-he-chinh-quy-dot-thang-1-nam.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1E9ylDngMYKDO1jUzFaJHoBPvEFwdc3F1",
+  "final_url": "https://drive.usercontent.google.com/download?id=1E9ylDngMYKDO1jUzFaJHoBPvEFwdc3F1&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T08:45:07+07:00",
+  "status": "ok",
+  "extraction_method": "pdf2docx",
+  "error": ""
+}

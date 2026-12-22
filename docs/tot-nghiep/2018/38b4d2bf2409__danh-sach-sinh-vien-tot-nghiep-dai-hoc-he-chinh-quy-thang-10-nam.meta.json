@@ -1,0 +1,29 @@
+{
+  "doc_id": "38b4d2bf2409",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1UAK6Lu937adSXJgWfZ4mcFwiUvZCE-Ex",
+  "target_url": "https://drive.google.com/file/d/1UAK6Lu937adSXJgWfZ4mcFwiUvZCE-Ex/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/danh-sach-sinh-vien-tot-nghiep-dai-hoc-he-chinh-quy-thang-10-nam-2018",
+  "source_title": "Danh sách sinh viên tốt nghiệp Đại học hệ chính quy tháng 10 năm 2018 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/danh-sach-sinh-vien-tot-nghiep-dai-hoc-he-chinh-quy-thang-10-nam-2018",
+      "source_title": "Danh sách sinh viên tốt nghiệp Đại học hệ chính quy tháng 10 năm 2018 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "tot-nghiep",
+  "year": "2018",
+  "discovered_at": "2026-12-10T00:19:27+07:00",
+  "docx_path": "docs/tot-nghiep/2018/38b4d2bf2409__danh-sach-sinh-vien-tot-nghiep-dai-hoc-he-chinh-quy-thang-10-nam.docx",
+  "meta_path": "docs/tot-nghiep/2018/38b4d2bf2409__danh-sach-sinh-vien-tot-nghiep-dai-hoc-he-chinh-quy-thang-10-nam.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1UAK6Lu937adSXJgWfZ4mcFwiUvZCE-Ex",
+  "final_url": "https://drive.usercontent.google.com/download?id=1UAK6Lu937adSXJgWfZ4mcFwiUvZCE-Ex&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T10:42:30+07:00",
+  "status": "ok",
+  "extraction_method": "pypdf_text",
+  "error": ""
+}

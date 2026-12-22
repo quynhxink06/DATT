@@ -1,0 +1,29 @@
+{
+  "doc_id": "c7b9b51dcef9",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1Lra78OzxRT-f3AvT_cgxeiCcL_0BBVrE",
+  "target_url": "https://drive.google.com/file/d/1Lra78OzxRT-f3AvT_cgxeiCcL_0BBVrE/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-on-va-thi-cho-sinh-vien-chua-tot-nghiep-khoa-27",
+  "source_title": "THÔNG BÁO Ôn và thi cho sinh viên chưa tốt nghiệp khóa ≤ 27 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-on-va-thi-cho-sinh-vien-chua-tot-nghiep-khoa-27",
+      "source_title": "THÔNG BÁO Ôn và thi cho sinh viên chưa tốt nghiệp khóa ≤ 27 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "tot-nghiep",
+  "year": "2026",
+  "discovered_at": "2026-12-10T00:11:05+07:00",
+  "docx_path": "docs/tot-nghiep/2026/c7b9b51dcef9__thong-bao-on-va-thi-cho-sinh-vien-chua-tot-nghiep-khoa-27-thang.docx",
+  "meta_path": "docs/tot-nghiep/2026/c7b9b51dcef9__thong-bao-on-va-thi-cho-sinh-vien-chua-tot-nghiep-khoa-27-thang.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1Lra78OzxRT-f3AvT_cgxeiCcL_0BBVrE",
+  "final_url": "https://drive.usercontent.google.com/download?id=1Lra78OzxRT-f3AvT_cgxeiCcL_0BBVrE&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T10:07:11+07:00",
+  "status": "ok",
+  "extraction_method": "pdf2docx",
+  "error": ""
+}

@@ -1,0 +1,29 @@
+{
+  "doc_id": "337e6ed8fc35",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1Q8pIr2erMWJx1V5lmS25jLWEpAudBjsb",
+  "target_url": "https://drive.google.com/file/d/1Q8pIr2erMWJx1V5lmS25jLWEpAudBjsb/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-nhan-ho-so-xet-tot-nghiep-he-chinh-quy-dot-4-nam-2025",
+  "source_title": "THÔNG BÁO Nhận hồ sơ xét tốt nghiệp hệ chính quy đợt 4 năm 2025",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-nhan-ho-so-xet-tot-nghiep-he-chinh-quy-dot-4-nam-2025",
+      "source_title": "THÔNG BÁO Nhận hồ sơ xét tốt nghiệp hệ chính quy đợt 4 năm 2025"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "tot-nghiep",
+  "year": "2025",
+  "discovered_at": "2026-12-09T00:26:00+07:00",
+  "docx_path": "docs/tot-nghiep/2025/337e6ed8fc35__thong-bao-nhan-ho-so-xet-tot-nghiep-he-chinh-quy-dot-4-nam-2025.docx",
+  "meta_path": "docs/tot-nghiep/2025/337e6ed8fc35__thong-bao-nhan-ho-so-xet-tot-nghiep-he-chinh-quy-dot-4-nam-2025.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1Q8pIr2erMWJx1V5lmS25jLWEpAudBjsb",
+  "final_url": "https://drive.usercontent.google.com/download?id=1Q8pIr2erMWJx1V5lmS25jLWEpAudBjsb&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-09T22:32:32+07:00",
+  "status": "ok",
+  "extraction_method": "pdf2docx",
+  "error": ""
+}

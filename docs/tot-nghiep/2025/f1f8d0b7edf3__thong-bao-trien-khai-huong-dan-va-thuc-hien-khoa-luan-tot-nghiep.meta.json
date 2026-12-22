@@ -1,0 +1,29 @@
+{
+  "doc_id": "f1f8d0b7edf3",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1z3o9WEyZMf788oLP90auWLe1fRiwvPNj",
+  "target_url": "https://drive.google.com/file/d/1z3o9WEyZMf788oLP90auWLe1fRiwvPNj/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-trien-khai-huong-dan-va-thuc-hien-khoa-luan-tot-nghiep-nganh-ngon-ngu-anh-hoc-ky-i-nam-hoc-2025-2026",
+  "source_title": "THÔNG BÁO Triển khai hướng dẫn và thực hiện khoá luận tốt nghiệp ngành Ngôn ngữ Anh học kỳ I, năm học 2025 - 2026",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-trien-khai-huong-dan-va-thuc-hien-khoa-luan-tot-nghiep-nganh-ngon-ngu-anh-hoc-ky-i-nam-hoc-2025-2026",
+      "source_title": "THÔNG BÁO Triển khai hướng dẫn và thực hiện khoá luận tốt nghiệp ngành Ngôn ngữ Anh học kỳ I, năm học 2025 - 2026"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "tot-nghiep",
+  "year": "2025",
+  "discovered_at": "2026-12-09T00:30:00+07:00",
+  "docx_path": "docs/tot-nghiep/2025/f1f8d0b7edf3__thong-bao-trien-khai-huong-dan-va-thuc-hien-khoa-luan-tot-nghiep.docx",
+  "meta_path": "docs/tot-nghiep/2025/f1f8d0b7edf3__thong-bao-trien-khai-huong-dan-va-thuc-hien-khoa-luan-tot-nghiep.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1z3o9WEyZMf788oLP90auWLe1fRiwvPNj",
+  "final_url": "https://drive.usercontent.google.com/download?id=1z3o9WEyZMf788oLP90auWLe1fRiwvPNj&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-09T22:45:11+07:00",
+  "status": "ok",
+  "extraction_method": "pdf2docx",
+  "error": ""
+}

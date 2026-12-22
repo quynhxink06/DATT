@@ -1,0 +1,29 @@
+{
+  "doc_id": "38bd8e3eb3da",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1hx5Zxv4G_lMAjtRUGSq2FdnCY2I5m3s8",
+  "target_url": "https://drive.google.com/file/d/1hx5Zxv4G_lMAjtRUGSq2FdnCY2I5m3s8/preview",
+  "target_title": "Legacy embedded document",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-v-v-ban-hanh-chuan-dau-ra-chuong-trinh-dao-tao-nganh-quan-tri-kinh-doanh-trinh-do-tien-si-2024",
+  "source_title": "QUYẾT ĐỊNH V/v Ban hành Chuẩn đầu ra chương trình đào tạo ngành Quản trị kinh doanh trình độ Tiến sĩ 2024 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-v-v-ban-hanh-chuan-dau-ra-chuong-trinh-dao-tao-nganh-quan-tri-kinh-doanh-trinh-do-tien-si-2024",
+      "source_title": "QUYẾT ĐỊNH V/v Ban hành Chuẩn đầu ra chương trình đào tạo ngành Quản trị kinh doanh trình độ Tiến sĩ 2024 - Thang Long University"
+    }
+  ],
+  "link_type": "document",
+  "topic": "quy chế",
+  "topic_slug": "tot-nghiep",
+  "year": "2024",
+  "discovered_at": "2026-12-09T21:47:13+07:00",
+  "docx_path": "docs/tot-nghiep/2024/38bd8e3eb3da__quyet-dinh-v-v-ban-hanh-chuan-dau-ra-chuong-trinh-dao-tao-nganh.docx",
+  "meta_path": "docs/tot-nghiep/2024/38bd8e3eb3da__quyet-dinh-v-v-ban-hanh-chuan-dau-ra-chuong-trinh-dao-tao-nganh.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1hx5Zxv4G_lMAjtRUGSq2FdnCY2I5m3s8",
+  "final_url": "https://drive.usercontent.google.com/download?id=1hx5Zxv4G_lMAjtRUGSq2FdnCY2I5m3s8&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T08:39:29+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pypdf_low_text_length",
+  "error": ""
+}

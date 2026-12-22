@@ -1,0 +1,29 @@
+{
+  "doc_id": "59c321d75a41",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1xLD42Hd_QtW89g6CpUhvXyjTvJGv0mVv",
+  "target_url": "https://drive.google.com/file/d/1xLD42Hd_QtW89g6CpUhvXyjTvJGv0mVv/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-v-v-nhan-ket-qua-xet-tot-nghiep-kiem-tra-bang-diem-du-kien-tot-nghiep-danh-cho-sinh-vien-da-nop-ho-so-xet-tot-nghiep-dot-3-nam-2025",
+  "source_title": "THÔNG BÁO V/v nhận kết quả xét tốt nghiệp, kiểm tra bảng điểm dự kiến tốt nghiệp dành cho sinh viên đã nộp Hồ sơ xét tốt nghiệp đợt 3 năm 2025",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-v-v-nhan-ket-qua-xet-tot-nghiep-kiem-tra-bang-diem-du-kien-tot-nghiep-danh-cho-sinh-vien-da-nop-ho-so-xet-tot-nghiep-dot-3-nam-2025",
+      "source_title": "THÔNG BÁO V/v nhận kết quả xét tốt nghiệp, kiểm tra bảng điểm dự kiến tốt nghiệp dành cho sinh viên đã nộp Hồ sơ xét tốt nghiệp đợt 3 năm 2025"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "tot-nghiep",
+  "year": "2025",
+  "discovered_at": "2026-12-09T00:29:00+07:00",
+  "docx_path": "docs/tot-nghiep/2025/59c321d75a41__thong-bao-v-v-nhan-ket-qua-xet-tot-nghiep-kiem-tra-bang-diem-du.docx",
+  "meta_path": "docs/tot-nghiep/2025/59c321d75a41__thong-bao-v-v-nhan-ket-qua-xet-tot-nghiep-kiem-tra-bang-diem-du.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1xLD42Hd_QtW89g6CpUhvXyjTvJGv0mVv",
+  "final_url": "https://drive.usercontent.google.com/download?id=1xLD42Hd_QtW89g6CpUhvXyjTvJGv0mVv&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-09T22:40:03+07:00",
+  "status": "ok",
+  "extraction_method": "pdf2docx",
+  "error": ""
+}

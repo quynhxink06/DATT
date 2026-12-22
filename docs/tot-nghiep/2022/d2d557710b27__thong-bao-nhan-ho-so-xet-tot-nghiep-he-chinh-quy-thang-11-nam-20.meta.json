@@ -1,0 +1,29 @@
+{
+  "doc_id": "d2d557710b27",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1o_JCsc5HgEWv2pJkB_mEvlnwji_cTl6X",
+  "target_url": "https://drive.google.com/file/d/1o_JCsc5HgEWv2pJkB_mEvlnwji_cTl6X/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-nhan-ho-so-xet-tot-nghiep-he-chinh-quy-thang-11-nam-2022",
+  "source_title": "THÔNG BÁO Nhận hồ sơ xét tốt nghiệp hệ chính quy tháng 11 năm 2022 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-nhan-ho-so-xet-tot-nghiep-he-chinh-quy-thang-11-nam-2022",
+      "source_title": "THÔNG BÁO Nhận hồ sơ xét tốt nghiệp hệ chính quy tháng 11 năm 2022 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "tot-nghiep",
+  "year": "2022",
+  "discovered_at": "2026-12-09T22:43:31+07:00",
+  "docx_path": "docs/tot-nghiep/2022/d2d557710b27__thong-bao-nhan-ho-so-xet-tot-nghiep-he-chinh-quy-thang-11-nam-20.docx",
+  "meta_path": "docs/tot-nghiep/2022/d2d557710b27__thong-bao-nhan-ho-so-xet-tot-nghiep-he-chinh-quy-thang-11-nam-20.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1o_JCsc5HgEWv2pJkB_mEvlnwji_cTl6X",
+  "final_url": "https://drive.usercontent.google.com/download?id=1o_JCsc5HgEWv2pJkB_mEvlnwji_cTl6X&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T06:59:41+07:00",
+  "status": "ok",
+  "extraction_method": "pdf2docx",
+  "error": ""
+}

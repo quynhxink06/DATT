@@ -1,0 +1,29 @@
+{
+  "doc_id": "77de12747097",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1g0Tn5fV6-drd1qRjFqklJ4VpPhXoGAHD",
+  "target_url": "https://drive.google.com/file/d/1g0Tn5fV6-drd1qRjFqklJ4VpPhXoGAHD/preview",
+  "target_title": "Legacy embedded document",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-v-v-tuyen-sinh-dao-tao-dai-hoc-vua-lam-vua-hoc-doi-tuong-tot-nghiep-tu-cao-dang-nganh-dieu-duong-nam-2023",
+  "source_title": "THÔNG BÁO V/v Tuyển sinh đào tạo đại học vừa làm vừa học đối tượng tốt nghiệp từ cao đẳng ngành Điều dưỡng năm 2023 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-v-v-tuyen-sinh-dao-tao-dai-hoc-vua-lam-vua-hoc-doi-tuong-tot-nghiep-tu-cao-dang-nganh-dieu-duong-nam-2023",
+      "source_title": "THÔNG BÁO V/v Tuyển sinh đào tạo đại học vừa làm vừa học đối tượng tốt nghiệp từ cao đẳng ngành Điều dưỡng năm 2023 - Thang Long University"
+    }
+  ],
+  "link_type": "document",
+  "topic": "học vụ",
+  "topic_slug": "tot-nghiep",
+  "year": "2023",
+  "discovered_at": "2026-12-09T22:07:43+07:00",
+  "docx_path": "docs/tot-nghiep/2023/77de12747097__thong-bao-v-v-tuyen-sinh-dao-tao-dai-hoc-vua-lam-vua-hoc-doi-tuo.docx",
+  "meta_path": "docs/tot-nghiep/2023/77de12747097__thong-bao-v-v-tuyen-sinh-dao-tao-dai-hoc-vua-lam-vua-hoc-doi-tuo.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1g0Tn5fV6-drd1qRjFqklJ4VpPhXoGAHD",
+  "final_url": "https://drive.usercontent.google.com/download?id=1g0Tn5fV6-drd1qRjFqklJ4VpPhXoGAHD&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T09:02:07+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pdf2docx_garbage_ocr_layer(vi_ratio=0.0000,garbage=67/831)",
+  "error": ""
+}

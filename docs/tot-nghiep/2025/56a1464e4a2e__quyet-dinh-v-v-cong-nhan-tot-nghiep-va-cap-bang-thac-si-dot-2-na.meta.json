@@ -1,0 +1,29 @@
+{
+  "doc_id": "56a1464e4a2e",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1yqxDYNPvsLy89tN40_6pmmb6ZiofBPDN",
+  "target_url": "https://drive.google.com/file/d/1yqxDYNPvsLy89tN40_6pmmb6ZiofBPDN/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-v-v-cong-nhan-tot-nghiep-va-cap-bang-thac-si-dot-2-nam-2025",
+  "source_title": "QUYẾT ĐỊNH V/v Công nhận tốt nghiệp và cấp bằng thạc sĩ đợt 2 năm 2025",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-v-v-cong-nhan-tot-nghiep-va-cap-bang-thac-si-dot-2-nam-2025",
+      "source_title": "QUYẾT ĐỊNH V/v Công nhận tốt nghiệp và cấp bằng thạc sĩ đợt 2 năm 2025"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "tot-nghiep",
+  "year": "2025",
+  "discovered_at": "2026-12-09T00:30:00+07:00",
+  "docx_path": "docs/tot-nghiep/2025/56a1464e4a2e__quyet-dinh-v-v-cong-nhan-tot-nghiep-va-cap-bang-thac-si-dot-2-na.docx",
+  "meta_path": "docs/tot-nghiep/2025/56a1464e4a2e__quyet-dinh-v-v-cong-nhan-tot-nghiep-va-cap-bang-thac-si-dot-2-na.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1yqxDYNPvsLy89tN40_6pmmb6ZiofBPDN",
+  "final_url": "https://drive.usercontent.google.com/download?id=1yqxDYNPvsLy89tN40_6pmmb6ZiofBPDN&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-09T22:42:57+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pdf2docx_low_text_length",
+  "error": ""
+}

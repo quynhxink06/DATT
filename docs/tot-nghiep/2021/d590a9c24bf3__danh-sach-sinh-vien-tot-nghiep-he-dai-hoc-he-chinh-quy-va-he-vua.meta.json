@@ -1,0 +1,29 @@
+{
+  "doc_id": "d590a9c24bf3",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1dFJawa1iIk4C1oEiw0XeJ2s6LZQPqZoX",
+  "target_url": "https://drive.google.com/file/d/1dFJawa1iIk4C1oEiw0XeJ2s6LZQPqZoX/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/danh-sach-sinh-vien-tot-nghiep-he-dai-hoc-he-chinh-quy-va-he-vua-hoc-vua-lam-thang-01-nam-2021",
+  "source_title": "Danh sách sinh viên tốt nghiệp hệ Đại học hệ chính quy và hệ vừa học vừa làm tháng 01 năm 2021 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/danh-sach-sinh-vien-tot-nghiep-he-dai-hoc-he-chinh-quy-va-he-vua-hoc-vua-lam-thang-01-nam-2021",
+      "source_title": "Danh sách sinh viên tốt nghiệp hệ Đại học hệ chính quy và hệ vừa học vừa làm tháng 01 năm 2021 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "tot-nghiep",
+  "year": "2021",
+  "discovered_at": "2026-12-09T23:49:12+07:00",
+  "docx_path": "docs/tot-nghiep/2021/d590a9c24bf3__danh-sach-sinh-vien-tot-nghiep-he-dai-hoc-he-chinh-quy-va-he-vua.docx",
+  "meta_path": "docs/tot-nghiep/2021/d590a9c24bf3__danh-sach-sinh-vien-tot-nghiep-he-dai-hoc-he-chinh-quy-va-he-vua.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1dFJawa1iIk4C1oEiw0XeJ2s6LZQPqZoX",
+  "final_url": "https://drive.usercontent.google.com/download?id=1dFJawa1iIk4C1oEiw0XeJ2s6LZQPqZoX&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T09:50:10+07:00",
+  "status": "ok",
+  "extraction_method": "pypdf_text",
+  "error": ""
+}

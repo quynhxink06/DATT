@@ -1,0 +1,29 @@
+{
+  "doc_id": "b5d875d0dad8",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1Dw4dufJtyROa-0svO8SnIQGXz7IItaEG",
+  "target_url": "https://drive.google.com/file/d/1Dw4dufJtyROa-0svO8SnIQGXz7IItaEG/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-ban-hanh-chuong-trinh-dao-tao-va-chuan-dau-ra-trinh-do-thac-si-chuyen-nganh-quan-tri-kinh-doanh-tai-chinh-ngan-hang-toan-ung-dung-phuong-phap-toan-so-cap-y-te-cong-cong-cong-tac-xa-hoi",
+  "source_title": "QUYẾT ĐỊNH Ban hành chương trình đào tạo và chuẩn đầu ra trình độ thạc sĩ Chuyên ngành Quản trị kinh doanh, Tài chính - Ngân hàng, Toán ứng dụng, Phương pháp toán sơ cấp, Y tế công cộng, Công tác xã hội - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-ban-hanh-chuong-trinh-dao-tao-va-chuan-dau-ra-trinh-do-thac-si-chuyen-nganh-quan-tri-kinh-doanh-tai-chinh-ngan-hang-toan-ung-dung-phuong-phap-toan-so-cap-y-te-cong-cong-cong-tac-xa-hoi",
+      "source_title": "QUYẾT ĐỊNH Ban hành chương trình đào tạo và chuẩn đầu ra trình độ thạc sĩ Chuyên ngành Quản trị kinh doanh, Tài chính - Ngân hàng, Toán ứng dụng, Phương pháp toán sơ cấp, Y tế công cộng, Công tác xã hội - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "quy chế",
+  "topic_slug": "tot-nghiep",
+  "year": "2026",
+  "discovered_at": "2026-12-10T00:21:08+07:00",
+  "docx_path": "docs/tot-nghiep/2026/b5d875d0dad8__quyet-dinh-ban-hanh-chuong-trinh-dao-tao-va-chuan-dau-ra-trinh-d.docx",
+  "meta_path": "docs/tot-nghiep/2026/b5d875d0dad8__quyet-dinh-ban-hanh-chuong-trinh-dao-tao-va-chuan-dau-ra-trinh-d.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1Dw4dufJtyROa-0svO8SnIQGXz7IItaEG",
+  "final_url": "https://drive.usercontent.google.com/download?id=1Dw4dufJtyROa-0svO8SnIQGXz7IItaEG&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T10:49:59+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pypdf_low_text_length",
+  "error": ""
+}

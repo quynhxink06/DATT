@@ -1,0 +1,29 @@
+{
+  "doc_id": "ad5ae4d5b1ac",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1VYAk13HrgHl3j61OBLIZZJVMGHfZZ18q",
+  "target_url": "https://drive.google.com/file/d/1VYAk13HrgHl3j61OBLIZZJVMGHfZZ18q/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-thoi-gian-ky-so-goc-va-nhan-bang-tot-nghiep-dot-thang-9-2021",
+  "source_title": "THÔNG BÁO Thời gian ký sổ gốc và nhận bằng tốt nghiệp đợt tháng 9/2021 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-thoi-gian-ky-so-goc-va-nhan-bang-tot-nghiep-dot-thang-9-2021",
+      "source_title": "THÔNG BÁO Thời gian ký sổ gốc và nhận bằng tốt nghiệp đợt tháng 9/2021 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "tot-nghiep",
+  "year": "2021",
+  "discovered_at": "2026-12-09T23:18:31+07:00",
+  "docx_path": "docs/tot-nghiep/2021/ad5ae4d5b1ac__thong-bao-thoi-gian-ky-so-goc-va-nhan-bang-tot-nghiep-dot-thang.docx",
+  "meta_path": "docs/tot-nghiep/2021/ad5ae4d5b1ac__thong-bao-thoi-gian-ky-so-goc-va-nhan-bang-tot-nghiep-dot-thang.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1VYAk13HrgHl3j61OBLIZZJVMGHfZZ18q",
+  "final_url": "https://drive.usercontent.google.com/download?id=1VYAk13HrgHl3j61OBLIZZJVMGHfZZ18q&export=download",
+  "detected_type": "docx",
+  "converted_at": "2026-12-10T08:59:52+07:00",
+  "status": "ok",
+  "extraction_method": "direct_docx",
+  "error": ""
+}

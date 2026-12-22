@@ -1,0 +1,29 @@
+{
+  "doc_id": "cab864a17130",
+  "drive_kind": "drive_file",
+  "drive_file_id": "14mhT6KxofUR-J6FN-vmEvuCnCubUL705",
+  "target_url": "https://drive.google.com/file/d/14mhT6KxofUR-J6FN-vmEvuCnCubUL705/preview",
+  "target_title": "Legacy embedded document",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-ve-viec-quy-doi-diem-mon-tieng-anh-chuan-dau-ra-ge400-hk2-nhom-2-nam-hoc-2024-2025",
+  "source_title": "THÔNG BÁO Về việc quy đổi điểm môn Tiếng Anh chuẩn đầu ra (GE400) HK2 nhóm 2 năm học 2024 - 2025 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-ve-viec-quy-doi-diem-mon-tieng-anh-chuan-dau-ra-ge400-hk2-nhom-2-nam-hoc-2024-2025",
+      "source_title": "THÔNG BÁO Về việc quy đổi điểm môn Tiếng Anh chuẩn đầu ra (GE400) HK2 nhóm 2 năm học 2024 - 2025 - Thang Long University"
+    }
+  ],
+  "link_type": "document",
+  "topic": "học vụ",
+  "topic_slug": "tot-nghiep",
+  "year": "2024",
+  "discovered_at": "2026-12-09T20:39:28+07:00",
+  "docx_path": "docs/tot-nghiep/2024/cab864a17130__thong-bao-ve-viec-quy-doi-diem-mon-tieng-anh-chuan-dau-ra-ge400.docx",
+  "meta_path": "docs/tot-nghiep/2024/cab864a17130__thong-bao-ve-viec-quy-doi-diem-mon-tieng-anh-chuan-dau-ra-ge400.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=14mhT6KxofUR-J6FN-vmEvuCnCubUL705",
+  "final_url": "https://drive.usercontent.google.com/download?id=14mhT6KxofUR-J6FN-vmEvuCnCubUL705&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T06:49:31+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pdf2docx_low_text_length",
+  "error": ""
+}

@@ -1,0 +1,29 @@
+{
+  "doc_id": "897cc150cfe2",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1qAs9Wz5Nl8KkFvzl-zrDyBJ7G6Fwq1Mq",
+  "target_url": "https://drive.google.com/file/d/1qAs9Wz5Nl8KkFvzl-zrDyBJ7G6Fwq1Mq/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-ve-viec-xet-tot-nghiep-va-cap-bang-thac-si-nam-2024-dot-1",
+  "source_title": "Thông báo về việc xét tốt nghiệp và cấp bằng thạc sĩ năm 2024 đợt 1 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-ve-viec-xet-tot-nghiep-va-cap-bang-thac-si-nam-2024-dot-1",
+      "source_title": "Thông báo về việc xét tốt nghiệp và cấp bằng thạc sĩ năm 2024 đợt 1 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "tot-nghiep",
+  "year": "2024",
+  "discovered_at": "2026-12-09T21:43:34+07:00",
+  "docx_path": "docs/tot-nghiep/2024/897cc150cfe2__thong-bao-ve-viec-xet-tot-nghiep-va-cap-bang-thac-si-nam-2024-do.docx",
+  "meta_path": "docs/tot-nghiep/2024/897cc150cfe2__thong-bao-ve-viec-xet-tot-nghiep-va-cap-bang-thac-si-nam-2024-do.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1qAs9Wz5Nl8KkFvzl-zrDyBJ7G6Fwq1Mq",
+  "final_url": "https://drive.usercontent.google.com/download?id=1qAs9Wz5Nl8KkFvzl-zrDyBJ7G6Fwq1Mq&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T08:35:55+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pdf2docx_low_text_length",
+  "error": ""
+}

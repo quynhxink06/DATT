@@ -1,0 +1,29 @@
+{
+  "doc_id": "e53a493de7c3",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1AtVDBB3RplvfTSAEBgQUp3T2tCq4IIIx",
+  "target_url": "https://drive.google.com/file/d/1AtVDBB3RplvfTSAEBgQUp3T2tCq4IIIx/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-lich-thi-chinh-thuc-ki-thi-toeic-chuan-dau-ra-noi-bo-dot-thang-12-nam-2025",
+  "source_title": "THÔNG BÁO Lịch thi chính thức kì thi TOEIC chuẩn đầu ra nội bộ đợt tháng 12 năm 2025",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-lich-thi-chinh-thuc-ki-thi-toeic-chuan-dau-ra-noi-bo-dot-thang-12-nam-2025",
+      "source_title": "THÔNG BÁO Lịch thi chính thức kì thi TOEIC chuẩn đầu ra nội bộ đợt tháng 12 năm 2025"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "tot-nghiep",
+  "year": "2025",
+  "discovered_at": "2026-12-09T00:26:00+07:00",
+  "docx_path": "docs/tot-nghiep/2025/e53a493de7c3__thong-bao-lich-thi-chinh-thuc-ki-thi-toeic-chuan-dau-ra-noi-bo-d.docx",
+  "meta_path": "docs/tot-nghiep/2025/e53a493de7c3__thong-bao-lich-thi-chinh-thuc-ki-thi-toeic-chuan-dau-ra-noi-bo-d.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1AtVDBB3RplvfTSAEBgQUp3T2tCq4IIIx",
+  "final_url": "https://drive.usercontent.google.com/download?id=1AtVDBB3RplvfTSAEBgQUp3T2tCq4IIIx&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-09T22:30:38+07:00",
+  "status": "ok",
+  "extraction_method": "pdf2docx",
+  "error": ""
+}

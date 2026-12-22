@@ -1,0 +1,29 @@
+{
+  "doc_id": "ecd0745fa848",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1AyRCwuSL1jRxzwqDwev5AEpdeowcM9Jv",
+  "target_url": "https://drive.google.com/file/d/1AyRCwuSL1jRxzwqDwev5AEpdeowcM9Jv/preview",
+  "target_title": "Legacy embedded document",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-diem-chuan-trung-tuyen-dai-hoc-he-chinh-quy-theo-cac-phuong-thuc-su-dung-ket-qua-thi-tot-nghiep-thpt-nam-2023",
+  "source_title": "THÔNG BÁO Điểm chuẩn trúng tuyển Đại học hệ chính quy theo các phương thức sử dụng kết quả thi tốt nghiệp THPT năm 2023 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-diem-chuan-trung-tuyen-dai-hoc-he-chinh-quy-theo-cac-phuong-thuc-su-dung-ket-qua-thi-tot-nghiep-thpt-nam-2023",
+      "source_title": "THÔNG BÁO Điểm chuẩn trúng tuyển Đại học hệ chính quy theo các phương thức sử dụng kết quả thi tốt nghiệp THPT năm 2023 - Thang Long University"
+    }
+  ],
+  "link_type": "document",
+  "topic": "học vụ",
+  "topic_slug": "tot-nghiep",
+  "year": "2023",
+  "discovered_at": "2026-12-09T22:09:29+07:00",
+  "docx_path": "docs/tot-nghiep/2023/ecd0745fa848__thong-bao-diem-chuan-trung-tuyen-dai-hoc-he-chinh-quy-theo-cac-p.docx",
+  "meta_path": "docs/tot-nghiep/2023/ecd0745fa848__thong-bao-diem-chuan-trung-tuyen-dai-hoc-he-chinh-quy-theo-cac-p.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1AyRCwuSL1jRxzwqDwev5AEpdeowcM9Jv",
+  "final_url": "https://drive.usercontent.google.com/download?id=1AyRCwuSL1jRxzwqDwev5AEpdeowcM9Jv&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T09:04:37+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pdf2docx_low_text_length",
+  "error": ""
+}

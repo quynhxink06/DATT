@@ -1,0 +1,29 @@
+{
+  "doc_id": "b5f416d51425",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1ectmc3qVhX4i6j0lCQ2xvWD0H_NCvP2B",
+  "target_url": "https://drive.google.com/file/d/1ectmc3qVhX4i6j0lCQ2xvWD0H_NCvP2B/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-cong-bo-diem-tong-ket-cac-mon-hoc-lai-thi-lai-danh-cho-sinh-vien-khoa-30-chua-tot-nghiep",
+  "source_title": "THÔNG BÁO Công bố điểm tổng kết các môn học lại, thi lại dành cho sinh viên khóa ≤ 30 chưa tốt nghiệp - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-cong-bo-diem-tong-ket-cac-mon-hoc-lai-thi-lai-danh-cho-sinh-vien-khoa-30-chua-tot-nghiep",
+      "source_title": "THÔNG BÁO Công bố điểm tổng kết các môn học lại, thi lại dành cho sinh viên khóa ≤ 30 chưa tốt nghiệp - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "tot-nghiep",
+  "year": "2026",
+  "discovered_at": "2026-12-09T22:02:26+07:00",
+  "docx_path": "docs/tot-nghiep/2026/b5f416d51425__thong-bao-cong-bo-diem-tong-ket-cac-mon-hoc-lai-thi-lai-danh-cho.docx",
+  "meta_path": "docs/tot-nghiep/2026/b5f416d51425__thong-bao-cong-bo-diem-tong-ket-cac-mon-hoc-lai-thi-lai-danh-cho.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1ectmc3qVhX4i6j0lCQ2xvWD0H_NCvP2B",
+  "final_url": "https://drive.usercontent.google.com/download?id=1ectmc3qVhX4i6j0lCQ2xvWD0H_NCvP2B&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T08:58:49+07:00",
+  "status": "ok",
+  "extraction_method": "pdf2docx",
+  "error": ""
+}

@@ -1,0 +1,29 @@
+{
+  "doc_id": "666d1c7a2f8b",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1QNZZI2J8_1svKqgIHrfxDxEZQ4rHI3gP",
+  "target_url": "https://drive.google.com/file/d/1QNZZI2J8_1svKqgIHrfxDxEZQ4rHI3gP/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-nhan-ho-so-xet-tot-nghiep-he-chinh-quy-thang-2-nam-2023",
+  "source_title": "THÔNG BÁO Nhận hồ sơ xét tốt nghiệp hệ chính quy tháng 2 năm 2023 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-nhan-ho-so-xet-tot-nghiep-he-chinh-quy-thang-2-nam-2023",
+      "source_title": "THÔNG BÁO Nhận hồ sơ xét tốt nghiệp hệ chính quy tháng 2 năm 2023 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "tot-nghiep",
+  "year": "2023",
+  "discovered_at": "2026-12-09T22:34:01+07:00",
+  "docx_path": "docs/tot-nghiep/2023/666d1c7a2f8b__thong-bao-nhan-ho-so-xet-tot-nghiep-he-chinh-quy-thang-2-nam-202.docx",
+  "meta_path": "docs/tot-nghiep/2023/666d1c7a2f8b__thong-bao-nhan-ho-so-xet-tot-nghiep-he-chinh-quy-thang-2-nam-202.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1QNZZI2J8_1svKqgIHrfxDxEZQ4rHI3gP",
+  "final_url": "https://drive.usercontent.google.com/download?id=1QNZZI2J8_1svKqgIHrfxDxEZQ4rHI3gP&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T09:31:19+07:00",
+  "status": "ok",
+  "extraction_method": "pdf2docx",
+  "error": ""
+}

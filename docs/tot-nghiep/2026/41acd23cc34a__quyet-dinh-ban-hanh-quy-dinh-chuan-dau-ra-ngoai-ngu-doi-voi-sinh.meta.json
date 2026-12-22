@@ -1,0 +1,29 @@
+{
+  "doc_id": "41acd23cc34a",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1_iYjamiJON7jumLYJvLcWQirpY2f-UOa",
+  "target_url": "https://drive.google.com/file/d/1_iYjamiJON7jumLYJvLcWQirpY2f-UOa/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-ban-hanh-quy-dinh-chuan-dau-ra-ngoai-ngu-doi-voi-sinh-vien-dai-hoc-he-chinh-quy-nganh-ngon-ngu-anh-ngon-ngu-trung-quoc-ngon-ngu-han-quoc-khoa-32",
+  "source_title": "Quyết định ban hành Quy định chuẩn đầu ra ngoại ngữ đối với sinh viên đại học hệ chính quy ngành Ngôn ngữ Anh, Ngôn ngữ Trung Quốc, Ngôn ngữ Hàn Quốc khóa >= 32 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-ban-hanh-quy-dinh-chuan-dau-ra-ngoai-ngu-doi-voi-sinh-vien-dai-hoc-he-chinh-quy-nganh-ngon-ngu-anh-ngon-ngu-trung-quoc-ngon-ngu-han-quoc-khoa-32",
+      "source_title": "Quyết định ban hành Quy định chuẩn đầu ra ngoại ngữ đối với sinh viên đại học hệ chính quy ngành Ngôn ngữ Anh, Ngôn ngữ Trung Quốc, Ngôn ngữ Hàn Quốc khóa >= 32 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "quy chế",
+  "topic_slug": "tot-nghiep",
+  "year": "2026",
+  "discovered_at": "2026-12-10T00:16:17+07:00",
+  "docx_path": "docs/tot-nghiep/2026/41acd23cc34a__quyet-dinh-ban-hanh-quy-dinh-chuan-dau-ra-ngoai-ngu-doi-voi-sinh.docx",
+  "meta_path": "docs/tot-nghiep/2026/41acd23cc34a__quyet-dinh-ban-hanh-quy-dinh-chuan-dau-ra-ngoai-ngu-doi-voi-sinh.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1_iYjamiJON7jumLYJvLcWQirpY2f-UOa",
+  "final_url": "https://drive.usercontent.google.com/download?id=1_iYjamiJON7jumLYJvLcWQirpY2f-UOa&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T10:09:37+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pdf2docx_low_text_length",
+  "error": ""
+}

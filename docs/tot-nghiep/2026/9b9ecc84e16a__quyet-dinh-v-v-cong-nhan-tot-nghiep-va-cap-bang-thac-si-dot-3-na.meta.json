@@ -1,0 +1,29 @@
+{
+  "doc_id": "9b9ecc84e16a",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1BGBgGUoVoWfflOdBrAz1h-SQI-aNG1Hc",
+  "target_url": "https://drive.google.com/file/d/1BGBgGUoVoWfflOdBrAz1h-SQI-aNG1Hc/preview",
+  "target_title": "Legacy embedded document",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-v-v-cong-nhan-tot-nghiep-va-cap-bang-thac-si-dot-3-nam-2026",
+  "source_title": "QUYẾT ĐỊNH V/v Công nhận tốt nghiệp và cấp bằng thạc sĩ đợt 3 năm 2026 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-v-v-cong-nhan-tot-nghiep-va-cap-bang-thac-si-dot-3-nam-2026",
+      "source_title": "QUYẾT ĐỊNH V/v Công nhận tốt nghiệp và cấp bằng thạc sĩ đợt 3 năm 2026 - Thang Long University"
+    }
+  ],
+  "link_type": "document",
+  "topic": "quy chế",
+  "topic_slug": "tot-nghiep",
+  "year": "2026",
+  "discovered_at": "2026-12-08T23:46:00+07:00",
+  "docx_path": "docs/tot-nghiep/2026/9b9ecc84e16a__quyet-dinh-v-v-cong-nhan-tot-nghiep-va-cap-bang-thac-si-dot-3-na.docx",
+  "meta_path": "docs/tot-nghiep/2026/9b9ecc84e16a__quyet-dinh-v-v-cong-nhan-tot-nghiep-va-cap-bang-thac-si-dot-3-na.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1BGBgGUoVoWfflOdBrAz1h-SQI-aNG1Hc",
+  "final_url": "https://drive.usercontent.google.com/download?id=1BGBgGUoVoWfflOdBrAz1h-SQI-aNG1Hc&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-09T21:52:12+07:00",
+  "status": "ok",
+  "extraction_method": "pdf2docx",
+  "error": ""
+}

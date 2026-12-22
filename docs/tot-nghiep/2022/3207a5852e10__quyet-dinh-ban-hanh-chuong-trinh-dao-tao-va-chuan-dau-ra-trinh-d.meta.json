@@ -1,0 +1,29 @@
+{
+  "doc_id": "3207a5852e10",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1Co_cd84PZ0PakmWp3vasNZPlozsEUKOB",
+  "target_url": "https://drive.google.com/file/d/1Co_cd84PZ0PakmWp3vasNZPlozsEUKOB/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-ban-hanh-chuong-trinh-dao-tao-va-chuan-dau-ra-trinh-do-tien-si-nganh-toan-ung-dung-2022",
+  "source_title": "QUYẾT ĐỊNH Ban hành chương trình đào tạo và chuẩn đầu ra trình độ Tiến sĩ ngành Toán ứng dụng 2022 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-ban-hanh-chuong-trinh-dao-tao-va-chuan-dau-ra-trinh-do-tien-si-nganh-toan-ung-dung-2022",
+      "source_title": "QUYẾT ĐỊNH Ban hành chương trình đào tạo và chuẩn đầu ra trình độ Tiến sĩ ngành Toán ứng dụng 2022 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "quy chế",
+  "topic_slug": "tot-nghiep",
+  "year": "2022",
+  "discovered_at": "2026-12-09T23:08:32+07:00",
+  "docx_path": "docs/tot-nghiep/2022/3207a5852e10__quyet-dinh-ban-hanh-chuong-trinh-dao-tao-va-chuan-dau-ra-trinh-d.docx",
+  "meta_path": "docs/tot-nghiep/2022/3207a5852e10__quyet-dinh-ban-hanh-chuong-trinh-dao-tao-va-chuan-dau-ra-trinh-d.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1Co_cd84PZ0PakmWp3vasNZPlozsEUKOB",
+  "final_url": "https://drive.usercontent.google.com/download?id=1Co_cd84PZ0PakmWp3vasNZPlozsEUKOB&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T08:46:19+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pypdf_low_text_length",
+  "error": ""
+}

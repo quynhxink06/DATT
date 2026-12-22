@@ -1,0 +1,29 @@
+{
+  "doc_id": "f1d5a77b5b1e",
+  "drive_kind": "gsheet",
+  "drive_file_id": "1i8Qfq5ZEvnISmn-i07TkU-jIVDpRMdjU",
+  "target_url": "https://docs.google.com/spreadsheets/d/1i8Qfq5ZEvnISmn-i07TkU-jIVDpRMdjU/edit?usp=share_link&ouid=112771084637634554364&rtpof=true&sd=true",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/danh-sach-giao-vien-huong-dan-khoa-luan-tot-nghiep-hoc-ky-ii-nhom-2-nam-hoc-2023-2024-sinh-vien-nganh-logistics-bo-sung-va-tai-chinh-ngan-hang",
+  "source_title": "DANH SÁCH GIÁO VIÊN HƯỚNG DẪN KHÓA LUẬN TỐT NGHIỆP HỌC KỲ II NHÓM 2 NĂM HỌC 2023-2024 SINH VIÊN NGÀNH LOGISTICS BỔ SUNG VÀ TÀI CHÍNH NGÂN HÀNG - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/danh-sach-giao-vien-huong-dan-khoa-luan-tot-nghiep-hoc-ky-ii-nhom-2-nam-hoc-2023-2024-sinh-vien-nganh-logistics-bo-sung-va-tai-chinh-ngan-hang",
+      "source_title": "DANH SÁCH GIÁO VIÊN HƯỚNG DẪN KHÓA LUẬN TỐT NGHIỆP HỌC KỲ II NHÓM 2 NĂM HỌC 2023-2024 SINH VIÊN NGÀNH LOGISTICS BỔ SUNG VÀ TÀI CHÍNH NGÂN HÀNG - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "tot-nghiep",
+  "year": "2023",
+  "discovered_at": "2026-12-09T21:55:01+07:00",
+  "docx_path": "docs/tot-nghiep/2023/f1d5a77b5b1e__danh-sach-giao-vien-huong-dan-khoa-luan-tot-nghiep-hoc-ky-ii-nho.docx",
+  "meta_path": "docs/tot-nghiep/2023/f1d5a77b5b1e__danh-sach-giao-vien-huong-dan-khoa-luan-tot-nghiep-hoc-ky-ii-nho.meta.json",
+  "download_url": "https://docs.google.com/spreadsheets/d/1i8Qfq5ZEvnISmn-i07TkU-jIVDpRMdjU/export?format=xlsx",
+  "final_url": "https://doc-0c-9c-sheets.googleusercontent.com/export/3ropqptqom1b57lc45egbob1oo/bis571uhv7sf5pakssfpkm2k2o/1796867230000/112771084637634554364/*/1i8Qfq5ZEvnISmn-i07TkU-jIVDpRMdjU?format=xlsx",
+  "detected_type": "xlsx",
+  "converted_at": "2026-12-10T08:47:12+07:00",
+  "status": "ok",
+  "extraction_method": "openpyxl_to_docx",
+  "error": ""
+}

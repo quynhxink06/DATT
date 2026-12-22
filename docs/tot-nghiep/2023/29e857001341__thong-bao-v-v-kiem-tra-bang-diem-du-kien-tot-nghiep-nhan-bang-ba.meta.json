@@ -1,0 +1,29 @@
+{
+  "doc_id": "29e857001341",
+  "drive_kind": "gsheet",
+  "drive_file_id": "16Mj9i3TaI-NTUEzmP6JHh3N0C3aRhLez",
+  "target_url": "https://docs.google.com/spreadsheets/d/16Mj9i3TaI-NTUEzmP6JHh3N0C3aRhLez/edit?usp=share_link&ouid=112771084637634554364&rtpof=true&sd=true",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-v-v-kiem-tra-bang-diem-du-kien-tot-nghiep-nhan-bang-bang-diem-tot-nghiep-danh-cho-sinh-vien-nop-ho-so-xet-tot-nghiep-dot-thang-11-2023",
+  "source_title": "THÔNG BÁO V/v kiểm tra bảng điểm dự kiến tốt nghiệp; nhận bằng, bảng điểm tốt nghiệp dành cho sinh viên nộp Hồ sơ xét tốt nghiệp đợt tháng 11/2023 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-v-v-kiem-tra-bang-diem-du-kien-tot-nghiep-nhan-bang-bang-diem-tot-nghiep-danh-cho-sinh-vien-nop-ho-so-xet-tot-nghiep-dot-thang-11-2023",
+      "source_title": "THÔNG BÁO V/v kiểm tra bảng điểm dự kiến tốt nghiệp; nhận bằng, bảng điểm tốt nghiệp dành cho sinh viên nộp Hồ sơ xét tốt nghiệp đợt tháng 11/2023 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "tot-nghiep",
+  "year": "2023",
+  "discovered_at": "2026-12-09T21:55:01+07:00",
+  "docx_path": "docs/tot-nghiep/2023/29e857001341__thong-bao-v-v-kiem-tra-bang-diem-du-kien-tot-nghiep-nhan-bang-ba.docx",
+  "meta_path": "docs/tot-nghiep/2023/29e857001341__thong-bao-v-v-kiem-tra-bang-diem-du-kien-tot-nghiep-nhan-bang-ba.meta.json",
+  "download_url": "https://docs.google.com/spreadsheets/d/16Mj9i3TaI-NTUEzmP6JHh3N0C3aRhLez/export?format=xlsx",
+  "final_url": "https://doc-10-9c-sheets.googleusercontent.com/export/3ropqptqom1b57lc45egbob1oo/craad2889q24n0756c7ka71ioo/1796867240000/112771084637634554364/*/16Mj9i3TaI-NTUEzmP6JHh3N0C3aRhLez?format=xlsx",
+  "detected_type": "xlsx",
+  "converted_at": "2026-12-10T08:47:22+07:00",
+  "status": "ok",
+  "extraction_method": "openpyxl_to_docx",
+  "error": ""
+}

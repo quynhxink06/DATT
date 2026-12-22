@@ -1,0 +1,29 @@
+{
+  "doc_id": "74f890cc2c0d",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1qqMjlECKz1ZgRJ4Zo72_TYgiGNyUapUn",
+  "target_url": "https://drive.google.com/file/d/1qqMjlECKz1ZgRJ4Zo72_TYgiGNyUapUn/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-nhan-ho-so-xet-tot-nghiep-trinh-do-lien-thong-dai-hoc-he-vua-lam-vua-hoc-nganh-dieu-duong-khoa-5",
+  "source_title": "THÔNG BÁO Nhận hồ sơ xét tốt nghiệp trình độ liên thông đại học hệ vừa làm vừa học ngành Điều dưỡng (Khóa 5)",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-nhan-ho-so-xet-tot-nghiep-trinh-do-lien-thong-dai-hoc-he-vua-lam-vua-hoc-nganh-dieu-duong-khoa-5",
+      "source_title": "THÔNG BÁO Nhận hồ sơ xét tốt nghiệp trình độ liên thông đại học hệ vừa làm vừa học ngành Điều dưỡng (Khóa 5)"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "tot-nghiep",
+  "year": "2026",
+  "discovered_at": "2026-12-09T00:34:00+07:00",
+  "docx_path": "docs/tot-nghiep/2026/74f890cc2c0d__thong-bao-nhan-ho-so-xet-tot-nghiep-trinh-do-lien-thong-dai-hoc.docx",
+  "meta_path": "docs/tot-nghiep/2026/74f890cc2c0d__thong-bao-nhan-ho-so-xet-tot-nghiep-trinh-do-lien-thong-dai-hoc.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1qqMjlECKz1ZgRJ4Zo72_TYgiGNyUapUn",
+  "final_url": "https://drive.usercontent.google.com/download?id=1qqMjlECKz1ZgRJ4Zo72_TYgiGNyUapUn&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-09T23:00:17+07:00",
+  "status": "ok",
+  "extraction_method": "pdf2docx",
+  "error": ""
+}
