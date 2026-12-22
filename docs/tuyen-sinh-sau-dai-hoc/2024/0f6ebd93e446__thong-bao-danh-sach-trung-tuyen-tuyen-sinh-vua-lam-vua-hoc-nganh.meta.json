@@ -1,0 +1,29 @@
+{
+  "doc_id": "0f6ebd93e446",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1KPvWgbC74Cb5AsAu05mwmJ5b4AIIo6Rr",
+  "target_url": "https://drive.google.com/file/d/1KPvWgbC74Cb5AsAu05mwmJ5b4AIIo6Rr/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-danh-sach-trung-tuyen-tuyen-sinh-vua-lam-vua-hoc-nganh-dieu-duong-nam-2024-va-thong-tin-nam-hoc-moi",
+  "source_title": "Thông báo Danh sách trúng tuyển tuyển sinh vừa làm vừa học ngành Điều dưỡng năm 2024 và Thông tin năm học mới - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-danh-sach-trung-tuyen-tuyen-sinh-vua-lam-vua-hoc-nganh-dieu-duong-nam-2024-va-thong-tin-nam-hoc-moi",
+      "source_title": "Thông báo Danh sách trúng tuyển tuyển sinh vừa làm vừa học ngành Điều dưỡng năm 2024 và Thông tin năm học mới - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "tuyen-sinh-sau-dai-hoc",
+  "year": "2024",
+  "discovered_at": "2026-12-09T21:17:33+07:00",
+  "docx_path": "docs/tuyen-sinh-sau-dai-hoc/2024/0f6ebd93e446__thong-bao-danh-sach-trung-tuyen-tuyen-sinh-vua-lam-vua-hoc-nganh.docx",
+  "meta_path": "docs/tuyen-sinh-sau-dai-hoc/2024/0f6ebd93e446__thong-bao-danh-sach-trung-tuyen-tuyen-sinh-vua-lam-vua-hoc-nganh.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1KPvWgbC74Cb5AsAu05mwmJ5b4AIIo6Rr",
+  "final_url": "https://drive.usercontent.google.com/download?id=1KPvWgbC74Cb5AsAu05mwmJ5b4AIIo6Rr&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T08:16:58+07:00",
+  "status": "ok",
+  "extraction_method": "pdf2docx",
+  "error": ""
+}

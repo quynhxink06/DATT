@@ -1,0 +1,29 @@
+{
+  "doc_id": "fbe533eb99d3",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1SSfomBwiixvsohDE2oXs1bs3L9X5aODD",
+  "target_url": "https://drive.google.com/file/d/1SSfomBwiixvsohDE2oXs1bs3L9X5aODD/preview",
+  "target_title": "Legacy embedded document",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/chuong-trinh-dao-tao-trinh-do-thac-si-nganh-quan-ly-benh-vien-2025",
+  "source_title": "Chương trình đào tạo trình độ Thạc sĩ ngành Quản lý bệnh viện 2025",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/chuong-trinh-dao-tao-trinh-do-thac-si-nganh-quan-ly-benh-vien-2025",
+      "source_title": "Chương trình đào tạo trình độ Thạc sĩ ngành Quản lý bệnh viện 2025"
+    }
+  ],
+  "link_type": "document",
+  "topic": "học vụ",
+  "topic_slug": "tuyen-sinh-sau-dai-hoc",
+  "year": "2025",
+  "discovered_at": "2026-12-09T00:27:00+07:00",
+  "docx_path": "docs/tuyen-sinh-sau-dai-hoc/2025/fbe533eb99d3__chuong-trinh-dao-tao-trinh-do-thac-si-nganh-quan-ly-benh-vien-20.docx",
+  "meta_path": "docs/tuyen-sinh-sau-dai-hoc/2025/fbe533eb99d3__chuong-trinh-dao-tao-trinh-do-thac-si-nganh-quan-ly-benh-vien-20.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1SSfomBwiixvsohDE2oXs1bs3L9X5aODD",
+  "final_url": "https://drive.usercontent.google.com/download?id=1SSfomBwiixvsohDE2oXs1bs3L9X5aODD&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-09T22:34:45+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pypdf_low_text_length",
+  "error": ""
+}

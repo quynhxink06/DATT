@@ -1,0 +1,29 @@
+{
+  "doc_id": "4da47380352d",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1KWz2w7BTZL0PkwYbTVeft1JMZ4fh8hyx",
+  "target_url": "https://drive.google.com/file/d/1KWz2w7BTZL0PkwYbTVeft1JMZ4fh8hyx/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-tin-tuyen-sinh-dai-hoc-chinh-quy-nam-2025",
+  "source_title": "THÔNG TIN TUYỂN SINH ĐẠI HỌC CHÍNH QUY NĂM 2025 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-tin-tuyen-sinh-dai-hoc-chinh-quy-nam-2025",
+      "source_title": "THÔNG TIN TUYỂN SINH ĐẠI HỌC CHÍNH QUY NĂM 2025 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "tuyen-sinh-sau-dai-hoc",
+  "year": "2025",
+  "discovered_at": "2026-12-09T20:28:11+07:00",
+  "docx_path": "docs/tuyen-sinh-sau-dai-hoc/2025/4da47380352d__thong-tin-tuyen-sinh-dai-hoc-chinh-quy-nam-2025-thang-long-unive.docx",
+  "meta_path": "docs/tuyen-sinh-sau-dai-hoc/2025/4da47380352d__thong-tin-tuyen-sinh-dai-hoc-chinh-quy-nam-2025-thang-long-unive.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1KWz2w7BTZL0PkwYbTVeft1JMZ4fh8hyx",
+  "final_url": "https://drive.usercontent.google.com/download?id=1KWz2w7BTZL0PkwYbTVeft1JMZ4fh8hyx&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-09T23:09:10+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pdf2docx_low_text_length",
+  "error": ""
+}

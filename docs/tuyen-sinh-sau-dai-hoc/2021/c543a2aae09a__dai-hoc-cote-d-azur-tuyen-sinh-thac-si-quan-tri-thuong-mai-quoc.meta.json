@@ -1,0 +1,29 @@
+{
+  "doc_id": "c543a2aae09a",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1ob20yHuUTfJlDV2V_1kYJVBtPBc0R_J1",
+  "target_url": "https://drive.google.com/file/d/1ob20yHuUTfJlDV2V_1kYJVBtPBc0R_J1/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/dai-hoc-cote-d-azur-tuyen-sinh-thac-si-quan-tri-thuong-mai-quoc-te-khoa-13-thang-10-2021",
+  "source_title": "ĐẠI HỌC CÔTE D’AZUR TUYỂN SINH THẠC SĨ QUẢN TRỊ THƯƠNG MẠI QUỐC TẾ KHÓA 13 (THÁNG 10/2021) - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/dai-hoc-cote-d-azur-tuyen-sinh-thac-si-quan-tri-thuong-mai-quoc-te-khoa-13-thang-10-2021",
+      "source_title": "ĐẠI HỌC CÔTE D’AZUR TUYỂN SINH THẠC SĨ QUẢN TRỊ THƯƠNG MẠI QUỐC TẾ KHÓA 13 (THÁNG 10/2021) - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "tuyen-sinh-sau-dai-hoc",
+  "year": "2021",
+  "discovered_at": "2026-12-09T23:21:50+07:00",
+  "docx_path": "docs/tuyen-sinh-sau-dai-hoc/2021/c543a2aae09a__dai-hoc-cote-d-azur-tuyen-sinh-thac-si-quan-tri-thuong-mai-quoc.docx",
+  "meta_path": "docs/tuyen-sinh-sau-dai-hoc/2021/c543a2aae09a__dai-hoc-cote-d-azur-tuyen-sinh-thac-si-quan-tri-thuong-mai-quoc.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1ob20yHuUTfJlDV2V_1kYJVBtPBc0R_J1",
+  "final_url": "https://drive.usercontent.google.com/download?id=1ob20yHuUTfJlDV2V_1kYJVBtPBc0R_J1&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T09:04:19+07:00",
+  "status": "ok",
+  "extraction_method": "pdf2docx",
+  "error": ""
+}

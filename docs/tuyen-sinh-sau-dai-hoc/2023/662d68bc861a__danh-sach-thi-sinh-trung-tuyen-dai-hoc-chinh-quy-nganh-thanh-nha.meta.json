@@ -1,0 +1,29 @@
+{
+  "doc_id": "662d68bc861a",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1O-d1Cf8evBjt8ePk0xZzVLK3T2JPV9tj",
+  "target_url": "https://drive.google.com/file/d/1O-d1Cf8evBjt8ePk0xZzVLK3T2JPV9tj/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/danh-sach-thi-sinh-trung-tuyen-dai-hoc-chinh-quy-nganh-thanh-nhac-dot-1-nam-2023",
+  "source_title": "Danh sách thí sinh trúng tuyển Đại học chính quy ngành Thanh nhạc Đợt 1 năm 2023 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/danh-sach-thi-sinh-trung-tuyen-dai-hoc-chinh-quy-nganh-thanh-nhac-dot-1-nam-2023",
+      "source_title": "Danh sách thí sinh trúng tuyển Đại học chính quy ngành Thanh nhạc Đợt 1 năm 2023 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "tuyen-sinh-sau-dai-hoc",
+  "year": "2023",
+  "discovered_at": "2026-12-09T22:13:30+07:00",
+  "docx_path": "docs/tuyen-sinh-sau-dai-hoc/2023/662d68bc861a__danh-sach-thi-sinh-trung-tuyen-dai-hoc-chinh-quy-nganh-thanh-nha.docx",
+  "meta_path": "docs/tuyen-sinh-sau-dai-hoc/2023/662d68bc861a__danh-sach-thi-sinh-trung-tuyen-dai-hoc-chinh-quy-nganh-thanh-nha.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1O-d1Cf8evBjt8ePk0xZzVLK3T2JPV9tj",
+  "final_url": "https://drive.usercontent.google.com/download?id=1O-d1Cf8evBjt8ePk0xZzVLK3T2JPV9tj&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T09:09:07+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pdf2docx_low_text_length",
+  "error": ""
+}

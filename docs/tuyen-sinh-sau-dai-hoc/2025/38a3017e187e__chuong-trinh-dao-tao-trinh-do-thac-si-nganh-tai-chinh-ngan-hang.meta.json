@@ -1,0 +1,29 @@
+{
+  "doc_id": "38a3017e187e",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1aiyo8onSpCrWgVESDG2w9Q2VKyvB9lfc",
+  "target_url": "https://drive.google.com/file/d/1aiyo8onSpCrWgVESDG2w9Q2VKyvB9lfc/preview",
+  "target_title": "Legacy embedded document",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/chuong-trinh-dao-tao-trinh-do-thac-si-nganh-tai-chinh-ngan-hang-dinh-huong-ung-dung-2025",
+  "source_title": "Chương trình đào tạo trình độ Thạc sĩ ngành Tài chính - Ngân hàng định hướng ứng dụng 2025",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/chuong-trinh-dao-tao-trinh-do-thac-si-nganh-tai-chinh-ngan-hang-dinh-huong-ung-dung-2025",
+      "source_title": "Chương trình đào tạo trình độ Thạc sĩ ngành Tài chính - Ngân hàng định hướng ứng dụng 2025"
+    }
+  ],
+  "link_type": "document",
+  "topic": "học vụ",
+  "topic_slug": "tuyen-sinh-sau-dai-hoc",
+  "year": "2025",
+  "discovered_at": "2026-12-09T00:27:00+07:00",
+  "docx_path": "docs/tuyen-sinh-sau-dai-hoc/2025/38a3017e187e__chuong-trinh-dao-tao-trinh-do-thac-si-nganh-tai-chinh-ngan-hang.docx",
+  "meta_path": "docs/tuyen-sinh-sau-dai-hoc/2025/38a3017e187e__chuong-trinh-dao-tao-trinh-do-thac-si-nganh-tai-chinh-ngan-hang.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1aiyo8onSpCrWgVESDG2w9Q2VKyvB9lfc",
+  "final_url": "https://drive.usercontent.google.com/download?id=1aiyo8onSpCrWgVESDG2w9Q2VKyvB9lfc&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-09T22:35:35+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pypdf_low_text_length",
+  "error": ""
+}

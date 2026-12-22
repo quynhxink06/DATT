@@ -1,0 +1,29 @@
+{
+  "doc_id": "94942264afa7",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1FsaqwSo1r0BTAn_tXPGKABebNhII5z75",
+  "target_url": "https://drive.google.com/file/d/1FsaqwSo1r0BTAn_tXPGKABebNhII5z75/preview",
+  "target_title": "Legacy embedded document",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-v-v-tuyen-sinh-trinh-do-thac-si-nam-2025-dot-2",
+  "source_title": "THÔNG BÁO V/v tuyển sinh trình độ thạc sĩ năm 2025 (đợt 2) - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-v-v-tuyen-sinh-trinh-do-thac-si-nam-2025-dot-2",
+      "source_title": "THÔNG BÁO V/v tuyển sinh trình độ thạc sĩ năm 2025 (đợt 2) - Thang Long University"
+    }
+  ],
+  "link_type": "document",
+  "topic": "học vụ",
+  "topic_slug": "tuyen-sinh-sau-dai-hoc",
+  "year": "2025",
+  "discovered_at": "2026-12-09T00:32:00+07:00",
+  "docx_path": "docs/tuyen-sinh-sau-dai-hoc/2025/94942264afa7__thong-bao-v-v-tuyen-sinh-trinh-do-thac-si-nam-2025-dot-2-thang-l.docx",
+  "meta_path": "docs/tuyen-sinh-sau-dai-hoc/2025/94942264afa7__thong-bao-v-v-tuyen-sinh-trinh-do-thac-si-nam-2025-dot-2-thang-l.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1FsaqwSo1r0BTAn_tXPGKABebNhII5z75",
+  "final_url": "https://drive.usercontent.google.com/download?id=1FsaqwSo1r0BTAn_tXPGKABebNhII5z75&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T06:37:56+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pdf2docx_low_text_length",
+  "error": ""
+}

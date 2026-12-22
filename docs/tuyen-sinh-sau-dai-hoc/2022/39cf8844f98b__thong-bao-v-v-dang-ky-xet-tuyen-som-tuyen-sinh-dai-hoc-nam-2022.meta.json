@@ -1,0 +1,29 @@
+{
+  "doc_id": "39cf8844f98b",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1OUuhtJOogGpBZFQqQJRgubEkNRDD6qtP",
+  "target_url": "https://drive.google.com/file/d/1OUuhtJOogGpBZFQqQJRgubEkNRDD6qtP/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-v-v-dang-ky-xet-tuyen-som-tuyen-sinh-dai-hoc-nam-2022",
+  "source_title": "Thông báo V/v Đăng ký xét tuyển sớm - Tuyển sinh đại học năm 2022 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-v-v-dang-ky-xet-tuyen-som-tuyen-sinh-dai-hoc-nam-2022",
+      "source_title": "Thông báo V/v Đăng ký xét tuyển sớm - Tuyển sinh đại học năm 2022 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "tuyen-sinh-sau-dai-hoc",
+  "year": "2022",
+  "discovered_at": "2026-12-09T23:00:04+07:00",
+  "docx_path": "docs/tuyen-sinh-sau-dai-hoc/2022/39cf8844f98b__thong-bao-v-v-dang-ky-xet-tuyen-som-tuyen-sinh-dai-hoc-nam-2022.docx",
+  "meta_path": "docs/tuyen-sinh-sau-dai-hoc/2022/39cf8844f98b__thong-bao-v-v-dang-ky-xet-tuyen-som-tuyen-sinh-dai-hoc-nam-2022.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1OUuhtJOogGpBZFQqQJRgubEkNRDD6qtP",
+  "final_url": "https://drive.usercontent.google.com/download?id=1OUuhtJOogGpBZFQqQJRgubEkNRDD6qtP&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T08:31:36+07:00",
+  "status": "ok",
+  "extraction_method": "pdf2docx",
+  "error": ""
+}

@@ -1,0 +1,29 @@
+{
+  "doc_id": "ae104c0afb49",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1AOVwaHhQ9PAoA5bdAQQTM1v-vkX0cxZr",
+  "target_url": "https://drive.google.com/file/d/1AOVwaHhQ9PAoA5bdAQQTM1v-vkX0cxZr/preview",
+  "target_title": "Legacy embedded document",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-ve-viec-tuyen-sinh-trinh-do-thac-si-nam-2026",
+  "source_title": "THÔNG BÁO Về việc tuyển sinh trình độ thạc sĩ năm 2026 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-ve-viec-tuyen-sinh-trinh-do-thac-si-nam-2026",
+      "source_title": "THÔNG BÁO Về việc tuyển sinh trình độ thạc sĩ năm 2026 - Thang Long University"
+    }
+  ],
+  "link_type": "document",
+  "topic": "học vụ",
+  "topic_slug": "tuyen-sinh-sau-dai-hoc",
+  "year": "2026",
+  "discovered_at": "2026-12-09T00:12:00+07:00",
+  "docx_path": "docs/tuyen-sinh-sau-dai-hoc/2026/ae104c0afb49__thong-bao-ve-viec-tuyen-sinh-trinh-do-thac-si-nam-2026-thang-lon.docx",
+  "meta_path": "docs/tuyen-sinh-sau-dai-hoc/2026/ae104c0afb49__thong-bao-ve-viec-tuyen-sinh-trinh-do-thac-si-nam-2026-thang-lon.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1AOVwaHhQ9PAoA5bdAQQTM1v-vkX0cxZr",
+  "final_url": "https://drive.usercontent.google.com/download?id=1AOVwaHhQ9PAoA5bdAQQTM1v-vkX0cxZr&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-09T22:20:54+07:00",
+  "status": "ok",
+  "extraction_method": "pdf2docx",
+  "error": ""
+}

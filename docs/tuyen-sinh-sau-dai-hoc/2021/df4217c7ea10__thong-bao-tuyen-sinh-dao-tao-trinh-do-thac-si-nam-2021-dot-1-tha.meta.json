@@ -1,0 +1,29 @@
+{
+  "doc_id": "df4217c7ea10",
+  "drive_kind": "drive_file",
+  "drive_file_id": "175FFxn3CvCBqHC4XLjLzNVv4FfaLw89d",
+  "target_url": "https://drive.google.com/file/d/175FFxn3CvCBqHC4XLjLzNVv4FfaLw89d/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-tuyen-sinh-dao-tao-trinh-do-thac-si-nam-2021-dot-1",
+  "source_title": "THÔNG BÁO Tuyển sinh đào tạo trình độ thạc sĩ năm 2021 (Đợt 1) - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-tuyen-sinh-dao-tao-trinh-do-thac-si-nam-2021-dot-1",
+      "source_title": "THÔNG BÁO Tuyển sinh đào tạo trình độ thạc sĩ năm 2021 (Đợt 1) - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "tuyen-sinh-sau-dai-hoc",
+  "year": "2021",
+  "discovered_at": "2026-12-09T23:49:12+07:00",
+  "docx_path": "docs/tuyen-sinh-sau-dai-hoc/2021/df4217c7ea10__thong-bao-tuyen-sinh-dao-tao-trinh-do-thac-si-nam-2021-dot-1-tha.docx",
+  "meta_path": "docs/tuyen-sinh-sau-dai-hoc/2021/df4217c7ea10__thong-bao-tuyen-sinh-dao-tao-trinh-do-thac-si-nam-2021-dot-1-tha.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=175FFxn3CvCBqHC4XLjLzNVv4FfaLw89d",
+  "final_url": "https://drive.usercontent.google.com/download?id=175FFxn3CvCBqHC4XLjLzNVv4FfaLw89d&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T09:51:28+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pdf2docx_low_text_length",
+  "error": ""
+}

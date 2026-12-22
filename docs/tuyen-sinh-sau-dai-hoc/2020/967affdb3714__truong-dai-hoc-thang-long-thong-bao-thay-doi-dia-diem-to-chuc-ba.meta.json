@@ -1,0 +1,29 @@
+{
+  "doc_id": "967affdb3714",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1igsNcI8bpvH3EPjHepdVY1xZUkrsXw5N",
+  "target_url": "https://drive.google.com/file/d/1igsNcI8bpvH3EPjHepdVY1xZUkrsXw5N/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/truong-dai-hoc-thang-long-thong-bao-thay-doi-dia-diem-to-chuc-bao-ve-luan-an-tien-si-cap-truong-cho-nghien-cuu-sinh-nguyen-ngoc-hai-khoa-1-2020-2023",
+  "source_title": "Trường Đại học Thăng Long thông báo thay đổi địa điểm tổ chức bảo vệ luận án Tiến sĩ cấp Trường cho nghiên cứu sinh Nguyễn Ngọc Hải - Khóa 1 (2020-2023) - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/truong-dai-hoc-thang-long-thong-bao-thay-doi-dia-diem-to-chuc-bao-ve-luan-an-tien-si-cap-truong-cho-nghien-cuu-sinh-nguyen-ngoc-hai-khoa-1-2020-2023",
+      "source_title": "Trường Đại học Thăng Long thông báo thay đổi địa điểm tổ chức bảo vệ luận án Tiến sĩ cấp Trường cho nghiên cứu sinh Nguyễn Ngọc Hải - Khóa 1 (2020-2023) - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "tuyen-sinh-sau-dai-hoc",
+  "year": "2020",
+  "discovered_at": "2026-12-09T21:58:44+07:00",
+  "docx_path": "docs/tuyen-sinh-sau-dai-hoc/2020/967affdb3714__truong-dai-hoc-thang-long-thong-bao-thay-doi-dia-diem-to-chuc-ba.docx",
+  "meta_path": "docs/tuyen-sinh-sau-dai-hoc/2020/967affdb3714__truong-dai-hoc-thang-long-thong-bao-thay-doi-dia-diem-to-chuc-ba.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1igsNcI8bpvH3EPjHepdVY1xZUkrsXw5N",
+  "final_url": "https://drive.usercontent.google.com/download?id=1igsNcI8bpvH3EPjHepdVY1xZUkrsXw5N&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T08:54:25+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pdf2docx_low_text_length",
+  "error": ""
+}

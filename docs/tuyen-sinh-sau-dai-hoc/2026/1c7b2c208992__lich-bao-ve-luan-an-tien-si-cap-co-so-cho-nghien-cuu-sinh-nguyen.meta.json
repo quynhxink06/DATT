@@ -1,0 +1,29 @@
+{
+  "doc_id": "1c7b2c208992",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1ff0pFo_0r56zjl_8T3aX5BmTdxKH8pTi",
+  "target_url": "https://drive.google.com/file/d/1ff0pFo_0r56zjl_8T3aX5BmTdxKH8pTi/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/lich-bao-ve-luan-an-tien-si-cap-co-so-cho-nghien-cuu-sinh-nguyen-ngoc-hai",
+  "source_title": "Lịch bảo vệ luận án tiến sĩ cấp cơ sở cho nghiên cứu sinh Nguyễn Ngọc Hải - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/lich-bao-ve-luan-an-tien-si-cap-co-so-cho-nghien-cuu-sinh-nguyen-ngoc-hai",
+      "source_title": "Lịch bảo vệ luận án tiến sĩ cấp cơ sở cho nghiên cứu sinh Nguyễn Ngọc Hải - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "tuyen-sinh-sau-dai-hoc",
+  "year": "2026",
+  "discovered_at": "2026-12-09T22:20:23+07:00",
+  "docx_path": "docs/tuyen-sinh-sau-dai-hoc/2026/1c7b2c208992__lich-bao-ve-luan-an-tien-si-cap-co-so-cho-nghien-cuu-sinh-nguyen.docx",
+  "meta_path": "docs/tuyen-sinh-sau-dai-hoc/2026/1c7b2c208992__lich-bao-ve-luan-an-tien-si-cap-co-so-cho-nghien-cuu-sinh-nguyen.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1ff0pFo_0r56zjl_8T3aX5BmTdxKH8pTi",
+  "final_url": "https://drive.usercontent.google.com/download?id=1ff0pFo_0r56zjl_8T3aX5BmTdxKH8pTi&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T09:15:31+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pdf2docx_low_text_length",
+  "error": ""
+}

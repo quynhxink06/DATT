@@ -1,0 +1,29 @@
+{
+  "doc_id": "8eba9b694f95",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1O9kYsItm0ZFWfwetYntAaPBO56P1d3Cd",
+  "target_url": "https://drive.google.com/file/d/1O9kYsItm0ZFWfwetYntAaPBO56P1d3Cd/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-xet-tuyen-bo-sung-tuyen-sinh-dai-hoc-nam-2024",
+  "source_title": "THÔNG BÁO Xét tuyển bổ sung - Tuyển sinh đại học năm 2024 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-xet-tuyen-bo-sung-tuyen-sinh-dai-hoc-nam-2024",
+      "source_title": "THÔNG BÁO Xét tuyển bổ sung - Tuyển sinh đại học năm 2024 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "tuyen-sinh-sau-dai-hoc",
+  "year": "2024",
+  "discovered_at": "2026-12-09T21:15:42+07:00",
+  "docx_path": "docs/tuyen-sinh-sau-dai-hoc/2024/8eba9b694f95__thong-bao-xet-tuyen-bo-sung-tuyen-sinh-dai-hoc-nam-2024-thang-lo.docx",
+  "meta_path": "docs/tuyen-sinh-sau-dai-hoc/2024/8eba9b694f95__thong-bao-xet-tuyen-bo-sung-tuyen-sinh-dai-hoc-nam-2024-thang-lo.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1O9kYsItm0ZFWfwetYntAaPBO56P1d3Cd",
+  "final_url": "https://drive.usercontent.google.com/download?id=1O9kYsItm0ZFWfwetYntAaPBO56P1d3Cd&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T08:14:34+07:00",
+  "status": "ok",
+  "extraction_method": "pdf2docx",
+  "error": ""
+}

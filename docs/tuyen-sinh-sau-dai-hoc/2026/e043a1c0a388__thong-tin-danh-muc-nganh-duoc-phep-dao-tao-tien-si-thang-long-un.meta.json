@@ -1,0 +1,33 @@
+{
+  "doc_id": "e043a1c0a388",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1v25CtOOQecG3lQNIFeSutKsAWxBPY6yW",
+  "target_url": "https://drive.google.com/file/d/1v25CtOOQecG3lQNIFeSutKsAWxBPY6yW/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-tin-danh-muc-nganh-duoc-phep-dao-tao-tien-si-1936",
+  "source_title": "Thông tin danh mục ngành được phép đào tạo tiến sĩ - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-tin-danh-muc-nganh-duoc-phep-dao-tao-tien-si-1936",
+      "source_title": "Thông tin danh mục ngành được phép đào tạo tiến sĩ - Thang Long University"
+    },
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-tin-danh-muc-nganh-duoc-phep-dao-tao-tien-si",
+      "source_title": "Thông tin danh mục ngành được phép đào tạo Tiến sĩ - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "tuyen-sinh-sau-dai-hoc",
+  "year": "2026",
+  "discovered_at": "2026-12-09T20:23:25+07:00",
+  "docx_path": "docs/tuyen-sinh-sau-dai-hoc/2026/e043a1c0a388__thong-tin-danh-muc-nganh-duoc-phep-dao-tao-tien-si-thang-long-un.docx",
+  "meta_path": "docs/tuyen-sinh-sau-dai-hoc/2026/e043a1c0a388__thong-tin-danh-muc-nganh-duoc-phep-dao-tao-tien-si-thang-long-un.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1v25CtOOQecG3lQNIFeSutKsAWxBPY6yW",
+  "final_url": "https://drive.usercontent.google.com/download?id=1v25CtOOQecG3lQNIFeSutKsAWxBPY6yW&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-09T23:04:11+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pdf2docx_low_text_length",
+  "error": ""
+}

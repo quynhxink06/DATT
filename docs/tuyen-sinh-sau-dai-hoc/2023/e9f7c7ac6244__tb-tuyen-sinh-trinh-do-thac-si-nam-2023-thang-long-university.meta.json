@@ -1,0 +1,29 @@
+{
+  "doc_id": "e9f7c7ac6244",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1PVAxrNDUpUoxBhIiyfTcFdD77RyVBwnL",
+  "target_url": "https://drive.google.com/file/d/1PVAxrNDUpUoxBhIiyfTcFdD77RyVBwnL/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/tb-tuyen-sinh-trinh-do-thac-si-nam-2023",
+  "source_title": "TB tuyển sinh trình độ thạc sĩ năm 2023 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/tb-tuyen-sinh-trinh-do-thac-si-nam-2023",
+      "source_title": "TB tuyển sinh trình độ thạc sĩ năm 2023 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "tuyen-sinh-sau-dai-hoc",
+  "year": "2023",
+  "discovered_at": "2026-12-09T22:15:43+07:00",
+  "docx_path": "docs/tuyen-sinh-sau-dai-hoc/2023/e9f7c7ac6244__tb-tuyen-sinh-trinh-do-thac-si-nam-2023-thang-long-university.docx",
+  "meta_path": "docs/tuyen-sinh-sau-dai-hoc/2023/e9f7c7ac6244__tb-tuyen-sinh-trinh-do-thac-si-nam-2023-thang-long-university.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1PVAxrNDUpUoxBhIiyfTcFdD77RyVBwnL",
+  "final_url": "https://drive.usercontent.google.com/download?id=1PVAxrNDUpUoxBhIiyfTcFdD77RyVBwnL&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T09:10:25+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pdf2docx_low_text_length",
+  "error": ""
+}

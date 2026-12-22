@@ -1,0 +1,29 @@
+{
+  "doc_id": "c3483c285dd7",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1R0qYmngEm7SMx6cbNHej55GAfCW3MMT1",
+  "target_url": "https://drive.google.com/file/d/1R0qYmngEm7SMx6cbNHej55GAfCW3MMT1/view?usp=drive_link",
+  "target_title": "Legacy embedded document",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/chuong-trinh-dao-tao-cao-hoc-nganh-dieu-duong",
+  "source_title": "CHƯƠNG TRÌNH ĐÀO TẠO CAO HỌC NGÀNH ĐIỀU DƯỠNG - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/chuong-trinh-dao-tao-cao-hoc-nganh-dieu-duong",
+      "source_title": "CHƯƠNG TRÌNH ĐÀO TẠO CAO HỌC NGÀNH ĐIỀU DƯỠNG - Thang Long University"
+    }
+  ],
+  "link_type": "document",
+  "topic": "học vụ",
+  "topic_slug": "tuyen-sinh-sau-dai-hoc",
+  "year": "2026",
+  "discovered_at": "2026-12-09T22:15:43+07:00",
+  "docx_path": "docs/tuyen-sinh-sau-dai-hoc/2026/c3483c285dd7__chuong-trinh-dao-tao-cao-hoc-nganh-dieu-duong-thang-long-univers.docx",
+  "meta_path": "docs/tuyen-sinh-sau-dai-hoc/2026/c3483c285dd7__chuong-trinh-dao-tao-cao-hoc-nganh-dieu-duong-thang-long-univers.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1R0qYmngEm7SMx6cbNHej55GAfCW3MMT1",
+  "final_url": "https://drive.usercontent.google.com/download?id=1R0qYmngEm7SMx6cbNHej55GAfCW3MMT1&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T09:11:50+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pypdf_low_text_length",
+  "error": ""
+}

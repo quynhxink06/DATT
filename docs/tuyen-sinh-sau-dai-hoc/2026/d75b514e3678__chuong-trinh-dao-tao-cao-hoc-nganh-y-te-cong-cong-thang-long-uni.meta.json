@@ -1,0 +1,29 @@
+{
+  "doc_id": "d75b514e3678",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1U4lRaBNmDqufgOSSpVDs-zT2RjAgkg67",
+  "target_url": "https://drive.google.com/file/d/1U4lRaBNmDqufgOSSpVDs-zT2RjAgkg67/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/chuong-trinh-dao-tao-cao-hoc-nganh-y-te-cong-cong",
+  "source_title": "CHƯƠNG TRÌNH ĐÀO TẠO CAO HỌC NGÀNH Y TẾ CÔNG CÔNG - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/chuong-trinh-dao-tao-cao-hoc-nganh-y-te-cong-cong",
+      "source_title": "CHƯƠNG TRÌNH ĐÀO TẠO CAO HỌC NGÀNH Y TẾ CÔNG CÔNG - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "tuyen-sinh-sau-dai-hoc",
+  "year": "2026",
+  "discovered_at": "2026-12-09T22:15:43+07:00",
+  "docx_path": "docs/tuyen-sinh-sau-dai-hoc/2026/d75b514e3678__chuong-trinh-dao-tao-cao-hoc-nganh-y-te-cong-cong-thang-long-uni.docx",
+  "meta_path": "docs/tuyen-sinh-sau-dai-hoc/2026/d75b514e3678__chuong-trinh-dao-tao-cao-hoc-nganh-y-te-cong-cong-thang-long-uni.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1U4lRaBNmDqufgOSSpVDs-zT2RjAgkg67",
+  "final_url": "https://drive.usercontent.google.com/download?id=1U4lRaBNmDqufgOSSpVDs-zT2RjAgkg67&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T09:10:52+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pdf2docx_low_text_length",
+  "error": ""
+}

@@ -1,0 +1,29 @@
+{
+  "doc_id": "3dbcac0a27b9",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1CTnBLN5ERzkLqxKnKvHscZ74pjka-I0M",
+  "target_url": "https://drive.google.com/file/d/1CTnBLN5ERzkLqxKnKvHscZ74pjka-I0M/preview",
+  "target_title": "Legacy embedded document",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-v-v-tuyen-sinh-trinh-do-chuyen-khoa-cap-ii-nam-2024-dot-2",
+  "source_title": "THÔNG BÁO V/v tuyển sinh trình độ chuyển khoa cấp II năm 2024 (Đợt 2) - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-v-v-tuyen-sinh-trinh-do-chuyen-khoa-cap-ii-nam-2024-dot-2",
+      "source_title": "THÔNG BÁO V/v tuyển sinh trình độ chuyển khoa cấp II năm 2024 (Đợt 2) - Thang Long University"
+    }
+  ],
+  "link_type": "document",
+  "topic": "học vụ",
+  "topic_slug": "tuyen-sinh-sau-dai-hoc",
+  "year": "2024",
+  "discovered_at": "2026-12-09T21:11:41+07:00",
+  "docx_path": "docs/tuyen-sinh-sau-dai-hoc/2024/3dbcac0a27b9__thong-bao-v-v-tuyen-sinh-trinh-do-chuyen-khoa-cap-ii-nam-2024-do.docx",
+  "meta_path": "docs/tuyen-sinh-sau-dai-hoc/2024/3dbcac0a27b9__thong-bao-v-v-tuyen-sinh-trinh-do-chuyen-khoa-cap-ii-nam-2024-do.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1CTnBLN5ERzkLqxKnKvHscZ74pjka-I0M",
+  "final_url": "https://drive.usercontent.google.com/download?id=1CTnBLN5ERzkLqxKnKvHscZ74pjka-I0M&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T08:09:09+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pdf2docx_low_text_length",
+  "error": ""
+}

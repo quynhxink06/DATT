@@ -1,0 +1,29 @@
+{
+  "doc_id": "7749415a6965",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1BxrBkM_Hqa35DKMia_QT6QarbygFtBZn",
+  "target_url": "https://drive.google.com/file/d/1BxrBkM_Hqa35DKMia_QT6QarbygFtBZn/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-v-v-ket-qua-trung-tuyen-va-nhap-hoc-he-lien-thong-dai-hoc-chinh-quy-va-vua-lam-vua-hoc-nganh-dieu-duong-nam-hoc-2025-2026",
+  "source_title": "THÔNG BÁO V/v kết quả trúng tuyển và nhập học hệ liên thông đại học chính quy và vừa làm vừa học ngành Điều dưỡng năm học 2025 - 2026",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-v-v-ket-qua-trung-tuyen-va-nhap-hoc-he-lien-thong-dai-hoc-chinh-quy-va-vua-lam-vua-hoc-nganh-dieu-duong-nam-hoc-2025-2026",
+      "source_title": "THÔNG BÁO V/v kết quả trúng tuyển và nhập học hệ liên thông đại học chính quy và vừa làm vừa học ngành Điều dưỡng năm học 2025 - 2026"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "tuyen-sinh-sau-dai-hoc",
+  "year": "2025",
+  "discovered_at": "2026-12-09T00:30:00+07:00",
+  "docx_path": "docs/tuyen-sinh-sau-dai-hoc/2025/7749415a6965__thong-bao-v-v-ket-qua-trung-tuyen-va-nhap-hoc-he-lien-thong-dai.docx",
+  "meta_path": "docs/tuyen-sinh-sau-dai-hoc/2025/7749415a6965__thong-bao-v-v-ket-qua-trung-tuyen-va-nhap-hoc-he-lien-thong-dai.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1BxrBkM_Hqa35DKMia_QT6QarbygFtBZn",
+  "final_url": "https://drive.usercontent.google.com/download?id=1BxrBkM_Hqa35DKMia_QT6QarbygFtBZn&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-09T22:42:28+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pdf2docx_low_text_length",
+  "error": ""
+}

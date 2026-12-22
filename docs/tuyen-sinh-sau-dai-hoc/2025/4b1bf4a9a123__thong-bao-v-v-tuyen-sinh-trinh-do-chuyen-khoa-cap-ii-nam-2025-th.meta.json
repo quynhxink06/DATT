@@ -1,0 +1,29 @@
+{
+  "doc_id": "4b1bf4a9a123",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1LaUWs62ID1FbP8g__G-9kpdysQtv2LkU",
+  "target_url": "https://drive.google.com/file/d/1LaUWs62ID1FbP8g__G-9kpdysQtv2LkU/preview",
+  "target_title": "Legacy embedded document",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-v-v-tuyen-sinh-trinh-do-chuyen-khoa-cap-ii-nam-2025",
+  "source_title": "THÔNG BÁO V/v tuyển sinh trình độ chuyên khoa cấp II năm 2025 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-v-v-tuyen-sinh-trinh-do-chuyen-khoa-cap-ii-nam-2025",
+      "source_title": "THÔNG BÁO V/v tuyển sinh trình độ chuyên khoa cấp II năm 2025 - Thang Long University"
+    }
+  ],
+  "link_type": "document",
+  "topic": "học vụ",
+  "topic_slug": "tuyen-sinh-sau-dai-hoc",
+  "year": "2025",
+  "discovered_at": "2026-12-09T00:30:00+07:00",
+  "docx_path": "docs/tuyen-sinh-sau-dai-hoc/2025/4b1bf4a9a123__thong-bao-v-v-tuyen-sinh-trinh-do-chuyen-khoa-cap-ii-nam-2025-th.docx",
+  "meta_path": "docs/tuyen-sinh-sau-dai-hoc/2025/4b1bf4a9a123__thong-bao-v-v-tuyen-sinh-trinh-do-chuyen-khoa-cap-ii-nam-2025-th.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1LaUWs62ID1FbP8g__G-9kpdysQtv2LkU",
+  "final_url": "https://drive.usercontent.google.com/download?id=1LaUWs62ID1FbP8g__G-9kpdysQtv2LkU&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T06:36:48+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pdf2docx_low_text_length",
+  "error": ""
+}

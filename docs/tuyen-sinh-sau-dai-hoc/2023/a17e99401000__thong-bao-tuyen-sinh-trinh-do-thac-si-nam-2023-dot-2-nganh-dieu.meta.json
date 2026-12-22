@@ -1,0 +1,29 @@
+{
+  "doc_id": "a17e99401000",
+  "drive_kind": "gdoc",
+  "drive_file_id": "1SAWeEfKQm-bZjsHypcnxTlPz8EyQyzLH",
+  "target_url": "https://docs.google.com/document/d/1SAWeEfKQm-bZjsHypcnxTlPz8EyQyzLH/edit?usp=drive_link&ouid=112771084637634554364&rtpof=true&sd=true",
+  "target_title": "Legacy embedded document",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-tuyen-sinh-trinh-do-thac-si-nam-2023-dot-2-nganh-dieu-duong-va-y-te-cong-cong",
+  "source_title": "Thông báo tuyển sinh trình độ thạc sĩ năm 2023 (đợt 2) ngành Điều dưỡng và Y tế công cộng - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-tuyen-sinh-trinh-do-thac-si-nam-2023-dot-2-nganh-dieu-duong-va-y-te-cong-cong",
+      "source_title": "Thông báo tuyển sinh trình độ thạc sĩ năm 2023 (đợt 2) ngành Điều dưỡng và Y tế công cộng - Thang Long University"
+    }
+  ],
+  "link_type": "document",
+  "topic": "học vụ",
+  "topic_slug": "tuyen-sinh-sau-dai-hoc",
+  "year": "2023",
+  "discovered_at": "2026-12-09T22:02:26+07:00",
+  "docx_path": "docs/tuyen-sinh-sau-dai-hoc/2023/a17e99401000__thong-bao-tuyen-sinh-trinh-do-thac-si-nam-2023-dot-2-nganh-dieu.docx",
+  "meta_path": "docs/tuyen-sinh-sau-dai-hoc/2023/a17e99401000__thong-bao-tuyen-sinh-trinh-do-thac-si-nam-2023-dot-2-nganh-dieu.meta.json",
+  "download_url": "https://docs.google.com/document/d/1SAWeEfKQm-bZjsHypcnxTlPz8EyQyzLH/export?format=docx",
+  "final_url": "https://doc-00-9o-docstext.googleusercontent.com/export/dr04igesal9pftlk9arelf1tq8/3tdbkp7ojn22ntt2ava1ccjt5c/1796867905000/112771084637634554364/*/1SAWeEfKQm-bZjsHypcnxTlPz8EyQyzLH?format=docx",
+  "detected_type": "docx",
+  "converted_at": "2026-12-10T08:58:27+07:00",
+  "status": "ok",
+  "extraction_method": "direct_docx",
+  "error": ""
+}

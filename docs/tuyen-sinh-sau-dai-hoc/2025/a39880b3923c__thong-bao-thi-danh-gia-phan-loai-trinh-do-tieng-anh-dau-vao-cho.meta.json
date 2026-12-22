@@ -1,0 +1,29 @@
+{
+  "doc_id": "a39880b3923c",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1e4teTWHNucYcj86DTgUdwIaDVpGSrp3H",
+  "target_url": "https://drive.google.com/file/d/1e4teTWHNucYcj86DTgUdwIaDVpGSrp3H/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-thi-danh-gia-phan-loai-trinh-do-tieng-anh-dau-vao-cho-sinh-vien-tuyen-sinh-nam-hoc-2025-2026-khoa-38",
+  "source_title": "THÔNG BÁO Thi đánh giá phân loại trình độ tiếng Anh đầu vào cho sinh viên tuyển sinh năm học 2025 - 2026 (Khoá 38)",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-thi-danh-gia-phan-loai-trinh-do-tieng-anh-dau-vao-cho-sinh-vien-tuyen-sinh-nam-hoc-2025-2026-khoa-38",
+      "source_title": "THÔNG BÁO Thi đánh giá phân loại trình độ tiếng Anh đầu vào cho sinh viên tuyển sinh năm học 2025 - 2026 (Khoá 38)"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "tuyen-sinh-sau-dai-hoc",
+  "year": "2025",
+  "discovered_at": "2026-12-09T00:29:00+07:00",
+  "docx_path": "docs/tuyen-sinh-sau-dai-hoc/2025/a39880b3923c__thong-bao-thi-danh-gia-phan-loai-trinh-do-tieng-anh-dau-vao-cho.docx",
+  "meta_path": "docs/tuyen-sinh-sau-dai-hoc/2025/a39880b3923c__thong-bao-thi-danh-gia-phan-loai-trinh-do-tieng-anh-dau-vao-cho.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1e4teTWHNucYcj86DTgUdwIaDVpGSrp3H",
+  "final_url": "https://drive.usercontent.google.com/download?id=1e4teTWHNucYcj86DTgUdwIaDVpGSrp3H&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-09T22:39:55+07:00",
+  "status": "ok",
+  "extraction_method": "pdf2docx",
+  "error": ""
+}

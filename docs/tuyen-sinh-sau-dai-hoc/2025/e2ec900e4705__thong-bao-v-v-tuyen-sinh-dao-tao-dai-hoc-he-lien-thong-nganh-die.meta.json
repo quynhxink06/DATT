@@ -1,0 +1,29 @@
+{
+  "doc_id": "e2ec900e4705",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1y2Ue7snZVZFB6qUES22K-GlyTKsbVxTi",
+  "target_url": "https://drive.google.com/file/d/1y2Ue7snZVZFB6qUES22K-GlyTKsbVxTi/preview",
+  "target_title": "Legacy embedded document",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-v-v-tuyen-sinh-dao-tao-dai-hoc-he-lien-thong-nganh-dieu-duong-nam-hoc-2025-2026",
+  "source_title": "THÔNG BÁO V/v tuyển sinh đào tạo đại học hệ liên thông ngành Điều dưỡng năm học 2025 - 2026 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-v-v-tuyen-sinh-dao-tao-dai-hoc-he-lien-thong-nganh-dieu-duong-nam-hoc-2025-2026",
+      "source_title": "THÔNG BÁO V/v tuyển sinh đào tạo đại học hệ liên thông ngành Điều dưỡng năm học 2025 - 2026 - Thang Long University"
+    }
+  ],
+  "link_type": "document",
+  "topic": "học vụ",
+  "topic_slug": "tuyen-sinh-sau-dai-hoc",
+  "year": "2025",
+  "discovered_at": "2026-12-09T20:23:25+07:00",
+  "docx_path": "docs/tuyen-sinh-sau-dai-hoc/2025/e2ec900e4705__thong-bao-v-v-tuyen-sinh-dao-tao-dai-hoc-he-lien-thong-nganh-die.docx",
+  "meta_path": "docs/tuyen-sinh-sau-dai-hoc/2025/e2ec900e4705__thong-bao-v-v-tuyen-sinh-dao-tao-dai-hoc-he-lien-thong-nganh-die.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1y2Ue7snZVZFB6qUES22K-GlyTKsbVxTi",
+  "final_url": "https://drive.usercontent.google.com/download?id=1y2Ue7snZVZFB6qUES22K-GlyTKsbVxTi&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-09T23:03:38+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pdf2docx_low_text_length",
+  "error": ""
+}

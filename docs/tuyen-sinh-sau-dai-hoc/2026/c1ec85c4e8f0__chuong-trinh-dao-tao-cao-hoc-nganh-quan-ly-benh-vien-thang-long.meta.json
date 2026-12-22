@@ -1,0 +1,29 @@
+{
+  "doc_id": "c1ec85c4e8f0",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1SX4rDHRPk3S74tb2JszjiY7WoWisuHT0",
+  "target_url": "https://drive.google.com/file/d/1SX4rDHRPk3S74tb2JszjiY7WoWisuHT0/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/chuong-trinh-dao-tao-cao-hoc-nganh-quan-ly-benh-vien",
+  "source_title": "CHƯƠNG TRÌNH ĐÀO TẠO CAO HỌC NGÀNH QUẢN LÝ BỆNH VIỆN - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/chuong-trinh-dao-tao-cao-hoc-nganh-quan-ly-benh-vien",
+      "source_title": "CHƯƠNG TRÌNH ĐÀO TẠO CAO HỌC NGÀNH QUẢN LÝ BỆNH VIỆN - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "tuyen-sinh-sau-dai-hoc",
+  "year": "2026",
+  "discovered_at": "2026-12-09T22:15:43+07:00",
+  "docx_path": "docs/tuyen-sinh-sau-dai-hoc/2026/c1ec85c4e8f0__chuong-trinh-dao-tao-cao-hoc-nganh-quan-ly-benh-vien-thang-long.docx",
+  "meta_path": "docs/tuyen-sinh-sau-dai-hoc/2026/c1ec85c4e8f0__chuong-trinh-dao-tao-cao-hoc-nganh-quan-ly-benh-vien-thang-long.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1SX4rDHRPk3S74tb2JszjiY7WoWisuHT0",
+  "final_url": "https://drive.usercontent.google.com/download?id=1SX4rDHRPk3S74tb2JszjiY7WoWisuHT0&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T09:11:05+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pypdf_low_text_length",
+  "error": ""
+}

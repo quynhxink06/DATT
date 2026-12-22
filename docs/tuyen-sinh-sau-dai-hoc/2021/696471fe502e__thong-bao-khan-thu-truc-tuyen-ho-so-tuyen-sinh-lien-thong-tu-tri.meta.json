@@ -1,0 +1,29 @@
+{
+  "doc_id": "696471fe502e",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1Io5d8vQBV4WlMzlar5KuFWxhmCJ6EC__",
+  "target_url": "https://drive.google.com/file/d/1Io5d8vQBV4WlMzlar5KuFWxhmCJ6EC__/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-khan-thu-truc-tuyen-ho-so-tuyen-sinh-lien-thong-tu-trinh-do-cao-dang-len-trinh-do-dai-hoc-nganh-dieu-duong-he-vua-lam-vua-hoc-nam-2021",
+  "source_title": "THÔNG BÁO KHẨN Thu trực tuyến hồ sơ tuyển sinh liên thông từ trình độ cao đẳng lên trình độ đại học ngành Điều dưỡng hệ vừa làm vừa học năm 2021 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-khan-thu-truc-tuyen-ho-so-tuyen-sinh-lien-thong-tu-trinh-do-cao-dang-len-trinh-do-dai-hoc-nganh-dieu-duong-he-vua-lam-vua-hoc-nam-2021",
+      "source_title": "THÔNG BÁO KHẨN Thu trực tuyến hồ sơ tuyển sinh liên thông từ trình độ cao đẳng lên trình độ đại học ngành Điều dưỡng hệ vừa làm vừa học năm 2021 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "tuyen-sinh-sau-dai-hoc",
+  "year": "2021",
+  "discovered_at": "2026-12-09T23:36:38+07:00",
+  "docx_path": "docs/tuyen-sinh-sau-dai-hoc/2021/696471fe502e__thong-bao-khan-thu-truc-tuyen-ho-so-tuyen-sinh-lien-thong-tu-tri.docx",
+  "meta_path": "docs/tuyen-sinh-sau-dai-hoc/2021/696471fe502e__thong-bao-khan-thu-truc-tuyen-ho-so-tuyen-sinh-lien-thong-tu-tri.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1Io5d8vQBV4WlMzlar5KuFWxhmCJ6EC__",
+  "final_url": "https://drive.usercontent.google.com/download?id=1Io5d8vQBV4WlMzlar5KuFWxhmCJ6EC__&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T09:42:43+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pdf2docx_low_text_length",
+  "error": ""
+}
