@@ -1,0 +1,29 @@
+{
+  "doc_id": "ef9cb8c20183",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1T0ZkNiAlwUouVOh5B5vjR5PGYGGXLAKw",
+  "target_url": "https://drive.google.com/file/d/1T0ZkNiAlwUouVOh5B5vjR5PGYGGXLAKw/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/cong-khai-cam-ket-chat-luong-dao-tao-nam-2021-2022",
+  "source_title": "Công khai cam kết chất lượng đào tạo năm 2021-2022 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/cong-khai-cam-ket-chat-luong-dao-tao-nam-2021-2022",
+      "source_title": "Công khai cam kết chất lượng đào tạo năm 2021-2022 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "quy chế",
+  "topic_slug": "quy-che-quy-dinh",
+  "year": "2021",
+  "discovered_at": "2026-12-09T23:13:31+07:00",
+  "docx_path": "docs/quy-che-quy-dinh/2021/ef9cb8c20183__cong-khai-cam-ket-chat-luong-dao-tao-nam-2021-2022-thang-long-un.docx",
+  "meta_path": "docs/quy-che-quy-dinh/2021/ef9cb8c20183__cong-khai-cam-ket-chat-luong-dao-tao-nam-2021-2022-thang-long-un.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1T0ZkNiAlwUouVOh5B5vjR5PGYGGXLAKw",
+  "final_url": "https://drive.usercontent.google.com/download?id=1T0ZkNiAlwUouVOh5B5vjR5PGYGGXLAKw&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T08:51:39+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pdf2docx_low_text_length",
+  "error": ""
+}

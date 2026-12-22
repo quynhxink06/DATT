@@ -1,0 +1,29 @@
+{
+  "doc_id": "5433593c31de",
+  "drive_kind": "gsheet",
+  "drive_file_id": "1bS7CxhwG8ib0OhJxfy5vRz8Aw3Xk8RrN",
+  "target_url": "https://docs.google.com/spreadsheets/d/1bS7CxhwG8ib0OhJxfy5vRz8Aw3Xk8RrN/edit?usp=sharing&ouid=112771084637634554364&rtpof=true&sd=true",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/danh-sach-giang-vien-huong-dan-bctt-hoc-ky-iii-nam-hoc-2021-2022-khoa-kinh-te-quan-ly",
+  "source_title": "DANH SÁCH GIẢNG VIÊN HƯỚNG DẪN BCTT  HỌC KỲ III NĂM HỌC 2021-2022 KHOA KINH TẾ QUẢN LÝ - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/danh-sach-giang-vien-huong-dan-bctt-hoc-ky-iii-nam-hoc-2021-2022-khoa-kinh-te-quan-ly",
+      "source_title": "DANH SÁCH GIẢNG VIÊN HƯỚNG DẪN BCTT  HỌC KỲ III NĂM HỌC 2021-2022 KHOA KINH TẾ QUẢN LÝ - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "quy-che-quy-dinh",
+  "year": "2021",
+  "discovered_at": "2026-12-09T23:08:32+07:00",
+  "docx_path": "docs/quy-che-quy-dinh/2021/5433593c31de__danh-sach-giang-vien-huong-dan-bctt-hoc-ky-iii-nam-hoc-2021-2022.docx",
+  "meta_path": "docs/quy-che-quy-dinh/2021/5433593c31de__danh-sach-giang-vien-huong-dan-bctt-hoc-ky-iii-nam-hoc-2021-2022.meta.json",
+  "download_url": "https://docs.google.com/spreadsheets/d/1bS7CxhwG8ib0OhJxfy5vRz8Aw3Xk8RrN/export?format=xlsx",
+  "final_url": "https://doc-14-9c-sheets.googleusercontent.com/export/3ropqptqom1b57lc45egbob1oo/fs76794irrtatm08p7j35f124g/1796867220000/112771084637634554364/*/1bS7CxhwG8ib0OhJxfy5vRz8Aw3Xk8RrN?format=xlsx",
+  "detected_type": "xlsx",
+  "converted_at": "2026-12-10T08:47:02+07:00",
+  "status": "ok",
+  "extraction_method": "openpyxl_compact_text",
+  "error": ""
+}

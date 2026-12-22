@@ -1,0 +1,29 @@
+{
+  "doc_id": "5f92246251c3",
+  "drive_kind": "drive_file",
+  "drive_file_id": "12pejC69tEs9TfaD07uhmUDyLe8x3VxGA",
+  "target_url": "https://drive.google.com/file/d/12pejC69tEs9TfaD07uhmUDyLe8x3VxGA/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-chuyen-nganh-hoc-nganh-hai-cho-sinh-vien-dai-hoc-hoc-ky-iii-nhom-1-nam-hoc-2022-2023",
+  "source_title": "QUYẾT ĐỊNH CHUYỂN NGÀNH, HỌC NGÀNH HAI CHO SINH VIÊN ĐẠI HỌC HỌC KỲ III, NHÓM 1 NĂM HỌC 2022 - 2023 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-chuyen-nganh-hoc-nganh-hai-cho-sinh-vien-dai-hoc-hoc-ky-iii-nhom-1-nam-hoc-2022-2023",
+      "source_title": "QUYẾT ĐỊNH CHUYỂN NGÀNH, HỌC NGÀNH HAI CHO SINH VIÊN ĐẠI HỌC HỌC KỲ III, NHÓM 1 NĂM HỌC 2022 - 2023 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "quy chế",
+  "topic_slug": "quy-che-quy-dinh",
+  "year": "2022",
+  "discovered_at": "2026-12-09T22:25:03+07:00",
+  "docx_path": "docs/quy-che-quy-dinh/2022/5f92246251c3__quyet-dinh-chuyen-nganh-hoc-nganh-hai-cho-sinh-vien-dai-hoc-hoc.docx",
+  "meta_path": "docs/quy-che-quy-dinh/2022/5f92246251c3__quyet-dinh-chuyen-nganh-hoc-nganh-hai-cho-sinh-vien-dai-hoc-hoc.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=12pejC69tEs9TfaD07uhmUDyLe8x3VxGA",
+  "final_url": "https://drive.usercontent.google.com/download?id=12pejC69tEs9TfaD07uhmUDyLe8x3VxGA&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T09:22:07+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pdf2docx_low_text_length",
+  "error": ""
+}

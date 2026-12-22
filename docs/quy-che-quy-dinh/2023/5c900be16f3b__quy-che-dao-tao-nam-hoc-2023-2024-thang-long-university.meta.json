@@ -1,0 +1,33 @@
+{
+  "doc_id": "5c900be16f3b",
+  "drive_kind": "drive_file",
+  "drive_file_id": "11HduJsDzDzlZRnPI74DWZRLaZv7ZbNK-",
+  "target_url": "https://drive.google.com/file/d/11HduJsDzDzlZRnPI74DWZRLaZv7ZbNK-/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quy-che-dao-tao-nam-hoc-2023-2024-1212",
+  "source_title": "Quy chế đào tạo năm học 2023 - 2024 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quy-che-dao-tao-nam-hoc-2023-2024-1212",
+      "source_title": "Quy chế đào tạo năm học 2023 - 2024 - Thang Long University"
+    },
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quy-che-dao-tao-nam-hoc-2023-2024",
+      "source_title": "Quy chế đào tạo năm học 2023 - 2024 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "quy chế",
+  "topic_slug": "quy-che-quy-dinh",
+  "year": "2023",
+  "discovered_at": "2026-12-09T22:07:43+07:00",
+  "docx_path": "docs/quy-che-quy-dinh/2023/5c900be16f3b__quy-che-dao-tao-nam-hoc-2023-2024-thang-long-university.docx",
+  "meta_path": "docs/quy-che-quy-dinh/2023/5c900be16f3b__quy-che-dao-tao-nam-hoc-2023-2024-thang-long-university.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=11HduJsDzDzlZRnPI74DWZRLaZv7ZbNK-",
+  "final_url": "https://drive.usercontent.google.com/download?id=11HduJsDzDzlZRnPI74DWZRLaZv7ZbNK-&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T09:02:12+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pdf2docx_low_text_length",
+  "error": ""
+}

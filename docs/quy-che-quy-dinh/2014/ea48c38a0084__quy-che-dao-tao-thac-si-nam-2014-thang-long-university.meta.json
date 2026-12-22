@@ -1,0 +1,29 @@
+{
+  "doc_id": "ea48c38a0084",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1hOzPlu47lJSNL5G3kSXmYPqmGPEELufC",
+  "target_url": "https://drive.google.com/file/d/1hOzPlu47lJSNL5G3kSXmYPqmGPEELufC/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quy-che-dao-tao-thac-si-nam-2014",
+  "source_title": "Quy chế đào tạo Thạc sĩ năm 2014 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quy-che-dao-tao-thac-si-nam-2014",
+      "source_title": "Quy chế đào tạo Thạc sĩ năm 2014 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "quy chế",
+  "topic_slug": "quy-che-quy-dinh",
+  "year": "2014",
+  "discovered_at": "2026-12-10T00:22:40+07:00",
+  "docx_path": "docs/quy-che-quy-dinh/2014/ea48c38a0084__quy-che-dao-tao-thac-si-nam-2014-thang-long-university.docx",
+  "meta_path": "docs/quy-che-quy-dinh/2014/ea48c38a0084__quy-che-dao-tao-thac-si-nam-2014-thang-long-university.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1hOzPlu47lJSNL5G3kSXmYPqmGPEELufC",
+  "final_url": "https://drive.usercontent.google.com/download?id=1hOzPlu47lJSNL5G3kSXmYPqmGPEELufC&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T10:52:30+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pypdf_low_text_length",
+  "error": ""
+}

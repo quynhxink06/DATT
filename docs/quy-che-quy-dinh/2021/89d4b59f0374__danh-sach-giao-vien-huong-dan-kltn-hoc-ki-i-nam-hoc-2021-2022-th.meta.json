@@ -1,0 +1,29 @@
+{
+  "doc_id": "89d4b59f0374",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1WgCjB-kFJA_dTXU32RTqvEGdouBe_9Sw",
+  "target_url": "https://drive.google.com/file/d/1WgCjB-kFJA_dTXU32RTqvEGdouBe_9Sw/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/danh-sach-giao-vien-huong-dan-kltn-hoc-ki-i-nam-hoc-2021-2022",
+  "source_title": "Danh sách giáo viên hướng dẫn KLTN Học kì I năm học 2021 - 2022 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/danh-sach-giao-vien-huong-dan-kltn-hoc-ki-i-nam-hoc-2021-2022",
+      "source_title": "Danh sách giáo viên hướng dẫn KLTN Học kì I năm học 2021 - 2022 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "quy-che-quy-dinh",
+  "year": "2021",
+  "discovered_at": "2026-12-09T23:30:12+07:00",
+  "docx_path": "docs/quy-che-quy-dinh/2021/89d4b59f0374__danh-sach-giao-vien-huong-dan-kltn-hoc-ki-i-nam-hoc-2021-2022-th.docx",
+  "meta_path": "docs/quy-che-quy-dinh/2021/89d4b59f0374__danh-sach-giao-vien-huong-dan-kltn-hoc-ki-i-nam-hoc-2021-2022-th.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1WgCjB-kFJA_dTXU32RTqvEGdouBe_9Sw",
+  "final_url": "https://drive.usercontent.google.com/download?id=1WgCjB-kFJA_dTXU32RTqvEGdouBe_9Sw&export=download",
+  "detected_type": "xlsx",
+  "converted_at": "2026-12-10T09:39:20+07:00",
+  "status": "ok",
+  "extraction_method": "openpyxl_to_docx",
+  "error": ""
+}

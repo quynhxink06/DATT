@@ -1,0 +1,29 @@
+{
+  "doc_id": "2e2fe75fb535",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1Ev5ZDTcLHhPuHyJGCTPCAMLY_-7vzuye",
+  "target_url": "https://drive.google.com/file/d/1Ev5ZDTcLHhPuHyJGCTPCAMLY_-7vzuye/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-v-v-bo-nhiem-chuc-danh-thu-ky-hoi-dong-giao-su-co-so-truong-dai-hoc-thang-long-nhiem-ky-2023",
+  "source_title": "Quyết định V/v Bổ nhiệm chức danh Thư ký Hội đồng Giáo sư cơ sở Trường Đại học Thăng Long nhiệm kỳ 2023 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-v-v-bo-nhiem-chuc-danh-thu-ky-hoi-dong-giao-su-co-so-truong-dai-hoc-thang-long-nhiem-ky-2023",
+      "source_title": "Quyết định V/v Bổ nhiệm chức danh Thư ký Hội đồng Giáo sư cơ sở Trường Đại học Thăng Long nhiệm kỳ 2023 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "quy chế",
+  "topic_slug": "quy-che-quy-dinh",
+  "year": "2023",
+  "discovered_at": "2026-12-09T22:22:06+07:00",
+  "docx_path": "docs/quy-che-quy-dinh/2023/2e2fe75fb535__quyet-dinh-v-v-bo-nhiem-chuc-danh-thu-ky-hoi-dong-giao-su-co-so.docx",
+  "meta_path": "docs/quy-che-quy-dinh/2023/2e2fe75fb535__quyet-dinh-v-v-bo-nhiem-chuc-danh-thu-ky-hoi-dong-giao-su-co-so.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1Ev5ZDTcLHhPuHyJGCTPCAMLY_-7vzuye",
+  "final_url": "https://drive.usercontent.google.com/download?id=1Ev5ZDTcLHhPuHyJGCTPCAMLY_-7vzuye&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T09:16:54+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pdf2docx_low_text_length",
+  "error": ""
+}

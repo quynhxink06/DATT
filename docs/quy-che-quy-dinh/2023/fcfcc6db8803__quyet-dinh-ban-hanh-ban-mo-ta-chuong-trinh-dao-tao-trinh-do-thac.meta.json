@@ -1,0 +1,29 @@
+{
+  "doc_id": "fcfcc6db8803",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1fBJe7a16FNptdACSgyQZTIfT6IGaoo5n",
+  "target_url": "https://drive.google.com/file/d/1fBJe7a16FNptdACSgyQZTIfT6IGaoo5n/preview",
+  "target_title": "Legacy embedded document",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-ban-hanh-ban-mo-ta-chuong-trinh-dao-tao-trinh-do-thac-si-nganh-quan-tri-kinh-doanh-dinh-huong-ung-dung-2023",
+  "source_title": "QUYẾT ĐỊNH Ban hành Bản mô tả chương trình đào tạo trình độ Thạc sĩ ngành Quản trị kinh doanh định hướng ứng dụng 2023 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-ban-hanh-ban-mo-ta-chuong-trinh-dao-tao-trinh-do-thac-si-nganh-quan-tri-kinh-doanh-dinh-huong-ung-dung-2023",
+      "source_title": "QUYẾT ĐỊNH Ban hành Bản mô tả chương trình đào tạo trình độ Thạc sĩ ngành Quản trị kinh doanh định hướng ứng dụng 2023 - Thang Long University"
+    }
+  ],
+  "link_type": "document",
+  "topic": "quy chế",
+  "topic_slug": "quy-che-quy-dinh",
+  "year": "2023",
+  "discovered_at": "2026-12-09T22:11:29+07:00",
+  "docx_path": "docs/quy-che-quy-dinh/2023/fcfcc6db8803__quyet-dinh-ban-hanh-ban-mo-ta-chuong-trinh-dao-tao-trinh-do-thac.docx",
+  "meta_path": "docs/quy-che-quy-dinh/2023/fcfcc6db8803__quyet-dinh-ban-hanh-ban-mo-ta-chuong-trinh-dao-tao-trinh-do-thac.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1fBJe7a16FNptdACSgyQZTIfT6IGaoo5n",
+  "final_url": "https://drive.usercontent.google.com/download?id=1fBJe7a16FNptdACSgyQZTIfT6IGaoo5n&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T09:08:27+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pdf2docx",
+  "error": "QA FAIL-1: 0 ký tự văn bản thực (PDF scan 1 ảnh), chuyển sang needs_ocr"
+}

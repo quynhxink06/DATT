@@ -1,0 +1,29 @@
+{
+  "doc_id": "9fb6de61ef57",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1uhqSRiTdK0ZT4AgW3uObPtNJbm_lGM0l",
+  "target_url": "https://drive.google.com/file/d/1uhqSRiTdK0ZT4AgW3uObPtNJbm_lGM0l/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quy-che-dao-tao-thac-si-nam-2021",
+  "source_title": "Quy chế đào tạo Thạc sĩ năm 2021 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quy-che-dao-tao-thac-si-nam-2021",
+      "source_title": "Quy chế đào tạo Thạc sĩ năm 2021 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "quy chế",
+  "topic_slug": "quy-che-quy-dinh",
+  "year": "2021",
+  "discovered_at": "2026-12-09T23:18:31+07:00",
+  "docx_path": "docs/quy-che-quy-dinh/2021/9fb6de61ef57__quy-che-dao-tao-thac-si-nam-2021-thang-long-university.docx",
+  "meta_path": "docs/quy-che-quy-dinh/2021/9fb6de61ef57__quy-che-dao-tao-thac-si-nam-2021-thang-long-university.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1uhqSRiTdK0ZT4AgW3uObPtNJbm_lGM0l",
+  "final_url": "https://drive.usercontent.google.com/download?id=1uhqSRiTdK0ZT4AgW3uObPtNJbm_lGM0l&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T09:01:14+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pypdf_low_text_length",
+  "error": ""
+}

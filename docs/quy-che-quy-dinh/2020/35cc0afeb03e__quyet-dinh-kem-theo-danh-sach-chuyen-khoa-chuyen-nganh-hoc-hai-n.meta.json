@@ -1,0 +1,29 @@
+{
+  "doc_id": "35cc0afeb03e",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1546gMOxz-i-llbpV5mAomjGkZCKTNBDf",
+  "target_url": "https://drive.google.com/file/d/1546gMOxz-i-llbpV5mAomjGkZCKTNBDf/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-kem-theo-danh-sach-chuyen-khoa-chuyen-nganh-hoc-hai-nganh-hoc-ky-i-nam-hoc-2020-2021",
+  "source_title": "Quyết định kèm theo danh sách chuyển khoa, chuyển ngành, học hai ngành học kỳ I, năm học 2020 - 2021 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-kem-theo-danh-sach-chuyen-khoa-chuyen-nganh-hoc-hai-nganh-hoc-ky-i-nam-hoc-2020-2021",
+      "source_title": "Quyết định kèm theo danh sách chuyển khoa, chuyển ngành, học hai ngành học kỳ I, năm học 2020 - 2021 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "quy chế",
+  "topic_slug": "quy-che-quy-dinh",
+  "year": "2020",
+  "discovered_at": "2026-12-09T23:54:26+07:00",
+  "docx_path": "docs/quy-che-quy-dinh/2020/35cc0afeb03e__quyet-dinh-kem-theo-danh-sach-chuyen-khoa-chuyen-nganh-hoc-hai-n.docx",
+  "meta_path": "docs/quy-che-quy-dinh/2020/35cc0afeb03e__quyet-dinh-kem-theo-danh-sach-chuyen-khoa-chuyen-nganh-hoc-hai-n.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1546gMOxz-i-llbpV5mAomjGkZCKTNBDf",
+  "final_url": "https://drive.usercontent.google.com/download?id=1546gMOxz-i-llbpV5mAomjGkZCKTNBDf&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T09:55:49+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pdf2docx_low_text_length",
+  "error": ""
+}

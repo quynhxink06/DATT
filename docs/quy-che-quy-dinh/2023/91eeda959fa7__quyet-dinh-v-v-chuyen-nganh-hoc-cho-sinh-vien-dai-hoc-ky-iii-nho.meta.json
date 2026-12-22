@@ -1,0 +1,29 @@
+{
+  "doc_id": "91eeda959fa7",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1jHnSn_RVHBAzDu7CHJJ7gZsgQ9bEYw-M",
+  "target_url": "https://drive.google.com/file/d/1jHnSn_RVHBAzDu7CHJJ7gZsgQ9bEYw-M/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-v-v-chuyen-nganh-hoc-cho-sinh-vien-dai-hoc-ky-iii-nhom-3-nam-hoc-2023-2024",
+  "source_title": "Quyết định v/v Chuyển ngành học cho sinh viên đại học kỳ III nhóm 3 năm học 2023-2024 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-v-v-chuyen-nganh-hoc-cho-sinh-vien-dai-hoc-ky-iii-nhom-3-nam-hoc-2023-2024",
+      "source_title": "Quyết định v/v Chuyển ngành học cho sinh viên đại học kỳ III nhóm 3 năm học 2023-2024 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "quy chế",
+  "topic_slug": "quy-che-quy-dinh",
+  "year": "2023",
+  "discovered_at": "2026-12-09T21:21:52+07:00",
+  "docx_path": "docs/quy-che-quy-dinh/2023/91eeda959fa7__quyet-dinh-v-v-chuyen-nganh-hoc-cho-sinh-vien-dai-hoc-ky-iii-nho.docx",
+  "meta_path": "docs/quy-che-quy-dinh/2023/91eeda959fa7__quyet-dinh-v-v-chuyen-nganh-hoc-cho-sinh-vien-dai-hoc-ky-iii-nho.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1jHnSn_RVHBAzDu7CHJJ7gZsgQ9bEYw-M",
+  "final_url": "https://drive.usercontent.google.com/download?id=1jHnSn_RVHBAzDu7CHJJ7gZsgQ9bEYw-M&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T08:20:45+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pdf2docx_low_text_length",
+  "error": ""
+}

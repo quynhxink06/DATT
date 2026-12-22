@@ -1,0 +1,29 @@
+{
+  "doc_id": "03ff2a697919",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1AobMjeo8I2YKF06lYnlaDKqYxWbYgTy9",
+  "target_url": "https://drive.google.com/file/d/1AobMjeo8I2YKF06lYnlaDKqYxWbYgTy9/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/qd-thanh-lap-hoi-dong-gs-co-so-truong-dh-thang-long-nam-2022-cac-quyet-dinh-bo-nhiem-chuc-danh-chu-tich-hoi-dong-pho-chu-tich-thu-ky-qd-to-giup-viec-cho-hd-gscs",
+  "source_title": "QĐ thành lập Hội đồng GS cơ sở Trường ĐH Thăng Long năm 2022, Các Quyết định bổ nhiệm chức danh chủ tịch hội đồng, phó chủ tịch, thư ký, QĐ tổ giúp việc cho HĐ GSCS - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/qd-thanh-lap-hoi-dong-gs-co-so-truong-dh-thang-long-nam-2022-cac-quyet-dinh-bo-nhiem-chuc-danh-chu-tich-hoi-dong-pho-chu-tich-thu-ky-qd-to-giup-viec-cho-hd-gscs",
+      "source_title": "QĐ thành lập Hội đồng GS cơ sở Trường ĐH Thăng Long năm 2022, Các Quyết định bổ nhiệm chức danh chủ tịch hội đồng, phó chủ tịch, thư ký, QĐ tổ giúp việc cho HĐ GSCS - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "quy chế",
+  "topic_slug": "quy-che-quy-dinh",
+  "year": "2022",
+  "discovered_at": "2026-12-09T23:03:07+07:00",
+  "docx_path": "docs/quy-che-quy-dinh/2022/03ff2a697919__qd-thanh-lap-hoi-dong-gs-co-so-truong-dh-thang-long-nam-2022-cac.docx",
+  "meta_path": "docs/quy-che-quy-dinh/2022/03ff2a697919__qd-thanh-lap-hoi-dong-gs-co-so-truong-dh-thang-long-nam-2022-cac.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1AobMjeo8I2YKF06lYnlaDKqYxWbYgTy9",
+  "final_url": "https://drive.usercontent.google.com/download?id=1AobMjeo8I2YKF06lYnlaDKqYxWbYgTy9&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T08:34:05+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pdf2docx_low_text_length",
+  "error": ""
+}

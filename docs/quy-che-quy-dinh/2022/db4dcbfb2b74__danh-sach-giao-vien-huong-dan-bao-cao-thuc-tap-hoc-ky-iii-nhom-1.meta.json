@@ -1,0 +1,29 @@
+{
+  "doc_id": "db4dcbfb2b74",
+  "drive_kind": "gsheet",
+  "drive_file_id": "1gZgD1OU1xOfX4clZO4jXfPG8ieZmjmgM",
+  "target_url": "https://docs.google.com/spreadsheets/d/1gZgD1OU1xOfX4clZO4jXfPG8ieZmjmgM/edit#gid=1949711460",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/danh-sach-giao-vien-huong-dan-bao-cao-thuc-tap-hoc-ky-iii-nhom-1-nam-hoc-2022-2023",
+  "source_title": "DANH SÁCH GIÁO VIÊN HƯỚNG DẪN BÁO CÁO THỰC TẬP HỌC KỲ III NHÓM 1 NĂM HỌC 2022-2023 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/danh-sach-giao-vien-huong-dan-bao-cao-thuc-tap-hoc-ky-iii-nhom-1-nam-hoc-2022-2023",
+      "source_title": "DANH SÁCH GIÁO VIÊN HƯỚNG DẪN BÁO CÁO THỰC TẬP HỌC KỲ III NHÓM 1 NĂM HỌC 2022-2023 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "quy-che-quy-dinh",
+  "year": "2022",
+  "discovered_at": "2026-12-09T22:28:42+07:00",
+  "docx_path": "docs/quy-che-quy-dinh/2022/db4dcbfb2b74__danh-sach-giao-vien-huong-dan-bao-cao-thuc-tap-hoc-ky-iii-nhom-1.docx",
+  "meta_path": "docs/quy-che-quy-dinh/2022/db4dcbfb2b74__danh-sach-giao-vien-huong-dan-bao-cao-thuc-tap-hoc-ky-iii-nhom-1.meta.json",
+  "download_url": "https://docs.google.com/spreadsheets/d/1gZgD1OU1xOfX4clZO4jXfPG8ieZmjmgM/export?format=xlsx",
+  "final_url": "https://doc-0s-9c-sheets.googleusercontent.com/export/3ropqptqom1b57lc45egbob1oo/8j16almtu370ibscm07c9vu6ak/1796869530000/112771084637634554364/*/1gZgD1OU1xOfX4clZO4jXfPG8ieZmjmgM?format=xlsx",
+  "detected_type": "xlsx",
+  "converted_at": "2026-12-10T09:25:32+07:00",
+  "status": "ok",
+  "extraction_method": "openpyxl_compact_text",
+  "error": ""
+}

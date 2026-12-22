@@ -1,0 +1,29 @@
+{
+  "doc_id": "e00fb930d652",
+  "drive_kind": "drive_file",
+  "drive_file_id": "136iv8q3RmHT_h4pimCnA_MkW3Nq2WfL_",
+  "target_url": "https://drive.google.com/file/d/136iv8q3RmHT_h4pimCnA_MkW3Nq2WfL_/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-v-v-ban-hanh-quy-che-tuyen-sinh-va-dao-tao-trinh-do-tien-si-2021",
+  "source_title": "QUYẾT ĐỊNH V/v Ban hành quy chế tuyển sinh và đào tạo trình độ tiến sĩ 2021 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-v-v-ban-hanh-quy-che-tuyen-sinh-va-dao-tao-trinh-do-tien-si-2021",
+      "source_title": "QUYẾT ĐỊNH V/v Ban hành quy chế tuyển sinh và đào tạo trình độ tiến sĩ 2021 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "quy chế",
+  "topic_slug": "quy-che-quy-dinh",
+  "year": "2021",
+  "discovered_at": "2026-12-09T23:27:01+07:00",
+  "docx_path": "docs/quy-che-quy-dinh/2021/e00fb930d652__quyet-dinh-v-v-ban-hanh-quy-che-tuyen-sinh-va-dao-tao-trinh-do-t.docx",
+  "meta_path": "docs/quy-che-quy-dinh/2021/e00fb930d652__quyet-dinh-v-v-ban-hanh-quy-che-tuyen-sinh-va-dao-tao-trinh-do-t.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=136iv8q3RmHT_h4pimCnA_MkW3Nq2WfL_",
+  "final_url": "https://drive.usercontent.google.com/download?id=136iv8q3RmHT_h4pimCnA_MkW3Nq2WfL_&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T09:26:22+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pypdf_low_text_length",
+  "error": ""
+}

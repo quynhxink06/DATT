@@ -1,0 +1,29 @@
+{
+  "doc_id": "23b7dc02dd1a",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1FwK7lCZSeUupKjJwUTmUAVW2X9t5i_Bv",
+  "target_url": "https://drive.google.com/file/d/1FwK7lCZSeUupKjJwUTmUAVW2X9t5i_Bv/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-bao-luu-ket-qua-hoc-tap-ky-ii-nhom-3-nam-hoc-2022-2023-cho-sinh-vien-dai-hoc",
+  "source_title": "Quyết định Bảo lưu kết quả học tập kỳ II nhóm 3 năm học 2022-2023 cho sinh viên Đại học - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-bao-luu-ket-qua-hoc-tap-ky-ii-nhom-3-nam-hoc-2022-2023-cho-sinh-vien-dai-hoc",
+      "source_title": "Quyết định Bảo lưu kết quả học tập kỳ II nhóm 3 năm học 2022-2023 cho sinh viên Đại học - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "quy chế",
+  "topic_slug": "quy-che-quy-dinh",
+  "year": "2022",
+  "discovered_at": "2026-12-09T22:18:42+07:00",
+  "docx_path": "docs/quy-che-quy-dinh/2022/23b7dc02dd1a__quyet-dinh-bao-luu-ket-qua-hoc-tap-ky-ii-nhom-3-nam-hoc-2022-202.docx",
+  "meta_path": "docs/quy-che-quy-dinh/2022/23b7dc02dd1a__quyet-dinh-bao-luu-ket-qua-hoc-tap-ky-ii-nhom-3-nam-hoc-2022-202.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1FwK7lCZSeUupKjJwUTmUAVW2X9t5i_Bv",
+  "final_url": "https://drive.usercontent.google.com/download?id=1FwK7lCZSeUupKjJwUTmUAVW2X9t5i_Bv&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T09:15:17+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pdf2docx_low_text_length",
+  "error": ""
+}

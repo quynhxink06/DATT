@@ -1,0 +1,29 @@
+{
+  "doc_id": "2307486ff5ab",
+  "drive_kind": "gsheet",
+  "drive_file_id": "11s3yAYoBh8NIA1Strxu8_pjKFan4R4zs",
+  "target_url": "https://docs.google.com/spreadsheets/d/11s3yAYoBh8NIA1Strxu8_pjKFan4R4zs/edit?usp=share_link&ouid=112771084637634554364&rtpof=true&sd=true",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/danh-sach-giang-vien-huong-dan-bao-cao-thuc-tap-khoa-kinh-te-quan-ly-hoc-ky-iii-nhom-2-nam-hoc-2023-2024",
+  "source_title": "DANH SÁCH GIẢNG VIÊN HƯỚNG DẪN BÁO CÁO THỰC TẬP KHOA KINH TẾ QUẢN LÝ HỌC KỲ III NHÓM 2 NĂM HỌC 2023-2024 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/danh-sach-giang-vien-huong-dan-bao-cao-thuc-tap-khoa-kinh-te-quan-ly-hoc-ky-iii-nhom-2-nam-hoc-2023-2024",
+      "source_title": "DANH SÁCH GIẢNG VIÊN HƯỚNG DẪN BÁO CÁO THỰC TẬP KHOA KINH TẾ QUẢN LÝ HỌC KỲ III NHÓM 2 NĂM HỌC 2023-2024 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "quy-che-quy-dinh",
+  "year": "2023",
+  "discovered_at": "2026-12-09T21:43:34+07:00",
+  "docx_path": "docs/quy-che-quy-dinh/2023/2307486ff5ab__danh-sach-giang-vien-huong-dan-bao-cao-thuc-tap-khoa-kinh-te-qua.docx",
+  "meta_path": "docs/quy-che-quy-dinh/2023/2307486ff5ab__danh-sach-giang-vien-huong-dan-bao-cao-thuc-tap-khoa-kinh-te-qua.meta.json",
+  "download_url": "https://docs.google.com/spreadsheets/d/11s3yAYoBh8NIA1Strxu8_pjKFan4R4zs/export?format=xlsx",
+  "final_url": "https://doc-0o-9c-sheets.googleusercontent.com/export/3ropqptqom1b57lc45egbob1oo/sqfivnoo7mcugae80918qtt4sg/1796866605000/112771084637634554364/*/11s3yAYoBh8NIA1Strxu8_pjKFan4R4zs?format=xlsx",
+  "detected_type": "xlsx",
+  "converted_at": "2026-12-10T08:36:02+07:00",
+  "status": "ok",
+  "extraction_method": "openpyxl_to_docx",
+  "error": ""
+}

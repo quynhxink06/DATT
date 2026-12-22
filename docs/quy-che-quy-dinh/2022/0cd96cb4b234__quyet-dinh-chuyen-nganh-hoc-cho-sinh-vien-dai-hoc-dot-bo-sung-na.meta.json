@@ -1,0 +1,29 @@
+{
+  "doc_id": "0cd96cb4b234",
+  "drive_kind": "drive_file",
+  "drive_file_id": "168mf7vFF2p856YVTAPc0um_YLLMETym-",
+  "target_url": "https://drive.google.com/file/d/168mf7vFF2p856YVTAPc0um_YLLMETym-/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-chuyen-nganh-hoc-cho-sinh-vien-dai-hoc-dot-bo-sung-nam-hoc-2022-2023",
+  "source_title": "Quyết định Chuyển ngành học cho sinh viên đại học, đợt bổ sung, năm học 2022-2023 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-chuyen-nganh-hoc-cho-sinh-vien-dai-hoc-dot-bo-sung-nam-hoc-2022-2023",
+      "source_title": "Quyết định Chuyển ngành học cho sinh viên đại học, đợt bổ sung, năm học 2022-2023 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "quy chế",
+  "topic_slug": "quy-che-quy-dinh",
+  "year": "2022",
+  "discovered_at": "2026-12-09T22:05:55+07:00",
+  "docx_path": "docs/quy-che-quy-dinh/2022/0cd96cb4b234__quyet-dinh-chuyen-nganh-hoc-cho-sinh-vien-dai-hoc-dot-bo-sung-na.docx",
+  "meta_path": "docs/quy-che-quy-dinh/2022/0cd96cb4b234__quyet-dinh-chuyen-nganh-hoc-cho-sinh-vien-dai-hoc-dot-bo-sung-na.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=168mf7vFF2p856YVTAPc0um_YLLMETym-",
+  "final_url": "https://drive.usercontent.google.com/download?id=168mf7vFF2p856YVTAPc0um_YLLMETym-&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T09:01:37+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pdf2docx_low_text_length",
+  "error": ""
+}

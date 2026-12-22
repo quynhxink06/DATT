@@ -1,0 +1,29 @@
+{
+  "doc_id": "4c6b16c878b7",
+  "drive_kind": "gsheet",
+  "drive_file_id": "1DsYRvv9gSAcxiPyVcDPNAfA7wIBHfbU0",
+  "target_url": "https://docs.google.com/spreadsheets/d/1DsYRvv9gSAcxiPyVcDPNAfA7wIBHfbU0/edit?usp=share_link&ouid=112771084637634554364&rtpof=true&sd=true",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/danh-sach-giao-vien-huong-dan-bao-cao-thuc-tap-hoc-ky-i-nhom-1-nam-hoc-2023-2024",
+  "source_title": "Danh sách giáo viên hướng dẫn báo cáo thực tập học kỳ I nhóm 1 năm học 2023-2024 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/danh-sach-giao-vien-huong-dan-bao-cao-thuc-tap-hoc-ky-i-nhom-1-nam-hoc-2023-2024",
+      "source_title": "Danh sách giáo viên hướng dẫn báo cáo thực tập học kỳ I nhóm 1 năm học 2023-2024 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "quy-che-quy-dinh",
+  "year": "2023",
+  "discovered_at": "2026-12-09T22:11:29+07:00",
+  "docx_path": "docs/quy-che-quy-dinh/2023/4c6b16c878b7__danh-sach-giao-vien-huong-dan-bao-cao-thuc-tap-hoc-ky-i-nhom-1-n.docx",
+  "meta_path": "docs/quy-che-quy-dinh/2023/4c6b16c878b7__danh-sach-giao-vien-huong-dan-bao-cao-thuc-tap-hoc-ky-i-nhom-1-n.meta.json",
+  "download_url": "https://docs.google.com/spreadsheets/d/1DsYRvv9gSAcxiPyVcDPNAfA7wIBHfbU0/export?format=xlsx",
+  "final_url": "https://doc-00-9c-sheets.googleusercontent.com/export/3ropqptqom1b57lc45egbob1oo/acg5jqrr6aa1rfg6kott7nal3s/1796868355000/112771084637634554364/*/1DsYRvv9gSAcxiPyVcDPNAfA7wIBHfbU0?format=xlsx",
+  "detected_type": "xlsx",
+  "converted_at": "2026-12-10T09:05:55+07:00",
+  "status": "ok",
+  "extraction_method": "openpyxl_compact_text",
+  "error": ""
+}

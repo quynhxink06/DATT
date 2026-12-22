@@ -1,0 +1,29 @@
+{
+  "doc_id": "f6ceb3778f24",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1OhmT09DJn7N7bRgfAgU8FtmYVBswbfMg",
+  "target_url": "https://drive.google.com/file/d/1OhmT09DJn7N7bRgfAgU8FtmYVBswbfMg/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-bao-luu-ket-qua-hoc-tap-cua-sinh-vien-hoc-ky-i-nhom-3-nam-hoc-2022-2023",
+  "source_title": "Quyết định bảo lưu kết quả học tập của sinh viên học kỳ I nhóm 3 năm học 2022 - 2023 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-bao-luu-ket-qua-hoc-tap-cua-sinh-vien-hoc-ky-i-nhom-3-nam-hoc-2022-2023",
+      "source_title": "Quyết định bảo lưu kết quả học tập của sinh viên học kỳ I nhóm 3 năm học 2022 - 2023 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "quy chế",
+  "topic_slug": "quy-che-quy-dinh",
+  "year": "2022",
+  "discovered_at": "2026-12-09T22:28:42+07:00",
+  "docx_path": "docs/quy-che-quy-dinh/2022/f6ceb3778f24__quyet-dinh-bao-luu-ket-qua-hoc-tap-cua-sinh-vien-hoc-ky-i-nhom-3.docx",
+  "meta_path": "docs/quy-che-quy-dinh/2022/f6ceb3778f24__quyet-dinh-bao-luu-ket-qua-hoc-tap-cua-sinh-vien-hoc-ky-i-nhom-3.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1OhmT09DJn7N7bRgfAgU8FtmYVBswbfMg",
+  "final_url": "https://drive.usercontent.google.com/download?id=1OhmT09DJn7N7bRgfAgU8FtmYVBswbfMg&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T09:26:14+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pdf2docx_low_text_length",
+  "error": ""
+}
