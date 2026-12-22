@@ -1,0 +1,29 @@
+{
+  "doc_id": "0381704514cc",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1oIrAkLUGGOm0QNFb3pc079E_YlqeXDY0",
+  "target_url": "https://drive.google.com/file/d/1oIrAkLUGGOm0QNFb3pc079E_YlqeXDY0/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/khung-chuong-trinh-dao-tao-dai-hoc-nam-hoc-2022-2023",
+  "source_title": "Khung chương trình đào tạo Đại học năm học 2022-2023 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/khung-chuong-trinh-dao-tao-dai-hoc-nam-hoc-2022-2023",
+      "source_title": "Khung chương trình đào tạo Đại học năm học 2022-2023 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "hoc-vu",
+  "year": "2022",
+  "discovered_at": "2026-12-09T22:46:41+07:00",
+  "docx_path": "docs/hoc-vu/2022/0381704514cc__khung-chuong-trinh-dao-tao-dai-hoc-nam-hoc-2022-2023-thang-long.docx",
+  "meta_path": "docs/hoc-vu/2022/0381704514cc__khung-chuong-trinh-dao-tao-dai-hoc-nam-hoc-2022-2023-thang-long.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1oIrAkLUGGOm0QNFb3pc079E_YlqeXDY0",
+  "final_url": "https://drive.usercontent.google.com/download?id=1oIrAkLUGGOm0QNFb3pc079E_YlqeXDY0&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T07:06:59+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pypdf_low_text_length",
+  "error": ""
+}

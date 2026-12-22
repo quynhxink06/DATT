@@ -1,0 +1,29 @@
+{
+  "doc_id": "604a26e492c5",
+  "drive_kind": "drive_file",
+  "drive_file_id": "11T-5sNE3cVM1lDt9_cXXhWr2G_Md5z8T",
+  "target_url": "https://drive.google.com/file/d/11T-5sNE3cVM1lDt9_cXXhWr2G_Md5z8T/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-v-v-hoan-tra-tien-bao-hiem-y-te-cho-sinh-vien-da-co-the-bhyt-thuoc-doi-tuong-khac-dot-t3-2024",
+  "source_title": "Thông báo V/v Hoàn trả tiển Bảo hiểm y tế cho sinh viên đã có thẻ BHYT thuộc đối tượng khác đợt T3/2024 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-v-v-hoan-tra-tien-bao-hiem-y-te-cho-sinh-vien-da-co-the-bhyt-thuoc-doi-tuong-khac-dot-t3-2024",
+      "source_title": "Thông báo V/v Hoàn trả tiển Bảo hiểm y tế cho sinh viên đã có thẻ BHYT thuộc đối tượng khác đợt T3/2024 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "hoc-vu",
+  "year": "2024",
+  "discovered_at": "2026-12-09T21:47:13+07:00",
+  "docx_path": "docs/hoc-vu/2024/604a26e492c5__thong-bao-v-v-hoan-tra-tien-bao-hiem-y-te-cho-sinh-vien-da-co-th.docx",
+  "meta_path": "docs/hoc-vu/2024/604a26e492c5__thong-bao-v-v-hoan-tra-tien-bao-hiem-y-te-cho-sinh-vien-da-co-th.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=11T-5sNE3cVM1lDt9_cXXhWr2G_Md5z8T",
+  "final_url": "https://drive.usercontent.google.com/download?id=11T-5sNE3cVM1lDt9_cXXhWr2G_Md5z8T&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T08:38:44+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pdf2docx_low_text_length",
+  "error": ""
+}

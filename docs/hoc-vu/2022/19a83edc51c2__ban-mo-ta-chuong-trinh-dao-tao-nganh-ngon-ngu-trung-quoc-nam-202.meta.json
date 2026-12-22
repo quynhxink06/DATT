@@ -1,0 +1,29 @@
+{
+  "doc_id": "19a83edc51c2",
+  "drive_kind": "drive_file",
+  "drive_file_id": "18YTtEiBzMfUaUrXvwZMTIkb-afHobAok",
+  "target_url": "https://drive.google.com/file/d/18YTtEiBzMfUaUrXvwZMTIkb-afHobAok/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/ban-mo-ta-chuong-trinh-dao-tao-nganh-ngon-ngu-trung-quoc-nam-2022",
+  "source_title": "Bản mô tả chương trình đào tạo ngành Ngôn ngữ Trung Quốc năm 2022 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/ban-mo-ta-chuong-trinh-dao-tao-nganh-ngon-ngu-trung-quoc-nam-2022",
+      "source_title": "Bản mô tả chương trình đào tạo ngành Ngôn ngữ Trung Quốc năm 2022 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "hoc-vu",
+  "year": "2022",
+  "discovered_at": "2026-12-09T22:54:00+07:00",
+  "docx_path": "docs/hoc-vu/2022/19a83edc51c2__ban-mo-ta-chuong-trinh-dao-tao-nganh-ngon-ngu-trung-quoc-nam-202.docx",
+  "meta_path": "docs/hoc-vu/2022/19a83edc51c2__ban-mo-ta-chuong-trinh-dao-tao-nganh-ngon-ngu-trung-quoc-nam-202.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=18YTtEiBzMfUaUrXvwZMTIkb-afHobAok",
+  "final_url": "https://drive.usercontent.google.com/download?id=18YTtEiBzMfUaUrXvwZMTIkb-afHobAok&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T08:18:29+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pypdf_low_text_length",
+  "error": ""
+}

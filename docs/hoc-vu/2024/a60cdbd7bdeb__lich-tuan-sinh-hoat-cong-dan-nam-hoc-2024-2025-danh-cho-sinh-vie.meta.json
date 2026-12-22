@@ -1,0 +1,29 @@
+{
+  "doc_id": "a60cdbd7bdeb",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1aNo4IQValTjD3MRDV9i85lDRTvMccQkj",
+  "target_url": "https://drive.google.com/file/d/1aNo4IQValTjD3MRDV9i85lDRTvMccQkj/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/lich-tuan-sinh-hoat-cong-dan-nam-hoc-2024-2025-danh-cho-sinh-vien-k37",
+  "source_title": "Lịch \"Tuần sinh hoạt công dân\" năm học 2024-2025 dành cho sinh viên K37 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/lich-tuan-sinh-hoat-cong-dan-nam-hoc-2024-2025-danh-cho-sinh-vien-k37",
+      "source_title": "Lịch \"Tuần sinh hoạt công dân\" năm học 2024-2025 dành cho sinh viên K37 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "hoc-vu",
+  "year": "2024",
+  "discovered_at": "2026-12-09T21:15:42+07:00",
+  "docx_path": "docs/hoc-vu/2024/a60cdbd7bdeb__lich-tuan-sinh-hoat-cong-dan-nam-hoc-2024-2025-danh-cho-sinh-vie.docx",
+  "meta_path": "docs/hoc-vu/2024/a60cdbd7bdeb__lich-tuan-sinh-hoat-cong-dan-nam-hoc-2024-2025-danh-cho-sinh-vie.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1aNo4IQValTjD3MRDV9i85lDRTvMccQkj",
+  "final_url": "https://drive.usercontent.google.com/download?id=1aNo4IQValTjD3MRDV9i85lDRTvMccQkj&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T08:13:16+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pdf2docx_low_text_length",
+  "error": ""
+}

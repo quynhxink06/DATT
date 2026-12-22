@@ -1,0 +1,29 @@
+{
+  "doc_id": "c72d22fae25d",
+  "drive_kind": "gsheet",
+  "drive_file_id": "1ENU9jmAyAXHm-hXCSYjvZPeokQ2acw8v",
+  "target_url": "https://docs.google.com/spreadsheets/d/1ENU9jmAyAXHm-hXCSYjvZPeokQ2acw8v/edit?usp=drive_link&ouid=112771084637634554364&rtpof=true&sd=true",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/khoa-kinh-te-quan-ly-hop-lop-ky-1-nhom-2-nam-hoc-2024-2025-danh-cho-k36",
+  "source_title": "Khoa Kinh tế - Quản lý: Họp lớp kỳ 1 nhóm 2 năm học 2024-2025 dành cho K36 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/khoa-kinh-te-quan-ly-hop-lop-ky-1-nhom-2-nam-hoc-2024-2025-danh-cho-k36",
+      "source_title": "Khoa Kinh tế - Quản lý: Họp lớp kỳ 1 nhóm 2 năm học 2024-2025 dành cho K36 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "hoc-vu",
+  "year": "2024",
+  "discovered_at": "2026-12-09T21:23:41+07:00",
+  "docx_path": "docs/hoc-vu/2024/c72d22fae25d__khoa-kinh-te-quan-ly-hop-lop-ky-1-nhom-2-nam-hoc-2024-2025-danh.docx",
+  "meta_path": "docs/hoc-vu/2024/c72d22fae25d__khoa-kinh-te-quan-ly-hop-lop-ky-1-nhom-2-nam-hoc-2024-2025-danh.meta.json",
+  "download_url": "https://docs.google.com/spreadsheets/d/1ENU9jmAyAXHm-hXCSYjvZPeokQ2acw8v/export?format=xlsx",
+  "final_url": "https://doc-0g-9c-sheets.googleusercontent.com/export/3ropqptqom1b57lc45egbob1oo/3qikbku6at5h9lusoggb6vstfk/1796866150000/112771084637634554364/*/1ENU9jmAyAXHm-hXCSYjvZPeokQ2acw8v?format=xlsx",
+  "detected_type": "xlsx",
+  "converted_at": "2026-12-10T08:29:08+07:00",
+  "status": "ok",
+  "extraction_method": "openpyxl_to_docx",
+  "error": ""
+}

@@ -1,0 +1,29 @@
+{
+  "doc_id": "343c62a22478",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1nH0SyxfPwU6kEPnz5nrLV2iXWJ8dD94N",
+  "target_url": "https://drive.google.com/file/d/1nH0SyxfPwU6kEPnz5nrLV2iXWJ8dD94N/preview",
+  "target_title": "Legacy embedded document",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-tuyen-thuc-tap-sinh-01-nam-tai-nhat-chuong-trinh-omdo-dot-t10-12-2024-t1-2025",
+  "source_title": "THÔNG BÁO TUYỂN THỰC TẬP SINH 01 NĂM TẠI NHẬT, CHƯƠNG TRÌNH OMDO - ĐỢT T10, 12/2024, T1/2025 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-tuyen-thuc-tap-sinh-01-nam-tai-nhat-chuong-trinh-omdo-dot-t10-12-2024-t1-2025",
+      "source_title": "THÔNG BÁO TUYỂN THỰC TẬP SINH 01 NĂM TẠI NHẬT, CHƯƠNG TRÌNH OMDO - ĐỢT T10, 12/2024, T1/2025 - Thang Long University"
+    }
+  ],
+  "link_type": "document",
+  "topic": "học vụ",
+  "topic_slug": "hoc-vu",
+  "year": "2025",
+  "discovered_at": "2026-12-09T21:37:49+07:00",
+  "docx_path": "docs/hoc-vu/2025/343c62a22478__thong-bao-tuyen-thuc-tap-sinh-01-nam-tai-nhat-chuong-trinh-omdo.docx",
+  "meta_path": "docs/hoc-vu/2025/343c62a22478__thong-bao-tuyen-thuc-tap-sinh-01-nam-tai-nhat-chuong-trinh-omdo.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1nH0SyxfPwU6kEPnz5nrLV2iXWJ8dD94N",
+  "final_url": "https://drive.usercontent.google.com/download?id=1nH0SyxfPwU6kEPnz5nrLV2iXWJ8dD94N&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T08:34:18+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pdf2docx_low_text_length",
+  "error": ""
+}

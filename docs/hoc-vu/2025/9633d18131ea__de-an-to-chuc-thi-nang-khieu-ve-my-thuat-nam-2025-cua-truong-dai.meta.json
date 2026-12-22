@@ -1,0 +1,29 @@
+{
+  "doc_id": "9633d18131ea",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1v6fcQiDpr5HTB0wn5GAJb7lr5ARW5j70",
+  "target_url": "https://drive.google.com/file/d/1v6fcQiDpr5HTB0wn5GAJb7lr5ARW5j70/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/de-an-to-chuc-thi-nang-khieu-ve-my-thuat-nam-2025-cua-truong-dai-hoc-thang-long",
+  "source_title": "Đề án tổ chức thi năng khiếu vẽ mỹ thuật năm 2025 của Trường Đại học Thăng Long - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/de-an-to-chuc-thi-nang-khieu-ve-my-thuat-nam-2025-cua-truong-dai-hoc-thang-long",
+      "source_title": "Đề án tổ chức thi năng khiếu vẽ mỹ thuật năm 2025 của Trường Đại học Thăng Long - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "hoc-vu",
+  "year": "2025",
+  "discovered_at": "2026-12-09T20:32:24+07:00",
+  "docx_path": "docs/hoc-vu/2025/9633d18131ea__de-an-to-chuc-thi-nang-khieu-ve-my-thuat-nam-2025-cua-truong-dai.docx",
+  "meta_path": "docs/hoc-vu/2025/9633d18131ea__de-an-to-chuc-thi-nang-khieu-ve-my-thuat-nam-2025-cua-truong-dai.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1v6fcQiDpr5HTB0wn5GAJb7lr5ARW5j70",
+  "final_url": "https://drive.usercontent.google.com/download?id=1v6fcQiDpr5HTB0wn5GAJb7lr5ARW5j70&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T06:41:52+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pdf2docx_low_text_length",
+  "error": ""
+}

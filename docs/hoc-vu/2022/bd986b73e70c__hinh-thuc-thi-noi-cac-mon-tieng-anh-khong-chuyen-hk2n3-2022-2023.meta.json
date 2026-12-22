@@ -1,0 +1,29 @@
+{
+  "doc_id": "bd986b73e70c",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1KOZXOuYrNaD4X6v-vANNd5v6QYyesu4-",
+  "target_url": "https://drive.google.com/file/d/1KOZXOuYrNaD4X6v-vANNd5v6QYyesu4-/preview",
+  "target_title": "Legacy embedded document",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/hinh-thuc-thi-noi-cac-mon-tieng-anh-khong-chuyen-hk2n3-2022-2023",
+  "source_title": "Hình thức thi nói các môn Tiếng Anh không chuyên HK2N3 (2022-2023) - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/hinh-thuc-thi-noi-cac-mon-tieng-anh-khong-chuyen-hk2n3-2022-2023",
+      "source_title": "Hình thức thi nói các môn Tiếng Anh không chuyên HK2N3 (2022-2023) - Thang Long University"
+    }
+  ],
+  "link_type": "document",
+  "topic": "học vụ",
+  "topic_slug": "hoc-vu",
+  "year": "2022",
+  "discovered_at": "2026-12-09T22:28:42+07:00",
+  "docx_path": "docs/hoc-vu/2022/bd986b73e70c__hinh-thuc-thi-noi-cac-mon-tieng-anh-khong-chuyen-hk2n3-2022-2023.docx",
+  "meta_path": "docs/hoc-vu/2022/bd986b73e70c__hinh-thuc-thi-noi-cac-mon-tieng-anh-khong-chuyen-hk2n3-2022-2023.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1KOZXOuYrNaD4X6v-vANNd5v6QYyesu4-",
+  "final_url": "https://drive.usercontent.google.com/download?id=1KOZXOuYrNaD4X6v-vANNd5v6QYyesu4-&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T09:23:37+07:00",
+  "status": "ok",
+  "extraction_method": "pdf2docx",
+  "error": ""
+}

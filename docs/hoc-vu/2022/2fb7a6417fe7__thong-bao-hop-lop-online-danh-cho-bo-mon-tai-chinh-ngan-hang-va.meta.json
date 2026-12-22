@@ -1,0 +1,29 @@
+{
+  "doc_id": "2fb7a6417fe7",
+  "drive_kind": "gsheet",
+  "drive_file_id": "1VJSPZ8HDPfbz_6EytV4G6xyBvNaqLcDP",
+  "target_url": "https://docs.google.com/spreadsheets/d/1VJSPZ8HDPfbz_6EytV4G6xyBvNaqLcDP/edit?usp=share_link&ouid=112771084637634554364&rtpof=true&sd=true",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-hop-lop-online-danh-cho-bo-mon-tai-chinh-ngan-hang-va-khoa-34-cac-nganh-khac-hoc-ky-3-nhom-2-nam-hoc-2022-2023",
+  "source_title": "THÔNG BÁO HỌP LỚP ONLINE DÀNH CHO BỘ MÔN TÀI CHÍNH NGÂN HÀNG VÀ KHÓA 34 CÁC NGÀNH KHÁC HỌC KỲ 3 NHÓM 2 NĂM HỌC 2022-2023 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-hop-lop-online-danh-cho-bo-mon-tai-chinh-ngan-hang-va-khoa-34-cac-nganh-khac-hoc-ky-3-nhom-2-nam-hoc-2022-2023",
+      "source_title": "THÔNG BÁO HỌP LỚP ONLINE DÀNH CHO BỘ MÔN TÀI CHÍNH NGÂN HÀNG VÀ KHÓA 34 CÁC NGÀNH KHÁC HỌC KỲ 3 NHÓM 2 NĂM HỌC 2022-2023 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "hoc-vu",
+  "year": "2022",
+  "discovered_at": "2026-12-09T22:30:24+07:00",
+  "docx_path": "docs/hoc-vu/2022/2fb7a6417fe7__thong-bao-hop-lop-online-danh-cho-bo-mon-tai-chinh-ngan-hang-va.docx",
+  "meta_path": "docs/hoc-vu/2022/2fb7a6417fe7__thong-bao-hop-lop-online-danh-cho-bo-mon-tai-chinh-ngan-hang-va.meta.json",
+  "download_url": "https://docs.google.com/spreadsheets/d/1VJSPZ8HDPfbz_6EytV4G6xyBvNaqLcDP/export?format=xlsx",
+  "final_url": "https://doc-00-9c-sheets.googleusercontent.com/export/3ropqptqom1b57lc45egbob1oo/ncfia8ck2jhe72vbrt81bveuv0/1796869640000/112771084637634554364/*/1VJSPZ8HDPfbz_6EytV4G6xyBvNaqLcDP?format=xlsx",
+  "detected_type": "xlsx",
+  "converted_at": "2026-12-10T09:27:23+07:00",
+  "status": "ok",
+  "extraction_method": "openpyxl_to_docx",
+  "error": ""
+}

@@ -1,0 +1,29 @@
+{
+  "doc_id": "d7ca318ef890",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1_2i4WvBMhtYBrCsSCtMs-KgzwElMdPJB",
+  "target_url": "https://drive.google.com/file/d/1_2i4WvBMhtYBrCsSCtMs-KgzwElMdPJB/preview",
+  "target_title": "Legacy embedded document",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-huy-diem-tong-ket-mon-hoc-hoc-ky-ii-nhom-1-nam-hoc-2023-2024",
+  "source_title": "THÔNG BÁO HỦY ĐIỂM TỔNG KẾT MÔN HỌC HỌC KỲ II, NHÓM 1 NĂM HỌC 2023 - 2024 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-huy-diem-tong-ket-mon-hoc-hoc-ky-ii-nhom-1-nam-hoc-2023-2024",
+      "source_title": "THÔNG BÁO HỦY ĐIỂM TỔNG KẾT MÔN HỌC HỌC KỲ II, NHÓM 1 NĂM HỌC 2023 - 2024 - Thang Long University"
+    }
+  ],
+  "link_type": "document",
+  "topic": "học vụ",
+  "topic_slug": "hoc-vu",
+  "year": "2023",
+  "discovered_at": "2026-12-09T21:56:59+07:00",
+  "docx_path": "docs/hoc-vu/2023/d7ca318ef890__thong-bao-huy-diem-tong-ket-mon-hoc-hoc-ky-ii-nhom-1-nam-hoc-202.docx",
+  "meta_path": "docs/hoc-vu/2023/d7ca318ef890__thong-bao-huy-diem-tong-ket-mon-hoc-hoc-ky-ii-nhom-1-nam-hoc-202.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1_2i4WvBMhtYBrCsSCtMs-KgzwElMdPJB",
+  "final_url": "https://drive.usercontent.google.com/download?id=1_2i4WvBMhtYBrCsSCtMs-KgzwElMdPJB&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T08:50:29+07:00",
+  "status": "ok",
+  "extraction_method": "pdf2docx",
+  "error": ""
+}

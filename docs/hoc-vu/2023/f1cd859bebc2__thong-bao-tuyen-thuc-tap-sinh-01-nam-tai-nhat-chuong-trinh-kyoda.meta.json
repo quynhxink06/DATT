@@ -1,0 +1,29 @@
+{
+  "doc_id": "f1cd859bebc2",
+  "drive_kind": "gsheet",
+  "drive_file_id": "1wpI5Qqx9uUfiOXA5rP1Lo2XOlVUXkdZA",
+  "target_url": "https://docs.google.com/spreadsheets/d/1wpI5Qqx9uUfiOXA5rP1Lo2XOlVUXkdZA/edit?usp=share_link&ouid=112771084637634554364&rtpof=true&sd=true",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-tuyen-thuc-tap-sinh-01-nam-tai-nhat-chuong-trinh-kyodai-jtb-dot-3-t8-2023",
+  "source_title": "THÔNG BÁO TUYỂN THỰC TẬP SINH 01 NĂM TẠI NHẬT, CHƯƠNG TRÌNH KYODAI-JTB - ĐỢT 3 (T8/2023) - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-tuyen-thuc-tap-sinh-01-nam-tai-nhat-chuong-trinh-kyodai-jtb-dot-3-t8-2023",
+      "source_title": "THÔNG BÁO TUYỂN THỰC TẬP SINH 01 NĂM TẠI NHẬT, CHƯƠNG TRÌNH KYODAI-JTB - ĐỢT 3 (T8/2023) - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "hoc-vu",
+  "year": "2023",
+  "discovered_at": "2026-12-09T22:34:01+07:00",
+  "docx_path": "docs/hoc-vu/2023/f1cd859bebc2__thong-bao-tuyen-thuc-tap-sinh-01-nam-tai-nhat-chuong-trinh-kyoda.docx",
+  "meta_path": "docs/hoc-vu/2023/f1cd859bebc2__thong-bao-tuyen-thuc-tap-sinh-01-nam-tai-nhat-chuong-trinh-kyoda.meta.json",
+  "download_url": "https://docs.google.com/spreadsheets/d/1wpI5Qqx9uUfiOXA5rP1Lo2XOlVUXkdZA/export?format=xlsx",
+  "final_url": "https://doc-14-9c-sheets.googleusercontent.com/export/3ropqptqom1b57lc45egbob1oo/jr1emdrv5mgg3tmvdbnjj70kq4/1796869815000/112771084637634554364/*/1wpI5Qqx9uUfiOXA5rP1Lo2XOlVUXkdZA?format=xlsx",
+  "detected_type": "xlsx",
+  "converted_at": "2026-12-10T09:30:18+07:00",
+  "status": "ok",
+  "extraction_method": "openpyxl_compact_text",
+  "error": ""
+}

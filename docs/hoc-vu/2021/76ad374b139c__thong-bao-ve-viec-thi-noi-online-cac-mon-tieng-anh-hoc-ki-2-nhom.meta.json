@@ -1,0 +1,29 @@
+{
+  "doc_id": "76ad374b139c",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1ylmS3SJc1_hs7ioLaRT84Sn3ff-FHld0",
+  "target_url": "https://drive.google.com/file/d/1ylmS3SJc1_hs7ioLaRT84Sn3ff-FHld0/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-ve-viec-thi-noi-online-cac-mon-tieng-anh-hoc-ki-2-nhom-3-nam-hoc-2021-2022",
+  "source_title": "THÔNG BÁO VỀ VIỆC THI NÓI ONLINE Các môn tiếng Anh HỌC KÌ 2 NHÓM 3 NĂM HỌC 2021-2022 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-ve-viec-thi-noi-online-cac-mon-tieng-anh-hoc-ki-2-nhom-3-nam-hoc-2021-2022",
+      "source_title": "THÔNG BÁO VỀ VIỆC THI NÓI ONLINE Các môn tiếng Anh HỌC KÌ 2 NHÓM 3 NĂM HỌC 2021-2022 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "hoc-vu",
+  "year": "2021",
+  "discovered_at": "2026-12-09T23:06:43+07:00",
+  "docx_path": "docs/hoc-vu/2021/76ad374b139c__thong-bao-ve-viec-thi-noi-online-cac-mon-tieng-anh-hoc-ki-2-nhom.docx",
+  "meta_path": "docs/hoc-vu/2021/76ad374b139c__thong-bao-ve-viec-thi-noi-online-cac-mon-tieng-anh-hoc-ki-2-nhom.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1ylmS3SJc1_hs7ioLaRT84Sn3ff-FHld0",
+  "final_url": "https://drive.usercontent.google.com/download?id=1ylmS3SJc1_hs7ioLaRT84Sn3ff-FHld0&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T08:45:03+07:00",
+  "status": "ok",
+  "extraction_method": "pdf2docx",
+  "error": ""
+}

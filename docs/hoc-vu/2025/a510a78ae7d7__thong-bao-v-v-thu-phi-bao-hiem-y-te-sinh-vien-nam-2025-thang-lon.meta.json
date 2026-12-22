@@ -1,0 +1,29 @@
+{
+  "doc_id": "a510a78ae7d7",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1yi-eZM-BxWSO3K6ZoM88vtIdECY7CRQn",
+  "target_url": "https://drive.google.com/file/d/1yi-eZM-BxWSO3K6ZoM88vtIdECY7CRQn/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-v-v-thu-phi-bao-hiem-y-te-sinh-vien-nam-2025",
+  "source_title": "THÔNG BÁO V/v Thu phí bảo hiểm y tế sinh viên năm 2025 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-v-v-thu-phi-bao-hiem-y-te-sinh-vien-nam-2025",
+      "source_title": "THÔNG BÁO V/v Thu phí bảo hiểm y tế sinh viên năm 2025 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "hoc-vu",
+  "year": "2025",
+  "discovered_at": "2026-12-09T21:00:47+07:00",
+  "docx_path": "docs/hoc-vu/2025/a510a78ae7d7__thong-bao-v-v-thu-phi-bao-hiem-y-te-sinh-vien-nam-2025-thang-lon.docx",
+  "meta_path": "docs/hoc-vu/2025/a510a78ae7d7__thong-bao-v-v-thu-phi-bao-hiem-y-te-sinh-vien-nam-2025-thang-lon.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1yi-eZM-BxWSO3K6ZoM88vtIdECY7CRQn",
+  "final_url": "https://drive.usercontent.google.com/download?id=1yi-eZM-BxWSO3K6ZoM88vtIdECY7CRQn&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T07:03:33+07:00",
+  "status": "ok",
+  "extraction_method": "pdf2docx",
+  "error": ""
+}

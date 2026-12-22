@@ -1,0 +1,29 @@
+{
+  "doc_id": "bd6e7685e828",
+  "drive_kind": "gsheet",
+  "drive_file_id": "10nub51ZFsqyyhLGIoxl5B761c8SNt7-C",
+  "target_url": "https://docs.google.com/spreadsheets/d/10nub51ZFsqyyhLGIoxl5B761c8SNt7-C/edit?usp=share_link&ouid=112771084637634554364&rtpof=true&sd=true",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-hop-co-van-hoc-tap-k35-ky-2-nhom-3-nam-hoc-2022-2023-hinh-thuc-hop-online",
+  "source_title": "THÔNG BÁO HỌP CỐ VẤN HỌC TẬP K35 KỲ 2 NHÓM 3 NĂM HỌC 2022-2023 HÌNH THỨC HỌP ONLINE - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-hop-co-van-hoc-tap-k35-ky-2-nhom-3-nam-hoc-2022-2023-hinh-thuc-hop-online",
+      "source_title": "THÔNG BÁO HỌP CỐ VẤN HỌC TẬP K35 KỲ 2 NHÓM 3 NĂM HỌC 2022-2023 HÌNH THỨC HỌP ONLINE - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "hoc-vu",
+  "year": "2022",
+  "discovered_at": "2026-12-09T22:39:22+07:00",
+  "docx_path": "docs/hoc-vu/2022/bd6e7685e828__thong-bao-hop-co-van-hoc-tap-k35-ky-2-nhom-3-nam-hoc-2022-2023-h.docx",
+  "meta_path": "docs/hoc-vu/2022/bd6e7685e828__thong-bao-hop-co-van-hoc-tap-k35-ky-2-nhom-3-nam-hoc-2022-2023-h.meta.json",
+  "download_url": "https://docs.google.com/spreadsheets/d/10nub51ZFsqyyhLGIoxl5B761c8SNt7-C/export?format=xlsx",
+  "final_url": "https://doc-04-9c-sheets.googleusercontent.com/export/3ropqptqom1b57lc45egbob1oo/f75nfd4iqir6udkl8is9finub0/1796870350000/112771084637634554364/*/10nub51ZFsqyyhLGIoxl5B761c8SNt7-C?format=xlsx",
+  "detected_type": "xlsx",
+  "converted_at": "2026-12-10T09:39:09+07:00",
+  "status": "ok",
+  "extraction_method": "openpyxl_to_docx",
+  "error": ""
+}

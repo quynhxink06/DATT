@@ -1,0 +1,29 @@
+{
+  "doc_id": "9ea38360a14b",
+  "drive_kind": "drive_file",
+  "drive_file_id": "12-III_VoxiwBgraqvfZoTyDqEX8arrxM",
+  "target_url": "https://drive.google.com/file/d/12-III_VoxiwBgraqvfZoTyDqEX8arrxM/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/ban-mo-ta-chuong-trinh-dao-tao-du-lich-nam-2022",
+  "source_title": "Bản mô tả Chương trình Đào tạo Du lịch năm 2022 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/ban-mo-ta-chuong-trinh-dao-tao-du-lich-nam-2022",
+      "source_title": "Bản mô tả Chương trình Đào tạo Du lịch năm 2022 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "hoc-vu",
+  "year": "2022",
+  "discovered_at": "2026-12-09T23:06:43+07:00",
+  "docx_path": "docs/hoc-vu/2022/9ea38360a14b__ban-mo-ta-chuong-trinh-dao-tao-du-lich-nam-2022-thang-long-unive.docx",
+  "meta_path": "docs/hoc-vu/2022/9ea38360a14b__ban-mo-ta-chuong-trinh-dao-tao-du-lich-nam-2022-thang-long-unive.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=12-III_VoxiwBgraqvfZoTyDqEX8arrxM",
+  "final_url": "https://drive.usercontent.google.com/download?id=12-III_VoxiwBgraqvfZoTyDqEX8arrxM&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T08:43:32+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pypdf_low_text_length",
+  "error": ""
+}

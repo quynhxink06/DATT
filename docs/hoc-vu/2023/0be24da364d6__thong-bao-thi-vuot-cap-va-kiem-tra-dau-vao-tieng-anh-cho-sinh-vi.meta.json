@@ -1,0 +1,29 @@
+{
+  "doc_id": "0be24da364d6",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1o8WBmRR_0TWe7XbG5cGM5vyBd_ySWiJJ",
+  "target_url": "https://drive.google.com/file/d/1o8WBmRR_0TWe7XbG5cGM5vyBd_ySWiJJ/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-thi-vuot-cap-va-kiem-tra-dau-vao-tieng-anh-cho-sinh-vien-khoa-36-nam-hoc-2023-2024",
+  "source_title": "THÔNG BÁO Thi vượt cấp và kiểm tra đầu vào tiếng Anh cho sinh viên Khóa 36 năm học 2023 - 2024 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-thi-vuot-cap-va-kiem-tra-dau-vao-tieng-anh-cho-sinh-vien-khoa-36-nam-hoc-2023-2024",
+      "source_title": "THÔNG BÁO Thi vượt cấp và kiểm tra đầu vào tiếng Anh cho sinh viên Khóa 36 năm học 2023 - 2024 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "hoc-vu",
+  "year": "2023",
+  "discovered_at": "2026-12-09T22:07:43+07:00",
+  "docx_path": "docs/hoc-vu/2023/0be24da364d6__thong-bao-thi-vuot-cap-va-kiem-tra-dau-vao-tieng-anh-cho-sinh-vi.docx",
+  "meta_path": "docs/hoc-vu/2023/0be24da364d6__thong-bao-thi-vuot-cap-va-kiem-tra-dau-vao-tieng-anh-cho-sinh-vi.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1o8WBmRR_0TWe7XbG5cGM5vyBd_ySWiJJ",
+  "final_url": "https://drive.usercontent.google.com/download?id=1o8WBmRR_0TWe7XbG5cGM5vyBd_ySWiJJ&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T09:03:48+07:00",
+  "status": "ok",
+  "extraction_method": "pdf2docx",
+  "error": ""
+}

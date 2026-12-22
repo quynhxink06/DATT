@@ -1,0 +1,29 @@
+{
+  "doc_id": "793a8ced656b",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1XmFH2EiLraWA3sRK-6NJfu6r-g7Msbni",
+  "target_url": "https://drive.google.com/file/d/1XmFH2EiLraWA3sRK-6NJfu6r-g7Msbni/preview",
+  "target_title": "Legacy embedded document",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-nhan-don-xin-nghi-hoc-tam-thoi-va-bao-luu-ket-qua-hoc-tap-tu-hoc-ky-iii-nhom-3-nam-hoc-2024-2025",
+  "source_title": "THÔNG BÁO Nhận Đơn xin nghỉ học tạm thời và bảo lưu kết quả học tập từ học kỳ III, nhóm 3, năm học 2024 - 2025 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-nhan-don-xin-nghi-hoc-tam-thoi-va-bao-luu-ket-qua-hoc-tap-tu-hoc-ky-iii-nhom-3-nam-hoc-2024-2025",
+      "source_title": "THÔNG BÁO Nhận Đơn xin nghỉ học tạm thời và bảo lưu kết quả học tập từ học kỳ III, nhóm 3, năm học 2024 - 2025 - Thang Long University"
+    }
+  ],
+  "link_type": "document",
+  "topic": "học vụ",
+  "topic_slug": "hoc-vu",
+  "year": "2024",
+  "discovered_at": "2026-12-09T20:39:28+07:00",
+  "docx_path": "docs/hoc-vu/2024/793a8ced656b__thong-bao-nhan-don-xin-nghi-hoc-tam-thoi-va-bao-luu-ket-qua-hoc.docx",
+  "meta_path": "docs/hoc-vu/2024/793a8ced656b__thong-bao-nhan-don-xin-nghi-hoc-tam-thoi-va-bao-luu-ket-qua-hoc.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1XmFH2EiLraWA3sRK-6NJfu6r-g7Msbni",
+  "final_url": "https://drive.usercontent.google.com/download?id=1XmFH2EiLraWA3sRK-6NJfu6r-g7Msbni&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T06:50:26+07:00",
+  "status": "ok",
+  "extraction_method": "pdf2docx",
+  "error": ""
+}

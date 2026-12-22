@@ -1,0 +1,29 @@
+{
+  "doc_id": "d25f4e682867",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1wTlUSKChvxY1nBjahG444Ff48rbeDAnH",
+  "target_url": "https://drive.google.com/file/d/1wTlUSKChvxY1nBjahG444Ff48rbeDAnH/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-ket-qua-phuc-tra-bai-thi-hkii-nhom-1-nam-hoc-2022-2023",
+  "source_title": "THÔNG BÁO Kết quả phúc tra bài thi HKII, nhóm 1, năm học 2022 - 2023 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-ket-qua-phuc-tra-bai-thi-hkii-nhom-1-nam-hoc-2022-2023",
+      "source_title": "THÔNG BÁO Kết quả phúc tra bài thi HKII, nhóm 1, năm học 2022 - 2023 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "hoc-vu",
+  "year": "2022",
+  "discovered_at": "2026-12-09T22:28:42+07:00",
+  "docx_path": "docs/hoc-vu/2022/d25f4e682867__thong-bao-ket-qua-phuc-tra-bai-thi-hkii-nhom-1-nam-hoc-2022-2023.docx",
+  "meta_path": "docs/hoc-vu/2022/d25f4e682867__thong-bao-ket-qua-phuc-tra-bai-thi-hkii-nhom-1-nam-hoc-2022-2023.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1wTlUSKChvxY1nBjahG444Ff48rbeDAnH",
+  "final_url": "https://drive.usercontent.google.com/download?id=1wTlUSKChvxY1nBjahG444Ff48rbeDAnH&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T09:25:18+07:00",
+  "status": "ok",
+  "extraction_method": "pdf2docx",
+  "error": ""
+}

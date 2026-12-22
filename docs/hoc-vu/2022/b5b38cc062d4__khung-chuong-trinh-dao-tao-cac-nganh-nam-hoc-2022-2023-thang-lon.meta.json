@@ -1,0 +1,29 @@
+{
+  "doc_id": "b5b38cc062d4",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1Rh3CQQCv0I2qWw_IKRJkPgh4x8qTmJWM",
+  "target_url": "https://drive.google.com/file/d/1Rh3CQQCv0I2qWw_IKRJkPgh4x8qTmJWM/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/khung-chuong-trinh-dao-tao-cac-nganh-nam-hoc-2022-2023",
+  "source_title": "Khung chương trình đào tạo các ngành năm học 2022 - 2023 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/khung-chuong-trinh-dao-tao-cac-nganh-nam-hoc-2022-2023",
+      "source_title": "Khung chương trình đào tạo các ngành năm học 2022 - 2023 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "hoc-vu",
+  "year": "2022",
+  "discovered_at": "2026-12-09T22:43:31+07:00",
+  "docx_path": "docs/hoc-vu/2022/b5b38cc062d4__khung-chuong-trinh-dao-tao-cac-nganh-nam-hoc-2022-2023-thang-lon.docx",
+  "meta_path": "docs/hoc-vu/2022/b5b38cc062d4__khung-chuong-trinh-dao-tao-cac-nganh-nam-hoc-2022-2023-thang-lon.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1Rh3CQQCv0I2qWw_IKRJkPgh4x8qTmJWM",
+  "final_url": "https://drive.usercontent.google.com/download?id=1Rh3CQQCv0I2qWw_IKRJkPgh4x8qTmJWM&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T07:00:06+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pypdf_low_text_length",
+  "error": ""
+}

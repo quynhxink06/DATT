@@ -1,0 +1,29 @@
+{
+  "doc_id": "b35d831b4e76",
+  "drive_kind": "drive_file",
+  "drive_file_id": "104GzOYCp1CtJ2lfrptWH80PJ7Z2DjnBG",
+  "target_url": "https://drive.google.com/file/d/104GzOYCp1CtJ2lfrptWH80PJ7Z2DjnBG/preview",
+  "target_title": "Legacy embedded document",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-tuyen-thuc-tap-sinh-01-nam-tai-nhat-chuong-trinh-sunrise-dot-3-t04-2023",
+  "source_title": "THÔNG BÁO TUYỂN THỰC TẬP SINH 01 NĂM TẠI NHẬT, CHƯƠNG TRÌNH SUNRISE - ĐỢT 3 (T04/2023) - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-tuyen-thuc-tap-sinh-01-nam-tai-nhat-chuong-trinh-sunrise-dot-3-t04-2023",
+      "source_title": "THÔNG BÁO TUYỂN THỰC TẬP SINH 01 NĂM TẠI NHẬT, CHƯƠNG TRÌNH SUNRISE - ĐỢT 3 (T04/2023) - Thang Long University"
+    }
+  ],
+  "link_type": "document",
+  "topic": "học vụ",
+  "topic_slug": "hoc-vu",
+  "year": "2023",
+  "discovered_at": "2026-12-09T22:39:22+07:00",
+  "docx_path": "docs/hoc-vu/2023/b35d831b4e76__thong-bao-tuyen-thuc-tap-sinh-01-nam-tai-nhat-chuong-trinh-sunri.docx",
+  "meta_path": "docs/hoc-vu/2023/b35d831b4e76__thong-bao-tuyen-thuc-tap-sinh-01-nam-tai-nhat-chuong-trinh-sunri.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=104GzOYCp1CtJ2lfrptWH80PJ7Z2DjnBG",
+  "final_url": "https://drive.usercontent.google.com/download?id=104GzOYCp1CtJ2lfrptWH80PJ7Z2DjnBG&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T09:39:32+07:00",
+  "status": "ok",
+  "extraction_method": "pdf2docx",
+  "error": ""
+}

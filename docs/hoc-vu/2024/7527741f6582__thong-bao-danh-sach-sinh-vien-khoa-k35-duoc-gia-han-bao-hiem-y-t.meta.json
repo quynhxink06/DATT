@@ -1,0 +1,29 @@
+{
+  "doc_id": "7527741f6582",
+  "drive_kind": "gsheet",
+  "drive_file_id": "1JfCvVwkgXBk5VN_lbrZoiTLF6ES_IRwa",
+  "target_url": "https://docs.google.com/spreadsheets/d/1JfCvVwkgXBk5VN_lbrZoiTLF6ES_IRwa/edit?usp=drive_link&ouid=112771084637634554364&rtpof=true&sd=true",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-danh-sach-sinh-vien-khoa-k35-duoc-gia-han-bao-hiem-y-te-nam-2024",
+  "source_title": "Thông báo Danh sách sinh viên khoá <= K35 được gia hạn Bảo hiểm y tế năm 2024 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-danh-sach-sinh-vien-khoa-k35-duoc-gia-han-bao-hiem-y-te-nam-2024",
+      "source_title": "Thông báo Danh sách sinh viên khoá <= K35 được gia hạn Bảo hiểm y tế năm 2024 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "hoc-vu",
+  "year": "2024",
+  "discovered_at": "2026-12-09T21:51:18+07:00",
+  "docx_path": "docs/hoc-vu/2024/7527741f6582__thong-bao-danh-sach-sinh-vien-khoa-k35-duoc-gia-han-bao-hiem-y-t.docx",
+  "meta_path": "docs/hoc-vu/2024/7527741f6582__thong-bao-danh-sach-sinh-vien-khoa-k35-duoc-gia-han-bao-hiem-y-t.meta.json",
+  "download_url": "https://docs.google.com/spreadsheets/d/1JfCvVwkgXBk5VN_lbrZoiTLF6ES_IRwa/export?format=xlsx",
+  "final_url": "https://doc-0o-9c-sheets.googleusercontent.com/export/3ropqptqom1b57lc45egbob1oo/4645fkfqjg7c8l7cnusv33q27o/1796867005000/112771084637634554364/*/1JfCvVwkgXBk5VN_lbrZoiTLF6ES_IRwa?format=xlsx",
+  "detected_type": "xlsx",
+  "converted_at": "2026-12-10T08:43:27+07:00",
+  "status": "ok",
+  "extraction_method": "openpyxl_compact_text",
+  "error": ""
+}

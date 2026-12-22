@@ -1,0 +1,29 @@
+{
+  "doc_id": "d7ddd8128371",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1TIo9-JNWdrKPWHIMdMhoKJPQGd5tzv1o",
+  "target_url": "https://drive.google.com/file/d/1TIo9-JNWdrKPWHIMdMhoKJPQGd5tzv1o/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-quy-tac-quy-doi-tuong-duong-muc-diem-giua-cac-to-hop-va-phuong-thuc-xet-tuyen-dai-hoc-chinh-quy-nam-2025",
+  "source_title": "THÔNG BÁO Quy tắc quy đổi tương đương mức điểm giữa các tổ hợp và phương thức xét tuyển đại học chính quy năm 2025",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-quy-tac-quy-doi-tuong-duong-muc-diem-giua-cac-to-hop-va-phuong-thuc-xet-tuyen-dai-hoc-chinh-quy-nam-2025",
+      "source_title": "THÔNG BÁO Quy tắc quy đổi tương đương mức điểm giữa các tổ hợp và phương thức xét tuyển đại học chính quy năm 2025"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "hoc-vu",
+  "year": "2025",
+  "discovered_at": "2026-12-09T00:34:00+07:00",
+  "docx_path": "docs/hoc-vu/2025/d7ddd8128371__thong-bao-quy-tac-quy-doi-tuong-duong-muc-diem-giua-cac-to-hop-v.docx",
+  "meta_path": "docs/hoc-vu/2025/d7ddd8128371__thong-bao-quy-tac-quy-doi-tuong-duong-muc-diem-giua-cac-to-hop-v.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1TIo9-JNWdrKPWHIMdMhoKJPQGd5tzv1o",
+  "final_url": "https://drive.usercontent.google.com/download?id=1TIo9-JNWdrKPWHIMdMhoKJPQGd5tzv1o&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-09T23:02:30+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pdf2docx_low_text_length",
+  "error": ""
+}

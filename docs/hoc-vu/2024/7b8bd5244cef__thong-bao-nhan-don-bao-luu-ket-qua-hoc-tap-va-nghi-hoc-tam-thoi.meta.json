@@ -1,0 +1,29 @@
+{
+  "doc_id": "7b8bd5244cef",
+  "drive_kind": "drive_file",
+  "drive_file_id": "11lpm98-K4C6NYHmUZwK9-AINcRMxsCWA",
+  "target_url": "https://drive.google.com/file/d/11lpm98-K4C6NYHmUZwK9-AINcRMxsCWA/preview",
+  "target_title": "Legacy embedded document",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-nhan-don-bao-luu-ket-qua-hoc-tap-va-nghi-hoc-tam-thoi-tu-hoc-ky-i-nhom-2-nam-hoc-2024-2025",
+  "source_title": "THÔNG BÁO nhận đơn Bảo lưu kết quả học tập và nghỉ học tạm thời từ Học kỳ I nhóm 2, năm học 2024 - 2025 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-nhan-don-bao-luu-ket-qua-hoc-tap-va-nghi-hoc-tam-thoi-tu-hoc-ky-i-nhom-2-nam-hoc-2024-2025",
+      "source_title": "THÔNG BÁO nhận đơn Bảo lưu kết quả học tập và nghỉ học tạm thời từ Học kỳ I nhóm 2, năm học 2024 - 2025 - Thang Long University"
+    }
+  ],
+  "link_type": "document",
+  "topic": "học vụ",
+  "topic_slug": "hoc-vu",
+  "year": "2024",
+  "discovered_at": "2026-12-09T21:13:46+07:00",
+  "docx_path": "docs/hoc-vu/2024/7b8bd5244cef__thong-bao-nhan-don-bao-luu-ket-qua-hoc-tap-va-nghi-hoc-tam-thoi.docx",
+  "meta_path": "docs/hoc-vu/2024/7b8bd5244cef__thong-bao-nhan-don-bao-luu-ket-qua-hoc-tap-va-nghi-hoc-tam-thoi.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=11lpm98-K4C6NYHmUZwK9-AINcRMxsCWA",
+  "final_url": "https://drive.usercontent.google.com/download?id=11lpm98-K4C6NYHmUZwK9-AINcRMxsCWA&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T08:12:17+07:00",
+  "status": "ok",
+  "extraction_method": "pdf2docx",
+  "error": ""
+}

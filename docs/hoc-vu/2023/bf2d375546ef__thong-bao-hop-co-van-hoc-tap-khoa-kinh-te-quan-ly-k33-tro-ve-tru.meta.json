@@ -1,0 +1,29 @@
+{
+  "doc_id": "bf2d375546ef",
+  "drive_kind": "gsheet",
+  "drive_file_id": "1YSOO2LkOQ8WRjF1sdsrdvpZGDZmRItiW",
+  "target_url": "https://docs.google.com/spreadsheets/d/1YSOO2LkOQ8WRjF1sdsrdvpZGDZmRItiW/edit?usp=share_link&ouid=112771084637634554364&rtpof=true&sd=true",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-hop-co-van-hoc-tap-khoa-kinh-te-quan-ly-k33-tro-ve-truoc-hinh-thuc-hop-online-hoc-ky-1-nhom-1-nam-hoc-2023-2024",
+  "source_title": "THÔNG BÁO HỌP CỐ VẤN HỌC TẬP KHOA KINH TẾ QUẢN LÝ K33 TRỞ VỀ TRƯỚC - HÌNH THỨC HỌP ONLINE HỌC KỲ 1 NHÓM 1 NĂM HỌC 2023-2024 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-hop-co-van-hoc-tap-khoa-kinh-te-quan-ly-k33-tro-ve-truoc-hinh-thuc-hop-online-hoc-ky-1-nhom-1-nam-hoc-2023-2024",
+      "source_title": "THÔNG BÁO HỌP CỐ VẤN HỌC TẬP KHOA KINH TẾ QUẢN LÝ K33 TRỞ VỀ TRƯỚC - HÌNH THỨC HỌP ONLINE HỌC KỲ 1 NHÓM 1 NĂM HỌC 2023-2024 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "hoc-vu",
+  "year": "2023",
+  "discovered_at": "2026-12-09T22:23:35+07:00",
+  "docx_path": "docs/hoc-vu/2023/bf2d375546ef__thong-bao-hop-co-van-hoc-tap-khoa-kinh-te-quan-ly-k33-tro-ve-tru.docx",
+  "meta_path": "docs/hoc-vu/2023/bf2d375546ef__thong-bao-hop-co-van-hoc-tap-khoa-kinh-te-quan-ly-k33-tro-ve-tru.meta.json",
+  "download_url": "https://docs.google.com/spreadsheets/d/1YSOO2LkOQ8WRjF1sdsrdvpZGDZmRItiW/export?format=xlsx",
+  "final_url": "https://doc-14-9c-sheets.googleusercontent.com/export/2plit517she982ovllbgk7mlc8/jjt7ddick3te2f0foto9nktckk/1796869170000/112771084637634554364/*/1YSOO2LkOQ8WRjF1sdsrdvpZGDZmRItiW?format=xlsx",
+  "detected_type": "xlsx",
+  "converted_at": "2026-12-10T09:19:31+07:00",
+  "status": "ok",
+  "extraction_method": "openpyxl_to_docx",
+  "error": ""
+}

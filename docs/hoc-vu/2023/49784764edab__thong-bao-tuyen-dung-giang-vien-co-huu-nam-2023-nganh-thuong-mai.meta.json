@@ -1,0 +1,29 @@
+{
+  "doc_id": "49784764edab",
+  "drive_kind": "drive_file",
+  "drive_file_id": "17NH9cUsjTiLVrdX89HedV4i_9tiD_Hgc",
+  "target_url": "https://drive.google.com/file/d/17NH9cUsjTiLVrdX89HedV4i_9tiD_Hgc/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-tuyen-dung-giang-vien-co-huu-nam-2023-nganh-thuong-mai-dien-tu",
+  "source_title": "Thông báo Tuyển dụng Giảng viên cơ hữu năm 2023 Ngành Thương mại điện tử - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-tuyen-dung-giang-vien-co-huu-nam-2023-nganh-thuong-mai-dien-tu",
+      "source_title": "Thông báo Tuyển dụng Giảng viên cơ hữu năm 2023 Ngành Thương mại điện tử - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "hoc-vu",
+  "year": "2023",
+  "discovered_at": "2026-12-09T22:02:26+07:00",
+  "docx_path": "docs/hoc-vu/2023/49784764edab__thong-bao-tuyen-dung-giang-vien-co-huu-nam-2023-nganh-thuong-mai.docx",
+  "meta_path": "docs/hoc-vu/2023/49784764edab__thong-bao-tuyen-dung-giang-vien-co-huu-nam-2023-nganh-thuong-mai.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=17NH9cUsjTiLVrdX89HedV4i_9tiD_Hgc",
+  "final_url": "https://drive.usercontent.google.com/download?id=17NH9cUsjTiLVrdX89HedV4i_9tiD_Hgc&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T08:59:22+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pdf2docx_low_text_length",
+  "error": ""
+}

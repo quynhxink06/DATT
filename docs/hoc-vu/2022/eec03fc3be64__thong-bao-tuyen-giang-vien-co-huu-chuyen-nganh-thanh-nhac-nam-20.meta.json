@@ -1,0 +1,29 @@
+{
+  "doc_id": "eec03fc3be64",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1EvVQnmoUHeK7Fgrg3GOguK7IjVuIEeR6",
+  "target_url": "https://drive.google.com/file/d/1EvVQnmoUHeK7Fgrg3GOguK7IjVuIEeR6/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-tuyen-giang-vien-co-huu-chuyen-nganh-thanh-nhac-nam-2022",
+  "source_title": "THÔNG BÁO TUYỂN GIẢNG VIÊN CƠ HỮU CHUYÊN NGÀNH THANH NHẠC NĂM 2022 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-tuyen-giang-vien-co-huu-chuyen-nganh-thanh-nhac-nam-2022",
+      "source_title": "THÔNG BÁO TUYỂN GIẢNG VIÊN CƠ HỮU CHUYÊN NGÀNH THANH NHẠC NĂM 2022 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "hoc-vu",
+  "year": "2022",
+  "discovered_at": "2026-12-09T23:11:55+07:00",
+  "docx_path": "docs/hoc-vu/2022/eec03fc3be64__thong-bao-tuyen-giang-vien-co-huu-chuyen-nganh-thanh-nhac-nam-20.docx",
+  "meta_path": "docs/hoc-vu/2022/eec03fc3be64__thong-bao-tuyen-giang-vien-co-huu-chuyen-nganh-thanh-nhac-nam-20.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1EvVQnmoUHeK7Fgrg3GOguK7IjVuIEeR6",
+  "final_url": "https://drive.usercontent.google.com/download?id=1EvVQnmoUHeK7Fgrg3GOguK7IjVuIEeR6&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T08:49:43+07:00",
+  "status": "ok",
+  "extraction_method": "pdf2docx",
+  "error": ""
+}

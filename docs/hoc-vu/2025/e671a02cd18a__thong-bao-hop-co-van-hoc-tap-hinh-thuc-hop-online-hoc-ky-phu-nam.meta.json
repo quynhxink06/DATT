@@ -1,0 +1,29 @@
+{
+  "doc_id": "e671a02cd18a",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1dRvDINcZBmYB46-6Z2gj5Up6zfN93BF6",
+  "target_url": "https://drive.google.com/file/d/1dRvDINcZBmYB46-6Z2gj5Up6zfN93BF6/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-hop-co-van-hoc-tap-hinh-thuc-hop-online-hoc-ky-phu-nam-hoc-2025-2026",
+  "source_title": "THÔNG BÁO HỌP CỐ VẤN HỌC TẬP HÌNH THỨC HỌP ONLINE HỌC KỲ PHỤ NĂM HỌC 2025 - 2026 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-hop-co-van-hoc-tap-hinh-thuc-hop-online-hoc-ky-phu-nam-hoc-2025-2026",
+      "source_title": "THÔNG BÁO HỌP CỐ VẤN HỌC TẬP HÌNH THỨC HỌP ONLINE HỌC KỲ PHỤ NĂM HỌC 2025 - 2026 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "hoc-vu",
+  "year": "2025",
+  "discovered_at": "2026-12-09T00:07:00+07:00",
+  "docx_path": "docs/hoc-vu/2025/e671a02cd18a__thong-bao-hop-co-van-hoc-tap-hinh-thuc-hop-online-hoc-ky-phu-nam.docx",
+  "meta_path": "docs/hoc-vu/2025/e671a02cd18a__thong-bao-hop-co-van-hoc-tap-hinh-thuc-hop-online-hoc-ky-phu-nam.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1dRvDINcZBmYB46-6Z2gj5Up6zfN93BF6",
+  "final_url": "https://drive.usercontent.google.com/download?id=1dRvDINcZBmYB46-6Z2gj5Up6zfN93BF6&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-09T22:08:44+07:00",
+  "status": "ok",
+  "extraction_method": "pdf2docx",
+  "error": ""
+}

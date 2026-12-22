@@ -1,0 +1,29 @@
+{
+  "doc_id": "87d67632814e",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1CtARhXtia0c2vmn-WjAmSPBXoR4wVUZH",
+  "target_url": "https://drive.google.com/file/d/1CtARhXtia0c2vmn-WjAmSPBXoR4wVUZH/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-v-v-hop-lop-chuyen-nganh-ngon-ngu-nhat-nj35-hk2-nhom-3-nam-hoc-2022-2023",
+  "source_title": "Thông báo V/v Họp lớp chuyên ngành Ngôn ngữ Nhật NJ35 HK2 nhóm 3 năm học 2022-2023 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-v-v-hop-lop-chuyen-nganh-ngon-ngu-nhat-nj35-hk2-nhom-3-nam-hoc-2022-2023",
+      "source_title": "Thông báo V/v Họp lớp chuyên ngành Ngôn ngữ Nhật NJ35 HK2 nhóm 3 năm học 2022-2023 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "hoc-vu",
+  "year": "2022",
+  "discovered_at": "2026-12-09T22:36:50+07:00",
+  "docx_path": "docs/hoc-vu/2022/87d67632814e__thong-bao-v-v-hop-lop-chuyen-nganh-ngon-ngu-nhat-nj35-hk2-nhom-3.docx",
+  "meta_path": "docs/hoc-vu/2022/87d67632814e__thong-bao-v-v-hop-lop-chuyen-nganh-ngon-ngu-nhat-nj35-hk2-nhom-3.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1CtARhXtia0c2vmn-WjAmSPBXoR4wVUZH",
+  "final_url": "https://drive.usercontent.google.com/download?id=1CtARhXtia0c2vmn-WjAmSPBXoR4wVUZH&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T09:37:22+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pdf2docx_low_text_length",
+  "error": ""
+}

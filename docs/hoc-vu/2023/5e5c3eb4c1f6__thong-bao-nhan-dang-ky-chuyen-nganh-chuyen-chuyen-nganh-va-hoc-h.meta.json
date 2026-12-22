@@ -1,0 +1,29 @@
+{
+  "doc_id": "5e5c3eb4c1f6",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1l4vpFyuoMfkcFaMkglrbBX2C5p0mehxl",
+  "target_url": "https://drive.google.com/file/d/1l4vpFyuoMfkcFaMkglrbBX2C5p0mehxl/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-nhan-dang-ky-chuyen-nganh-chuyen-chuyen-nganh-va-hoc-hai-nganh-hoc-ky-i-nhom-2-nam-hoc-2023-2024",
+  "source_title": "THÔNG BÁO Nhận đăng ký chuyển ngành, chuyển chuyên ngành và học hai ngành Học kỳ I, nhóm 2, năm học 2023 - 2024 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-nhan-dang-ky-chuyen-nganh-chuyen-chuyen-nganh-va-hoc-hai-nganh-hoc-ky-i-nhom-2-nam-hoc-2023-2024",
+      "source_title": "THÔNG BÁO Nhận đăng ký chuyển ngành, chuyển chuyên ngành và học hai ngành Học kỳ I, nhóm 2, năm học 2023 - 2024 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "hoc-vu",
+  "year": "2023",
+  "discovered_at": "2026-12-09T22:05:55+07:00",
+  "docx_path": "docs/hoc-vu/2023/5e5c3eb4c1f6__thong-bao-nhan-dang-ky-chuyen-nganh-chuyen-chuyen-nganh-va-hoc-h.docx",
+  "meta_path": "docs/hoc-vu/2023/5e5c3eb4c1f6__thong-bao-nhan-dang-ky-chuyen-nganh-chuyen-chuyen-nganh-va-hoc-h.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1l4vpFyuoMfkcFaMkglrbBX2C5p0mehxl",
+  "final_url": "https://drive.usercontent.google.com/download?id=1l4vpFyuoMfkcFaMkglrbBX2C5p0mehxl&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T09:00:50+07:00",
+  "status": "ok",
+  "extraction_method": "pdf2docx",
+  "error": ""
+}

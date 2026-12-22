@@ -1,0 +1,29 @@
+{
+  "doc_id": "b2be4e5795bc",
+  "drive_kind": "",
+  "drive_file_id": "",
+  "target_url": "https://docs.google.com/forms/d/e/1FAIpQLSd7Z5nDmsDh2ikpAskVaO5i_8Ej8NL6dE2oGZMKH4KwvTT8DA/viewform?vc=0&c=0&w=1&flr=0&fbclid=IwAR0IP7374vaXkMarUOEVJgqRRwRjg3BidPrCoahOzCIxOhxaL6yYM7oB1Ek",
+  "target_title": "Legacy embedded document",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/co-hoi-tham-gia-chuong-trinh-trao-doi-sinh-vien-voi-dai-hoc-myongji-han-quoc-ky-mua-thu-2023",
+  "source_title": "Cơ hội tham gia chương trình trao đổi sinh viên với Đại học Myongji – Hàn Quốc (kỳ mùa thu 2023) - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/co-hoi-tham-gia-chuong-trinh-trao-doi-sinh-vien-voi-dai-hoc-myongji-han-quoc-ky-mua-thu-2023",
+      "source_title": "Cơ hội tham gia chương trình trao đổi sinh viên với Đại học Myongji – Hàn Quốc (kỳ mùa thu 2023) - Thang Long University"
+    }
+  ],
+  "link_type": "document",
+  "topic": "học vụ",
+  "topic_slug": "hoc-vu",
+  "year": "2023",
+  "discovered_at": "2026-12-09T22:22:06+07:00",
+  "docx_path": "docs/hoc-vu/2023/b2be4e5795bc__co-hoi-tham-gia-chuong-trinh-trao-doi-sinh-vien-voi-dai-hoc-myon.docx",
+  "meta_path": "docs/hoc-vu/2023/b2be4e5795bc__co-hoi-tham-gia-chuong-trinh-trao-doi-sinh-vien-voi-dai-hoc-myon.meta.json",
+  "download_url": "https://docs.google.com/forms/d/e/1FAIpQLSd7Z5nDmsDh2ikpAskVaO5i_8Ej8NL6dE2oGZMKH4KwvTT8DA/viewform?vc=0&c=0&w=1&flr=0&fbclid=IwAR0IP7374vaXkMarUOEVJgqRRwRjg3BidPrCoahOzCIxOhxaL6yYM7oB1Ek",
+  "final_url": "https://docs.google.com/forms/d/e/1FAIpQLSd7Z5nDmsDh2ikpAskVaO5i_8Ej8NL6dE2oGZMKH4KwvTT8DA/viewform?vc=0&c=0&w=1&flr=0&fbclid=IwAR0IP7374vaXkMarUOEVJgqRRwRjg3BidPrCoahOzCIxOhxaL6yYM7oB1Ek",
+  "detected_type": "html",
+  "converted_at": "2026-12-10T09:17:48+07:00",
+  "status": "ok",
+  "extraction_method": "html_bs4",
+  "error": ""
+}

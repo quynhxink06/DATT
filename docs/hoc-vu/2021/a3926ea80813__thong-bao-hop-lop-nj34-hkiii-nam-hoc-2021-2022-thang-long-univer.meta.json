@@ -1,0 +1,29 @@
+{
+  "doc_id": "a3926ea80813",
+  "drive_kind": "drive_file",
+  "drive_file_id": "16fLAmLMrswA63NhwKCgBYz5fHuoCDjwG",
+  "target_url": "https://drive.google.com/file/d/16fLAmLMrswA63NhwKCgBYz5fHuoCDjwG/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-hop-lop-nj34-hkiii-nam-hoc-2021-2022",
+  "source_title": "Thông báo họp lớp NJ34 HKIII năm học 2021-2022 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-hop-lop-nj34-hkiii-nam-hoc-2021-2022",
+      "source_title": "Thông báo họp lớp NJ34 HKIII năm học 2021-2022 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "hoc-vu",
+  "year": "2021",
+  "discovered_at": "2026-12-09T23:08:32+07:00",
+  "docx_path": "docs/hoc-vu/2021/a3926ea80813__thong-bao-hop-lop-nj34-hkiii-nam-hoc-2021-2022-thang-long-univer.docx",
+  "meta_path": "docs/hoc-vu/2021/a3926ea80813__thong-bao-hop-lop-nj34-hkiii-nam-hoc-2021-2022-thang-long-univer.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=16fLAmLMrswA63NhwKCgBYz5fHuoCDjwG",
+  "final_url": "https://drive.usercontent.google.com/download?id=16fLAmLMrswA63NhwKCgBYz5fHuoCDjwG&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T08:45:56+07:00",
+  "status": "ok",
+  "extraction_method": "pdf2docx",
+  "error": ""
+}

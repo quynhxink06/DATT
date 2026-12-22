@@ -1,0 +1,33 @@
+{
+  "doc_id": "56aec528d95f",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1m8wCWnV29kUuwf-4ERQqt_SLEmyTu0ee",
+  "target_url": "https://drive.google.com/file/d/1m8wCWnV29kUuwf-4ERQqt_SLEmyTu0ee/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/bao-cao-v-v-cong-khai-cong-tac-bao-dam-chat-luong-nam-2025-1932",
+  "source_title": "BÁO CÁO V/v Công khai công tác bảo đảm chất lượng năm 2025 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/bao-cao-v-v-cong-khai-cong-tac-bao-dam-chat-luong-nam-2025-1932",
+      "source_title": "BÁO CÁO V/v Công khai công tác bảo đảm chất lượng năm 2025 - Thang Long University"
+    },
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/bao-cao-v-v-cong-khai-cong-tac-bao-dam-chat-luong-nam-2025",
+      "source_title": "Báo cáo v/v công khai công tác bảo đảm chất lượng năm 2025 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "hoc-vu",
+  "year": "2025",
+  "discovered_at": "2026-12-09T20:23:25+07:00",
+  "docx_path": "docs/hoc-vu/2025/56aec528d95f__bao-cao-v-v-cong-khai-cong-tac-bao-dam-chat-luong-nam-2025-thang.docx",
+  "meta_path": "docs/hoc-vu/2025/56aec528d95f__bao-cao-v-v-cong-khai-cong-tac-bao-dam-chat-luong-nam-2025-thang.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1m8wCWnV29kUuwf-4ERQqt_SLEmyTu0ee",
+  "final_url": "https://drive.usercontent.google.com/download?id=1m8wCWnV29kUuwf-4ERQqt_SLEmyTu0ee&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-09T23:04:32+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pdf2docx_low_text_length",
+  "error": ""
+}

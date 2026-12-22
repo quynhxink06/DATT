@@ -1,0 +1,29 @@
+{
+  "doc_id": "045c982f39ad",
+  "drive_kind": "drive_file",
+  "drive_file_id": "10r6R1T0POehBZYj9rBvS8brWnSlnLNil",
+  "target_url": "https://drive.google.com/file/d/10r6R1T0POehBZYj9rBvS8brWnSlnLNil/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-ket-qua-phuc-tra-bai-thi-hkiii-nhom-2-nam-hoc-2023-2024",
+  "source_title": "THÔNG BÁO Kết quả phúc tra bài thi HKIII nhóm 2, năm học 2023 - 2024 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-ket-qua-phuc-tra-bai-thi-hkiii-nhom-2-nam-hoc-2023-2024",
+      "source_title": "THÔNG BÁO Kết quả phúc tra bài thi HKIII nhóm 2, năm học 2023 - 2024 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "hoc-vu",
+  "year": "2023",
+  "discovered_at": "2026-12-09T21:19:28+07:00",
+  "docx_path": "docs/hoc-vu/2023/045c982f39ad__thong-bao-ket-qua-phuc-tra-bai-thi-hkiii-nhom-2-nam-hoc-2023-202.docx",
+  "meta_path": "docs/hoc-vu/2023/045c982f39ad__thong-bao-ket-qua-phuc-tra-bai-thi-hkiii-nhom-2-nam-hoc-2023-202.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=10r6R1T0POehBZYj9rBvS8brWnSlnLNil",
+  "final_url": "https://drive.usercontent.google.com/download?id=10r6R1T0POehBZYj9rBvS8brWnSlnLNil&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T08:19:55+07:00",
+  "status": "ok",
+  "extraction_method": "pdf2docx",
+  "error": ""
+}

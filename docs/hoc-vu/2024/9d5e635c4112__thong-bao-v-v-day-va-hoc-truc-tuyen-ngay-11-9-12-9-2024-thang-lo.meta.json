@@ -1,0 +1,29 @@
+{
+  "doc_id": "9d5e635c4112",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1PrqdaJEstpZrmtexumaTFqB1028SSo1_",
+  "target_url": "https://drive.google.com/file/d/1PrqdaJEstpZrmtexumaTFqB1028SSo1_/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-v-v-day-va-hoc-truc-tuyen-ngay-11-9-12-9-2024",
+  "source_title": "THÔNG BÁO V/v Dạy và học trực tuyến ngày 11/9 – 12/9/2024 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-v-v-day-va-hoc-truc-tuyen-ngay-11-9-12-9-2024",
+      "source_title": "THÔNG BÁO V/v Dạy và học trực tuyến ngày 11/9 – 12/9/2024 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "hoc-vu",
+  "year": "2024",
+  "discovered_at": "2026-12-09T21:13:46+07:00",
+  "docx_path": "docs/hoc-vu/2024/9d5e635c4112__thong-bao-v-v-day-va-hoc-truc-tuyen-ngay-11-9-12-9-2024-thang-lo.docx",
+  "meta_path": "docs/hoc-vu/2024/9d5e635c4112__thong-bao-v-v-day-va-hoc-truc-tuyen-ngay-11-9-12-9-2024-thang-lo.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1PrqdaJEstpZrmtexumaTFqB1028SSo1_",
+  "final_url": "https://drive.usercontent.google.com/download?id=1PrqdaJEstpZrmtexumaTFqB1028SSo1_&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T08:11:58+07:00",
+  "status": "ok",
+  "extraction_method": "pdf2docx",
+  "error": ""
+}

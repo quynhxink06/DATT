@@ -1,0 +1,29 @@
+{
+  "doc_id": "4b2fe9d0b7cd",
+  "drive_kind": "drive_file",
+  "drive_file_id": "10Z1Jk_d2jjvR21oaYDVpfkABFwkvdgBS",
+  "target_url": "https://drive.google.com/file/d/10Z1Jk_d2jjvR21oaYDVpfkABFwkvdgBS/preview",
+  "target_title": "Legacy embedded document",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/ban-mo-ta-chuong-trinh-dao-tao-va-de-cuong-nganh-cong-nghe-thong-tin-nam-2022",
+  "source_title": "Bản mô tả Chương trình đào tạo và Đề cương ngành Công nghệ thông tin năm 2022 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/ban-mo-ta-chuong-trinh-dao-tao-va-de-cuong-nganh-cong-nghe-thong-tin-nam-2022",
+      "source_title": "Bản mô tả Chương trình đào tạo và Đề cương ngành Công nghệ thông tin năm 2022 - Thang Long University"
+    }
+  ],
+  "link_type": "document",
+  "topic": "học vụ",
+  "topic_slug": "hoc-vu",
+  "year": "2022",
+  "discovered_at": "2026-12-09T23:04:43+07:00",
+  "docx_path": "docs/hoc-vu/2022/4b2fe9d0b7cd__ban-mo-ta-chuong-trinh-dao-tao-va-de-cuong-nganh-cong-nghe-thong.docx",
+  "meta_path": "docs/hoc-vu/2022/4b2fe9d0b7cd__ban-mo-ta-chuong-trinh-dao-tao-va-de-cuong-nganh-cong-nghe-thong.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=10Z1Jk_d2jjvR21oaYDVpfkABFwkvdgBS",
+  "final_url": "https://drive.usercontent.google.com/download?id=10Z1Jk_d2jjvR21oaYDVpfkABFwkvdgBS&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T08:37:24+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pypdf_text",
+  "error": "QA FAIL-3: Lớp OCR đa ngữ lỗi nặng (CTĐT CNTT 2022), chuyển sang needs_ocr"
+}

@@ -1,0 +1,29 @@
+{
+  "doc_id": "3ff7d0bd67eb",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1qKz9vXa85cweW_KYfwOFTi1KXzAQbI4p",
+  "target_url": "https://drive.google.com/file/d/1qKz9vXa85cweW_KYfwOFTi1KXzAQbI4p/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-tuyen-dung-giang-vien-co-huu-bo-mon-ngon-ngu-han-quoc-nam-2022",
+  "source_title": "Thông báo Tuyển dụng giảng viên cơ hữu bộ môn Ngôn ngữ Hàn Quốc năm 2022 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-tuyen-dung-giang-vien-co-huu-bo-mon-ngon-ngu-han-quoc-nam-2022",
+      "source_title": "Thông báo Tuyển dụng giảng viên cơ hữu bộ môn Ngôn ngữ Hàn Quốc năm 2022 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "hoc-vu",
+  "year": "2022",
+  "discovered_at": "2026-12-09T22:43:31+07:00",
+  "docx_path": "docs/hoc-vu/2022/3ff7d0bd67eb__thong-bao-tuyen-dung-giang-vien-co-huu-bo-mon-ngon-ngu-han-quoc.docx",
+  "meta_path": "docs/hoc-vu/2022/3ff7d0bd67eb__thong-bao-tuyen-dung-giang-vien-co-huu-bo-mon-ngon-ngu-han-quoc.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1qKz9vXa85cweW_KYfwOFTi1KXzAQbI4p",
+  "final_url": "https://drive.usercontent.google.com/download?id=1qKz9vXa85cweW_KYfwOFTi1KXzAQbI4p&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T07:02:01+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pdf2docx_low_text_length",
+  "error": ""
+}

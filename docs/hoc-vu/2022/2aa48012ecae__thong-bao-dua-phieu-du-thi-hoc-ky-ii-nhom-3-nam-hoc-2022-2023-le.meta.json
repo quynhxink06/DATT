@@ -1,0 +1,29 @@
+{
+  "doc_id": "2aa48012ecae",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1an5bZK1zIgGxnqm0ba_xQ8MzvmxVitRB",
+  "target_url": "https://drive.google.com/file/d/1an5bZK1zIgGxnqm0ba_xQ8MzvmxVitRB/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-dua-phieu-du-thi-hoc-ky-ii-nhom-3-nam-hoc-2022-2023-len-trang-web-cua-truong",
+  "source_title": "THÔNG BÁO Đưa phiếu dự thi học kỳ II, nhóm 3, năm học 2022 - 2023 lên trang web của trường - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-dua-phieu-du-thi-hoc-ky-ii-nhom-3-nam-hoc-2022-2023-len-trang-web-cua-truong",
+      "source_title": "THÔNG BÁO Đưa phiếu dự thi học kỳ II, nhóm 3, năm học 2022 - 2023 lên trang web của trường - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "hoc-vu",
+  "year": "2022",
+  "discovered_at": "2026-12-09T22:25:03+07:00",
+  "docx_path": "docs/hoc-vu/2022/2aa48012ecae__thong-bao-dua-phieu-du-thi-hoc-ky-ii-nhom-3-nam-hoc-2022-2023-le.docx",
+  "meta_path": "docs/hoc-vu/2022/2aa48012ecae__thong-bao-dua-phieu-du-thi-hoc-ky-ii-nhom-3-nam-hoc-2022-2023-le.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1an5bZK1zIgGxnqm0ba_xQ8MzvmxVitRB",
+  "final_url": "https://drive.usercontent.google.com/download?id=1an5bZK1zIgGxnqm0ba_xQ8MzvmxVitRB&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T09:22:04+07:00",
+  "status": "ok",
+  "extraction_method": "pdf2docx",
+  "error": ""
+}

@@ -1,0 +1,29 @@
+{
+  "doc_id": "dae8b221f0a8",
+  "drive_kind": "gsheet",
+  "drive_file_id": "1mhEhx_fvWQ7FFwtBrcJl2JirVWJjCd5h",
+  "target_url": "https://docs.google.com/spreadsheets/d/1mhEhx_fvWQ7FFwtBrcJl2JirVWJjCd5h/edit?usp=share_link&ouid=112771084637634554364&rtpof=true&sd=true",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-tuyen-thuc-tap-sinh-01-nam-tai-nhat-chuong-trinh-sunrise-dot-3-t04-2023",
+  "source_title": "THÔNG BÁO TUYỂN THỰC TẬP SINH 01 NĂM TẠI NHẬT, CHƯƠNG TRÌNH SUNRISE - ĐỢT 3 (T04/2023) - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-tuyen-thuc-tap-sinh-01-nam-tai-nhat-chuong-trinh-sunrise-dot-3-t04-2023",
+      "source_title": "THÔNG BÁO TUYỂN THỰC TẬP SINH 01 NĂM TẠI NHẬT, CHƯƠNG TRÌNH SUNRISE - ĐỢT 3 (T04/2023) - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "hoc-vu",
+  "year": "2023",
+  "discovered_at": "2026-12-09T22:39:22+07:00",
+  "docx_path": "docs/hoc-vu/2023/dae8b221f0a8__thong-bao-tuyen-thuc-tap-sinh-01-nam-tai-nhat-chuong-trinh-sunri.docx",
+  "meta_path": "docs/hoc-vu/2023/dae8b221f0a8__thong-bao-tuyen-thuc-tap-sinh-01-nam-tai-nhat-chuong-trinh-sunri.meta.json",
+  "download_url": "https://docs.google.com/spreadsheets/d/1mhEhx_fvWQ7FFwtBrcJl2JirVWJjCd5h/export?format=xlsx",
+  "final_url": "https://doc-0s-9c-sheets.googleusercontent.com/export/3ropqptqom1b57lc45egbob1oo/uh60fs2bbboe1t8j1ssuijt89s/1796870365000/112771084637634554364/*/1mhEhx_fvWQ7FFwtBrcJl2JirVWJjCd5h?format=xlsx",
+  "detected_type": "xlsx",
+  "converted_at": "2026-12-10T09:39:25+07:00",
+  "status": "ok",
+  "extraction_method": "openpyxl_compact_text",
+  "error": ""
+}

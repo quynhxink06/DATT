@@ -1,0 +1,29 @@
+{
+  "doc_id": "e2e5c31b349c",
+  "drive_kind": "drive_file",
+  "drive_file_id": "149GqLVmqb395OwspmgU_vDRq1v7F0mo7",
+  "target_url": "https://drive.google.com/file/d/149GqLVmqb395OwspmgU_vDRq1v7F0mo7/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/lich-hop-co-van-hoc-tap-nj25-nj32-ky-2-nhom-1-2021-2022",
+  "source_title": "Lịch họp cố vấn học tập NJ25~NJ32 kỳ 2 nhóm 1 (2021 -2022) - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/lich-hop-co-van-hoc-tap-nj25-nj32-ky-2-nhom-1-2021-2022",
+      "source_title": "Lịch họp cố vấn học tập NJ25~NJ32 kỳ 2 nhóm 1 (2021 -2022) - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "hoc-vu",
+  "year": "2021",
+  "discovered_at": "2026-12-09T23:21:50+07:00",
+  "docx_path": "docs/hoc-vu/2021/e2e5c31b349c__lich-hop-co-van-hoc-tap-nj25-nj32-ky-2-nhom-1-2021-2022-thang-lo.docx",
+  "meta_path": "docs/hoc-vu/2021/e2e5c31b349c__lich-hop-co-van-hoc-tap-nj25-nj32-ky-2-nhom-1-2021-2022-thang-lo.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=149GqLVmqb395OwspmgU_vDRq1v7F0mo7",
+  "final_url": "https://drive.usercontent.google.com/download?id=149GqLVmqb395OwspmgU_vDRq1v7F0mo7&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T09:05:13+07:00",
+  "status": "ok",
+  "extraction_method": "pdf2docx",
+  "error": ""
+}

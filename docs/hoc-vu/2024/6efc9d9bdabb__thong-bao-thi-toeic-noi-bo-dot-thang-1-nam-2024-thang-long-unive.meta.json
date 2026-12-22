@@ -1,0 +1,29 @@
+{
+  "doc_id": "6efc9d9bdabb",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1rg76K8eZWprrpdDNzy99nCGlBi4ze0i_",
+  "target_url": "https://drive.google.com/file/d/1rg76K8eZWprrpdDNzy99nCGlBi4ze0i_/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-thi-toeic-noi-bo-dot-thang-1-nam-2024",
+  "source_title": "Thông báo thi TOEIC nội bộ đợt tháng 1 năm 2024 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-thi-toeic-noi-bo-dot-thang-1-nam-2024",
+      "source_title": "Thông báo thi TOEIC nội bộ đợt tháng 1 năm 2024 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "hoc-vu",
+  "year": "2024",
+  "discovered_at": "2026-12-09T21:51:18+07:00",
+  "docx_path": "docs/hoc-vu/2024/6efc9d9bdabb__thong-bao-thi-toeic-noi-bo-dot-thang-1-nam-2024-thang-long-unive.docx",
+  "meta_path": "docs/hoc-vu/2024/6efc9d9bdabb__thong-bao-thi-toeic-noi-bo-dot-thang-1-nam-2024-thang-long-unive.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1rg76K8eZWprrpdDNzy99nCGlBi4ze0i_",
+  "final_url": "https://drive.usercontent.google.com/download?id=1rg76K8eZWprrpdDNzy99nCGlBi4ze0i_&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T08:44:53+07:00",
+  "status": "ok",
+  "extraction_method": "pdf2docx",
+  "error": ""
+}

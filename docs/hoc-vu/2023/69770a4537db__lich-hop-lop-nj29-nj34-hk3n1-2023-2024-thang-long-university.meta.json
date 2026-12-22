@@ -1,0 +1,29 @@
+{
+  "doc_id": "69770a4537db",
+  "drive_kind": "drive_file",
+  "drive_file_id": "18EXQZYialC0DxSbzZraqAyHyvaYKR-Ln",
+  "target_url": "https://drive.google.com/file/d/18EXQZYialC0DxSbzZraqAyHyvaYKR-Ln/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/lich-hop-lop-nj29-nj34-hk3n1-2023-2024",
+  "source_title": "Lịch họp lớp NJ29 - NJ34 Hk3N1 2023-2024 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/lich-hop-lop-nj29-nj34-hk3n1-2023-2024",
+      "source_title": "Lịch họp lớp NJ29 - NJ34 Hk3N1 2023-2024 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "hoc-vu",
+  "year": "2023",
+  "discovered_at": "2026-12-09T21:51:18+07:00",
+  "docx_path": "docs/hoc-vu/2023/69770a4537db__lich-hop-lop-nj29-nj34-hk3n1-2023-2024-thang-long-university.docx",
+  "meta_path": "docs/hoc-vu/2023/69770a4537db__lich-hop-lop-nj29-nj34-hk3n1-2023-2024-thang-long-university.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=18EXQZYialC0DxSbzZraqAyHyvaYKR-Ln",
+  "final_url": "https://drive.usercontent.google.com/download?id=18EXQZYialC0DxSbzZraqAyHyvaYKR-Ln&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T08:43:40+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pdf2docx_low_text_length",
+  "error": ""
+}

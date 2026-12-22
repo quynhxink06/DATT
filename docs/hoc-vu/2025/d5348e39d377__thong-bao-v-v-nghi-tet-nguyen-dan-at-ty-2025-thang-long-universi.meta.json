@@ -1,0 +1,29 @@
+{
+  "doc_id": "d5348e39d377",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1Hwdtm2fuNsHgc1YmiieFiHaZoK26wLnN",
+  "target_url": "https://drive.google.com/file/d/1Hwdtm2fuNsHgc1YmiieFiHaZoK26wLnN/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-v-v-nghi-tet-nguyen-dan-at-ty-2025",
+  "source_title": "THÔNG BÁO V/v nghỉ Tết nguyên đán Ất Tỵ 2025 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-v-v-nghi-tet-nguyen-dan-at-ty-2025",
+      "source_title": "THÔNG BÁO V/v nghỉ Tết nguyên đán Ất Tỵ 2025 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "hoc-vu",
+  "year": "2025",
+  "discovered_at": "2026-12-09T20:54:45+07:00",
+  "docx_path": "docs/hoc-vu/2025/d5348e39d377__thong-bao-v-v-nghi-tet-nguyen-dan-at-ty-2025-thang-long-universi.docx",
+  "meta_path": "docs/hoc-vu/2025/d5348e39d377__thong-bao-v-v-nghi-tet-nguyen-dan-at-ty-2025-thang-long-universi.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1Hwdtm2fuNsHgc1YmiieFiHaZoK26wLnN",
+  "final_url": "https://drive.usercontent.google.com/download?id=1Hwdtm2fuNsHgc1YmiieFiHaZoK26wLnN&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T07:00:11+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pdf2docx_low_text_length",
+  "error": ""
+}

@@ -1,0 +1,29 @@
+{
+  "doc_id": "a948938ec366",
+  "drive_kind": "drive_file",
+  "drive_file_id": "13qe1O1xfA7UJqA6t0tArYORyVy7vJK3a",
+  "target_url": "https://drive.google.com/file/d/13qe1O1xfA7UJqA6t0tArYORyVy7vJK3a/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-hop-cvht-nj34-hk1-nhom-1-nam-hoc-2023-2024",
+  "source_title": "Thông báo họp CVHT NJ34 (HK1 nhóm 1 năm học 2023-2024) - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-hop-cvht-nj34-hk1-nhom-1-nam-hoc-2023-2024",
+      "source_title": "Thông báo họp CVHT NJ34 (HK1 nhóm 1 năm học 2023-2024) - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "hoc-vu",
+  "year": "2023",
+  "discovered_at": "2026-12-09T22:15:43+07:00",
+  "docx_path": "docs/hoc-vu/2023/a948938ec366__thong-bao-hop-cvht-nj34-hk1-nhom-1-nam-hoc-2023-2024-thang-long.docx",
+  "meta_path": "docs/hoc-vu/2023/a948938ec366__thong-bao-hop-cvht-nj34-hk1-nhom-1-nam-hoc-2023-2024-thang-long.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=13qe1O1xfA7UJqA6t0tArYORyVy7vJK3a",
+  "final_url": "https://drive.usercontent.google.com/download?id=13qe1O1xfA7UJqA6t0tArYORyVy7vJK3a&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T09:10:22+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pdf2docx_low_text_length",
+  "error": ""
+}

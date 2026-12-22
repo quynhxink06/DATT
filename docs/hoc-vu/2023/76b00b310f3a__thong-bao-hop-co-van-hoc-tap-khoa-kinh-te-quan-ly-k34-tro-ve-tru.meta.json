@@ -1,0 +1,29 @@
+{
+  "doc_id": "76b00b310f3a",
+  "drive_kind": "gsheet",
+  "drive_file_id": "1q6bG6bAhIIg7lYqyOTtrfY7xQM_Af2mg",
+  "target_url": "https://docs.google.com/spreadsheets/d/1q6bG6bAhIIg7lYqyOTtrfY7xQM_Af2mg/edit?usp=share_link&ouid=112771084637634554364&rtpof=true&sd=true",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-hop-co-van-hoc-tap-khoa-kinh-te-quan-ly-k34-tro-ve-truoc-hoc-ky-3-nhom-1-nam-hoc-2023-2024",
+  "source_title": "THÔNG BÁO HỌP CỐ VẤN HỌC TẬP KHOA KINH TẾ QUẢN LÝ K34 TRỞ VỀ TRƯỚC HỌC KỲ 3 NHÓM 1 NĂM HỌC 2023-2024 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-hop-co-van-hoc-tap-khoa-kinh-te-quan-ly-k34-tro-ve-truoc-hoc-ky-3-nhom-1-nam-hoc-2023-2024",
+      "source_title": "THÔNG BÁO HỌP CỐ VẤN HỌC TẬP KHOA KINH TẾ QUẢN LÝ K34 TRỞ VỀ TRƯỚC HỌC KỲ 3 NHÓM 1 NĂM HỌC 2023-2024 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "hoc-vu",
+  "year": "2023",
+  "discovered_at": "2026-12-09T21:53:07+07:00",
+  "docx_path": "docs/hoc-vu/2023/76b00b310f3a__thong-bao-hop-co-van-hoc-tap-khoa-kinh-te-quan-ly-k34-tro-ve-tru.docx",
+  "meta_path": "docs/hoc-vu/2023/76b00b310f3a__thong-bao-hop-co-van-hoc-tap-khoa-kinh-te-quan-ly-k34-tro-ve-tru.meta.json",
+  "download_url": "https://docs.google.com/spreadsheets/d/1q6bG6bAhIIg7lYqyOTtrfY7xQM_Af2mg/export?format=xlsx",
+  "final_url": "https://doc-04-9c-sheets.googleusercontent.com/export/3ropqptqom1b57lc45egbob1oo/q6mkst1rnj6egovtav962ejlh0/1796867140000/112771084637634554364/*/1q6bG6bAhIIg7lYqyOTtrfY7xQM_Af2mg?format=xlsx",
+  "detected_type": "xlsx",
+  "converted_at": "2026-12-10T08:45:43+07:00",
+  "status": "ok",
+  "extraction_method": "openpyxl_to_docx",
+  "error": ""
+}

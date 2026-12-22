@@ -1,0 +1,29 @@
+{
+  "doc_id": "621187b192f7",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1SorPZqjxdhq8oBMI8mAXSn6ELo9zed-U",
+  "target_url": "https://drive.google.com/file/d/1SorPZqjxdhq8oBMI8mAXSn6ELo9zed-U/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-v-v-ra-soat-chuong-trinh-dao-tao-nam-hoc-2021-2022",
+  "source_title": "Thông báo v/v rà soát Chương trình đào tạo năm học 2021-2022 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-v-v-ra-soat-chuong-trinh-dao-tao-nam-hoc-2021-2022",
+      "source_title": "Thông báo v/v rà soát Chương trình đào tạo năm học 2021-2022 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "hoc-vu",
+  "year": "2021",
+  "discovered_at": "2026-12-09T23:13:31+07:00",
+  "docx_path": "docs/hoc-vu/2021/621187b192f7__thong-bao-v-v-ra-soat-chuong-trinh-dao-tao-nam-hoc-2021-2022-tha.docx",
+  "meta_path": "docs/hoc-vu/2021/621187b192f7__thong-bao-v-v-ra-soat-chuong-trinh-dao-tao-nam-hoc-2021-2022-tha.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1SorPZqjxdhq8oBMI8mAXSn6ELo9zed-U",
+  "final_url": "https://drive.usercontent.google.com/download?id=1SorPZqjxdhq8oBMI8mAXSn6ELo9zed-U&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T08:51:59+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pypdf_low_text_length",
+  "error": ""
+}

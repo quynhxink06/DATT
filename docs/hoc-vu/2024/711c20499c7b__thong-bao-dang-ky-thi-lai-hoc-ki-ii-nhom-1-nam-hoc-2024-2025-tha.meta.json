@@ -1,0 +1,29 @@
+{
+  "doc_id": "711c20499c7b",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1oljZ_aKJMG7OQXpDXpPzZmj2Iq2tO2N0",
+  "target_url": "https://drive.google.com/file/d/1oljZ_aKJMG7OQXpDXpPzZmj2Iq2tO2N0/preview",
+  "target_title": "Legacy embedded document",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-dang-ky-thi-lai-hoc-ki-ii-nhom-1-nam-hoc-2024-2025",
+  "source_title": "THÔNG BÁO Đăng ký thi lại học kì II, nhóm 1, năm học 2024 - 2025 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-dang-ky-thi-lai-hoc-ki-ii-nhom-1-nam-hoc-2024-2025",
+      "source_title": "THÔNG BÁO Đăng ký thi lại học kì II, nhóm 1, năm học 2024 - 2025 - Thang Long University"
+    }
+  ],
+  "link_type": "document",
+  "topic": "học vụ",
+  "topic_slug": "hoc-vu",
+  "year": "2024",
+  "discovered_at": "2026-12-09T21:02:57+07:00",
+  "docx_path": "docs/hoc-vu/2024/711c20499c7b__thong-bao-dang-ky-thi-lai-hoc-ki-ii-nhom-1-nam-hoc-2024-2025-tha.docx",
+  "meta_path": "docs/hoc-vu/2024/711c20499c7b__thong-bao-dang-ky-thi-lai-hoc-ki-ii-nhom-1-nam-hoc-2024-2025-tha.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1oljZ_aKJMG7OQXpDXpPzZmj2Iq2tO2N0",
+  "final_url": "https://drive.usercontent.google.com/download?id=1oljZ_aKJMG7OQXpDXpPzZmj2Iq2tO2N0&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T07:05:51+07:00",
+  "status": "ok",
+  "extraction_method": "pdf2docx",
+  "error": ""
+}

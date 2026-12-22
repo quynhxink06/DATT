@@ -1,0 +1,29 @@
+{
+  "doc_id": "687a10b2c899",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1oqaE23LsuwNB-RQYJiAsioonOXTDIRFY",
+  "target_url": "https://drive.google.com/file/d/1oqaE23LsuwNB-RQYJiAsioonOXTDIRFY/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-danh-sach-sinh-vien-khoa-37-bi-canh-bao-hoc-tap-hoc-ky-3-nam-hoc-2024-2025",
+  "source_title": "THÔNG BÁO Danh sách sinh viên khoá 37 bị cảnh báo học tập học kỳ 3 năm học 2024 - 2025",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-danh-sach-sinh-vien-khoa-37-bi-canh-bao-hoc-tap-hoc-ky-3-nam-hoc-2024-2025",
+      "source_title": "THÔNG BÁO Danh sách sinh viên khoá 37 bị cảnh báo học tập học kỳ 3 năm học 2024 - 2025"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "hoc-vu",
+  "year": "2024",
+  "discovered_at": "2026-12-09T00:31:00+07:00",
+  "docx_path": "docs/hoc-vu/2024/687a10b2c899__thong-bao-danh-sach-sinh-vien-khoa-37-bi-canh-bao-hoc-tap-hoc-ky.docx",
+  "meta_path": "docs/hoc-vu/2024/687a10b2c899__thong-bao-danh-sach-sinh-vien-khoa-37-bi-canh-bao-hoc-tap-hoc-ky.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1oqaE23LsuwNB-RQYJiAsioonOXTDIRFY",
+  "final_url": "https://drive.usercontent.google.com/download?id=1oqaE23LsuwNB-RQYJiAsioonOXTDIRFY&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-09T22:46:53+07:00",
+  "status": "ok",
+  "extraction_method": "pdf2docx",
+  "error": ""
+}

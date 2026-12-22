@@ -1,0 +1,29 @@
+{
+  "doc_id": "440ee6882ffc",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1DpvMYrJdBlEVZO2jwuRTwx8VfcMG_YyZ",
+  "target_url": "https://drive.google.com/file/d/1DpvMYrJdBlEVZO2jwuRTwx8VfcMG_YyZ/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-dang-ky-ghi-danh-hoc-ky-ii-nam-hoc-2025-2026-danh-cho-sinh-vien-tu-khoa-31-den-khoa-37",
+  "source_title": "THÔNG BÁO Đăng ký ghi danh, học kỳ II, năm học 2025 - 2026 (Dành cho sinh viên từ khoá 31 đến khoá 37)",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-dang-ky-ghi-danh-hoc-ky-ii-nam-hoc-2025-2026-danh-cho-sinh-vien-tu-khoa-31-den-khoa-37",
+      "source_title": "THÔNG BÁO Đăng ký ghi danh, học kỳ II, năm học 2025 - 2026 (Dành cho sinh viên từ khoá 31 đến khoá 37)"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "hoc-vu",
+  "year": "2025",
+  "discovered_at": "2026-12-09T00:29:00+07:00",
+  "docx_path": "docs/hoc-vu/2025/440ee6882ffc__thong-bao-dang-ky-ghi-danh-hoc-ky-ii-nam-hoc-2025-2026-danh-cho.docx",
+  "meta_path": "docs/hoc-vu/2025/440ee6882ffc__thong-bao-dang-ky-ghi-danh-hoc-ky-ii-nam-hoc-2025-2026-danh-cho.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1DpvMYrJdBlEVZO2jwuRTwx8VfcMG_YyZ",
+  "final_url": "https://drive.usercontent.google.com/download?id=1DpvMYrJdBlEVZO2jwuRTwx8VfcMG_YyZ&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-09T22:39:08+07:00",
+  "status": "ok",
+  "extraction_method": "pdf2docx",
+  "error": ""
+}
