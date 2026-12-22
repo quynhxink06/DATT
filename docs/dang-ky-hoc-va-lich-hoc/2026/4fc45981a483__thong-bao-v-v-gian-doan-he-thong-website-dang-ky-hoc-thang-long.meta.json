@@ -1,0 +1,29 @@
+{
+  "doc_id": "4fc45981a483",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1LAf260qlvruhJCT3zGDXB-9iQ_n_a81O",
+  "target_url": "https://drive.google.com/file/d/1LAf260qlvruhJCT3zGDXB-9iQ_n_a81O/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-v-v-gian-doan-he-thong-website-dang-ky-hoc",
+  "source_title": "THÔNG BÁO V/v gián đoạn Hệ thống Website Đăng ký học - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-v-v-gian-doan-he-thong-website-dang-ky-hoc",
+      "source_title": "THÔNG BÁO V/v gián đoạn Hệ thống Website Đăng ký học - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "dang-ky-hoc-va-lich-hoc",
+  "year": "2026",
+  "discovered_at": "2026-12-09T21:28:52+07:00",
+  "docx_path": "docs/dang-ky-hoc-va-lich-hoc/2026/4fc45981a483__thong-bao-v-v-gian-doan-he-thong-website-dang-ky-hoc-thang-long.docx",
+  "meta_path": "docs/dang-ky-hoc-va-lich-hoc/2026/4fc45981a483__thong-bao-v-v-gian-doan-he-thong-website-dang-ky-hoc-thang-long.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1LAf260qlvruhJCT3zGDXB-9iQ_n_a81O",
+  "final_url": "https://drive.usercontent.google.com/download?id=1LAf260qlvruhJCT3zGDXB-9iQ_n_a81O&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T08:30:02+07:00",
+  "status": "ok",
+  "extraction_method": "pdf2docx",
+  "error": ""
+}

@@ -1,0 +1,29 @@
+{
+  "doc_id": "6231e36dae1e",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1z7b0khOR3J0nPCOk_PW075MBZvKadVFx",
+  "target_url": "https://drive.google.com/file/d/1z7b0khOR3J0nPCOk_PW075MBZvKadVFx/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-v-v-le-phi-cac-hoc-phan-duoc-quy-doi-chung-chi-ngoai-ngu-quoc-te-va-ket-qua-thi-danh-gia-phan-loai-trinh-do-dau-vao-tieng-anh-chuong-trinh-dai-hoc-chinh-quy-khoa-38-nam-hoc-2025-2026",
+  "source_title": "QUYẾT ĐỊNH V/v Lệ phí các học phần được quy đổi chứng chỉ ngoại ngữ quốc tế và kết quả thi đánh giá, phân loại trình độ đầu vào Tiếng Anh chương trình Đại học chính quy khoá 38, năm học 2025 - 2026",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-v-v-le-phi-cac-hoc-phan-duoc-quy-doi-chung-chi-ngoai-ngu-quoc-te-va-ket-qua-thi-danh-gia-phan-loai-trinh-do-dau-vao-tieng-anh-chuong-trinh-dai-hoc-chinh-quy-khoa-38-nam-hoc-2025-2026",
+      "source_title": "QUYẾT ĐỊNH V/v Lệ phí các học phần được quy đổi chứng chỉ ngoại ngữ quốc tế và kết quả thi đánh giá, phân loại trình độ đầu vào Tiếng Anh chương trình Đại học chính quy khoá 38, năm học 2025 - 2026"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "hoc-phi",
+  "year": "2025",
+  "discovered_at": "2026-12-09T00:31:00+07:00",
+  "docx_path": "docs/hoc-phi/2025/6231e36dae1e__quyet-dinh-v-v-le-phi-cac-hoc-phan-duoc-quy-doi-chung-chi-ngoai.docx",
+  "meta_path": "docs/hoc-phi/2025/6231e36dae1e__quyet-dinh-v-v-le-phi-cac-hoc-phan-duoc-quy-doi-chung-chi-ngoai.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1z7b0khOR3J0nPCOk_PW075MBZvKadVFx",
+  "final_url": "https://drive.usercontent.google.com/download?id=1z7b0khOR3J0nPCOk_PW075MBZvKadVFx&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-09T22:49:23+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pdf2docx_low_text_length",
+  "error": ""
+}

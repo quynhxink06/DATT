@@ -1,0 +1,29 @@
+{
+  "doc_id": "43d70eebff27",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1ANRg6gQj2DT7qYZXfr7dpXB9RmifD5_y",
+  "target_url": "https://drive.google.com/file/d/1ANRg6gQj2DT7qYZXfr7dpXB9RmifD5_y/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-v-v-thu-hoc-phi-hoc-ky-phu-nam-hoc-2025-2026-doi-voi-sinh-vien-he-lien-thong-khoa-7",
+  "source_title": "THÔNG BÁO V/v thu học phí học kỳ phụ năm học 2025 - 2026 đối với sinh viên hệ liên thông khoá 7 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-v-v-thu-hoc-phi-hoc-ky-phu-nam-hoc-2025-2026-doi-voi-sinh-vien-he-lien-thong-khoa-7",
+      "source_title": "THÔNG BÁO V/v thu học phí học kỳ phụ năm học 2025 - 2026 đối với sinh viên hệ liên thông khoá 7 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học phí",
+  "topic_slug": "hoc-phi",
+  "year": "2025",
+  "discovered_at": "2026-12-08T23:46:00+07:00",
+  "docx_path": "docs/hoc-phi/2025/43d70eebff27__thong-bao-v-v-thu-hoc-phi-hoc-ky-phu-nam-hoc-2025-2026-doi-voi-s.docx",
+  "meta_path": "docs/hoc-phi/2025/43d70eebff27__thong-bao-v-v-thu-hoc-phi-hoc-ky-phu-nam-hoc-2025-2026-doi-voi-s.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1ANRg6gQj2DT7qYZXfr7dpXB9RmifD5_y",
+  "final_url": "https://drive.usercontent.google.com/download?id=1ANRg6gQj2DT7qYZXfr7dpXB9RmifD5_y&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-09T21:52:42+07:00",
+  "status": "ok",
+  "extraction_method": "pdf2docx",
+  "error": ""
+}

@@ -1,0 +1,29 @@
+{
+  "doc_id": "0f09f9a423ff",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1QoOQNpPiNHmPB4sbj5GxwF-bmVbIhlOm",
+  "target_url": "https://drive.google.com/file/d/1QoOQNpPiNHmPB4sbj5GxwF-bmVbIhlOm/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-v-v-doi-ten-hoc-phan-cong-dan-so",
+  "source_title": "THÔNG BÁO V/v Đổi tên học phần Công dân số - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-v-v-doi-ten-hoc-phan-cong-dan-so",
+      "source_title": "THÔNG BÁO V/v Đổi tên học phần Công dân số - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "dang-ky-hoc-va-lich-hoc",
+  "year": "2026",
+  "discovered_at": "2026-12-09T21:15:42+07:00",
+  "docx_path": "docs/dang-ky-hoc-va-lich-hoc/2026/0f09f9a423ff__thong-bao-v-v-doi-ten-hoc-phan-cong-dan-so-thang-long-university.docx",
+  "meta_path": "docs/dang-ky-hoc-va-lich-hoc/2026/0f09f9a423ff__thong-bao-v-v-doi-ten-hoc-phan-cong-dan-so-thang-long-university.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1QoOQNpPiNHmPB4sbj5GxwF-bmVbIhlOm",
+  "final_url": "https://drive.usercontent.google.com/download?id=1QoOQNpPiNHmPB4sbj5GxwF-bmVbIhlOm&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T08:14:40+07:00",
+  "status": "ok",
+  "extraction_method": "pdf2docx",
+  "error": ""
+}

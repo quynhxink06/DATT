@@ -1,0 +1,29 @@
+{
+  "doc_id": "408dc7ded9b3",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1Lq682g-IvfwtsEWQu-EyikkLWluZk-5D",
+  "target_url": "https://drive.google.com/file/d/1Lq682g-IvfwtsEWQu-EyikkLWluZk-5D/preview",
+  "target_title": "Legacy embedded document",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-v-v-tang-hoc-bong-cho-sinh-vien-nhan-ngay-thanh-lap-truong-15-12-thong-bao-v-v-phat-hoc-bong",
+  "source_title": "Quyết định v/v Tặng học bổng cho sinh viên nhân ngày thành lập trường 15/12 & Thông báo v/v phát Học bổng - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-v-v-tang-hoc-bong-cho-sinh-vien-nhan-ngay-thanh-lap-truong-15-12-thong-bao-v-v-phat-hoc-bong",
+      "source_title": "Quyết định v/v Tặng học bổng cho sinh viên nhân ngày thành lập trường 15/12 & Thông báo v/v phát Học bổng - Thang Long University"
+    }
+  ],
+  "link_type": "document",
+  "topic": "học bổng",
+  "topic_slug": "hoc-bong",
+  "year": "2026",
+  "discovered_at": "2026-12-09T22:36:50+07:00",
+  "docx_path": "docs/hoc-bong/2026/408dc7ded9b3__quyet-dinh-v-v-tang-hoc-bong-cho-sinh-vien-nhan-ngay-thanh-lap-t.docx",
+  "meta_path": "docs/hoc-bong/2026/408dc7ded9b3__quyet-dinh-v-v-tang-hoc-bong-cho-sinh-vien-nhan-ngay-thanh-lap-t.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1Lq682g-IvfwtsEWQu-EyikkLWluZk-5D",
+  "final_url": "https://drive.usercontent.google.com/download?id=1Lq682g-IvfwtsEWQu-EyikkLWluZk-5D&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T09:37:27+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pdf2docx_low_text_length",
+  "error": ""
+}

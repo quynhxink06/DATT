@@ -1,0 +1,29 @@
+{
+  "doc_id": "48e88cd89041",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1M9gGoxrbGGOQJBleGSZjX6GPrNr8dvC6",
+  "target_url": "https://drive.google.com/file/d/1M9gGoxrbGGOQJBleGSZjX6GPrNr8dvC6/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-v-v-dieu-chinh-le-phi-quy-doi-diem-thi-tuyen-sinh-dau-vao-va-chung-chi-quoc-te-cac-mon-ngoai-ngu",
+  "source_title": "Quyết định v/v điều chỉnh lệ phí quy đổi điểm thi tuyển sinh đầu vào và chứng chỉ Quốc tế các môn Ngoại ngữ - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-v-v-dieu-chinh-le-phi-quy-doi-diem-thi-tuyen-sinh-dau-vao-va-chung-chi-quoc-te-cac-mon-ngoai-ngu",
+      "source_title": "Quyết định v/v điều chỉnh lệ phí quy đổi điểm thi tuyển sinh đầu vào và chứng chỉ Quốc tế các môn Ngoại ngữ - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học phí",
+  "topic_slug": "hoc-phi",
+  "year": "2026",
+  "discovered_at": "2026-12-09T22:46:41+07:00",
+  "docx_path": "docs/hoc-phi/2026/48e88cd89041__quyet-dinh-v-v-dieu-chinh-le-phi-quy-doi-diem-thi-tuyen-sinh-dau.docx",
+  "meta_path": "docs/hoc-phi/2026/48e88cd89041__quyet-dinh-v-v-dieu-chinh-le-phi-quy-doi-diem-thi-tuyen-sinh-dau.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1M9gGoxrbGGOQJBleGSZjX6GPrNr8dvC6",
+  "final_url": "https://drive.usercontent.google.com/download?id=1M9gGoxrbGGOQJBleGSZjX6GPrNr8dvC6&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T07:06:40+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pdf2docx_low_text_length",
+  "error": ""
+}

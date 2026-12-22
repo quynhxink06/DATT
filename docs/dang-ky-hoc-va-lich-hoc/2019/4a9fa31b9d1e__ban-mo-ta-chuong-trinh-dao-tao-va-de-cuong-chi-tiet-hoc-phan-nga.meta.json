@@ -1,0 +1,29 @@
+{
+  "doc_id": "4a9fa31b9d1e",
+  "drive_kind": "drive_file",
+  "drive_file_id": "10M_JNntbMQkTyFpuBaivF3uIiWkzbSZk",
+  "target_url": "https://drive.google.com/file/d/10M_JNntbMQkTyFpuBaivF3uIiWkzbSZk/preview",
+  "target_title": "Legacy embedded document",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/ban-mo-ta-chuong-trinh-dao-tao-va-de-cuong-chi-tiet-hoc-phan-nganh-viet-nam-hoc-nam-2019",
+  "source_title": "Bản mô tả Chương trình đào tạo và Đề cương chi tiết học phần ngành Việt Nam học năm 2019 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/ban-mo-ta-chuong-trinh-dao-tao-va-de-cuong-chi-tiet-hoc-phan-nganh-viet-nam-hoc-nam-2019",
+      "source_title": "Bản mô tả Chương trình đào tạo và Đề cương chi tiết học phần ngành Việt Nam học năm 2019 - Thang Long University"
+    }
+  ],
+  "link_type": "document",
+  "topic": "học vụ",
+  "topic_slug": "dang-ky-hoc-va-lich-hoc",
+  "year": "2019",
+  "discovered_at": "2026-12-10T00:17:54+07:00",
+  "docx_path": "docs/dang-ky-hoc-va-lich-hoc/2019/4a9fa31b9d1e__ban-mo-ta-chuong-trinh-dao-tao-va-de-cuong-chi-tiet-hoc-phan-nga.docx",
+  "meta_path": "docs/dang-ky-hoc-va-lich-hoc/2019/4a9fa31b9d1e__ban-mo-ta-chuong-trinh-dao-tao-va-de-cuong-chi-tiet-hoc-phan-nga.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=10M_JNntbMQkTyFpuBaivF3uIiWkzbSZk",
+  "final_url": "https://drive.usercontent.google.com/download?id=10M_JNntbMQkTyFpuBaivF3uIiWkzbSZk&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T10:34:18+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pdf2docx_low_text_length",
+  "error": ""
+}

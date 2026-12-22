@@ -1,0 +1,29 @@
+{
+  "doc_id": "02c514dbaf7a",
+  "drive_kind": "gsheet",
+  "drive_file_id": "1QWcSPMc8XZgoOajaPgBFIgsZ-EAMlce-",
+  "target_url": "https://docs.google.com/spreadsheets/d/1QWcSPMc8XZgoOajaPgBFIgsZ-EAMlce-/edit?usp=share_link&ouid=112771084637634554364&rtpof=true&sd=true",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-lich-thi-hoc-ki-i-nam-hoc-2023-2024-hoc-ki-phu",
+  "source_title": "THÔNG BÁO Lịch thi học kì I năm học 2023 - 2024 (Học kì phụ) - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-lich-thi-hoc-ki-i-nam-hoc-2023-2024-hoc-ki-phu",
+      "source_title": "THÔNG BÁO Lịch thi học kì I năm học 2023 - 2024 (Học kì phụ) - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "thi-va-danh-gia",
+  "year": "2023",
+  "discovered_at": "2026-12-09T21:55:01+07:00",
+  "docx_path": "docs/thi-va-danh-gia/2023/02c514dbaf7a__thong-bao-lich-thi-hoc-ki-i-nam-hoc-2023-2024-hoc-ki-phu-thang-l.docx",
+  "meta_path": "docs/thi-va-danh-gia/2023/02c514dbaf7a__thong-bao-lich-thi-hoc-ki-i-nam-hoc-2023-2024-hoc-ki-phu-thang-l.meta.json",
+  "download_url": "https://docs.google.com/spreadsheets/d/1QWcSPMc8XZgoOajaPgBFIgsZ-EAMlce-/export?format=xlsx",
+  "final_url": "https://doc-08-9c-sheets.googleusercontent.com/export/3ropqptqom1b57lc45egbob1oo/jd0ei6sje10i0orgq29906ivao/1796867245000/112771084637634554364/*/1QWcSPMc8XZgoOajaPgBFIgsZ-EAMlce-?format=xlsx",
+  "detected_type": "xlsx",
+  "converted_at": "2026-12-10T08:47:27+07:00",
+  "status": "ok",
+  "extraction_method": "openpyxl_compact_text",
+  "error": ""
+}

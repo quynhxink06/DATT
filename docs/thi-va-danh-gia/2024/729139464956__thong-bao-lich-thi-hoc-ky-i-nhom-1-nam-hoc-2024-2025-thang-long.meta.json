@@ -1,0 +1,29 @@
+{
+  "doc_id": "729139464956",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1E1P14OKZ87gECIOXigIWKDBHDxlv176y",
+  "target_url": "https://drive.google.com/file/d/1E1P14OKZ87gECIOXigIWKDBHDxlv176y/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-lich-thi-hoc-ky-i-nhom-1-nam-hoc-2024-2025",
+  "source_title": "THÔNG BÁO Lịch thi học kỳ I, nhóm 1, năm học 2024 - 2025 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-lich-thi-hoc-ky-i-nhom-1-nam-hoc-2024-2025",
+      "source_title": "THÔNG BÁO Lịch thi học kỳ I, nhóm 1, năm học 2024 - 2025 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "thi-va-danh-gia",
+  "year": "2024",
+  "discovered_at": "2026-12-09T21:11:41+07:00",
+  "docx_path": "docs/thi-va-danh-gia/2024/729139464956__thong-bao-lich-thi-hoc-ky-i-nhom-1-nam-hoc-2024-2025-thang-long.docx",
+  "meta_path": "docs/thi-va-danh-gia/2024/729139464956__thong-bao-lich-thi-hoc-ky-i-nhom-1-nam-hoc-2024-2025-thang-long.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1E1P14OKZ87gECIOXigIWKDBHDxlv176y",
+  "final_url": "https://drive.usercontent.google.com/download?id=1E1P14OKZ87gECIOXigIWKDBHDxlv176y&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T08:08:51+07:00",
+  "status": "ok",
+  "extraction_method": "pdf2docx",
+  "error": ""
+}

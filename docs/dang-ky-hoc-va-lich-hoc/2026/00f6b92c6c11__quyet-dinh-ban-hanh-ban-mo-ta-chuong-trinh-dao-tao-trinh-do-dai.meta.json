@@ -1,0 +1,33 @@
+{
+  "doc_id": "00f6b92c6c11",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1eGXv9JpDtHTfZx1H0dl-NFGuIRqz9Qqc",
+  "target_url": "https://drive.google.com/file/d/1eGXv9JpDtHTfZx1H0dl-NFGuIRqz9Qqc/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-ban-hanh-ban-mo-ta-chuong-trinh-dao-tao-trinh-do-dai-hoc-he-chinh-quy-theo-he-thong-tin-chi-nganh-khoa-hoc-may-tinh-35",
+  "source_title": "QUYẾT ĐỊNH Ban hành Bản mô tả chương trình đào tạo trình độ đại học hệ chính quy theo hệ thống tín chỉ (ngành Khoa học máy tính) - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-ban-hanh-ban-mo-ta-chuong-trinh-dao-tao-trinh-do-dai-hoc-he-chinh-quy-theo-he-thong-tin-chi-nganh-khoa-hoc-may-tinh-35",
+      "source_title": "QUYẾT ĐỊNH Ban hành Bản mô tả chương trình đào tạo trình độ đại học hệ chính quy theo hệ thống tín chỉ (ngành Khoa học máy tính) - Thang Long University"
+    },
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-ban-hanh-ban-mo-ta-chuong-trinh-dao-tao-trinh-do-dai-hoc-he-chinh-quy-theo-he-thong-tin-chi-nganh-khoa-hoc-may-tinh",
+      "source_title": "QUYẾT ĐỊNH Ban hành Bản mô tả chương trình đào tạo trình độ đại học hệ chính quy theo hệ thống tín chỉ (ngành Khoa học máy tính) - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "quy chế",
+  "topic_slug": "dang-ky-hoc-va-lich-hoc",
+  "year": "2026",
+  "discovered_at": "2026-12-10T00:19:27+07:00",
+  "docx_path": "docs/dang-ky-hoc-va-lich-hoc/2026/00f6b92c6c11__quyet-dinh-ban-hanh-ban-mo-ta-chuong-trinh-dao-tao-trinh-do-dai.docx",
+  "meta_path": "docs/dang-ky-hoc-va-lich-hoc/2026/00f6b92c6c11__quyet-dinh-ban-hanh-ban-mo-ta-chuong-trinh-dao-tao-trinh-do-dai.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1eGXv9JpDtHTfZx1H0dl-NFGuIRqz9Qqc",
+  "final_url": "https://drive.usercontent.google.com/download?id=1eGXv9JpDtHTfZx1H0dl-NFGuIRqz9Qqc&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T10:44:54+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pdf2docx_low_text_length",
+  "error": ""
+}

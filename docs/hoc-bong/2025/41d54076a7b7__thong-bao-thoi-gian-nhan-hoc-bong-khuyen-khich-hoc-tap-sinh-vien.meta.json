@@ -1,0 +1,29 @@
+{
+  "doc_id": "41d54076a7b7",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1VQt15S9dg-rntfqR89yLrkWNXjKttKss",
+  "target_url": "https://drive.google.com/file/d/1VQt15S9dg-rntfqR89yLrkWNXjKttKss/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-thoi-gian-nhan-hoc-bong-khuyen-khich-hoc-tap-sinh-vien-he-chinh-quy-tot-nghiep-dot-02-nam-hoc-2025-2026",
+  "source_title": "THÔNG BÁO Thời gian nhận học bổng khuyến khích học tập sinh viên hệ chính quy tốt nghiệp đợt 02 năm học 2025 - 2026 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-thoi-gian-nhan-hoc-bong-khuyen-khich-hoc-tap-sinh-vien-he-chinh-quy-tot-nghiep-dot-02-nam-hoc-2025-2026",
+      "source_title": "THÔNG BÁO Thời gian nhận học bổng khuyến khích học tập sinh viên hệ chính quy tốt nghiệp đợt 02 năm học 2025 - 2026 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học bổng",
+  "topic_slug": "hoc-bong",
+  "year": "2025",
+  "discovered_at": "2026-12-08T23:43:00+07:00",
+  "docx_path": "docs/hoc-bong/2025/41d54076a7b7__thong-bao-thoi-gian-nhan-hoc-bong-khuyen-khich-hoc-tap-sinh-vien.docx",
+  "meta_path": "docs/hoc-bong/2025/41d54076a7b7__thong-bao-thoi-gian-nhan-hoc-bong-khuyen-khich-hoc-tap-sinh-vien.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1VQt15S9dg-rntfqR89yLrkWNXjKttKss",
+  "final_url": "https://drive.usercontent.google.com/download?id=1VQt15S9dg-rntfqR89yLrkWNXjKttKss&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-09T21:33:37+07:00",
+  "status": "ok",
+  "extraction_method": "pdf2docx",
+  "error": ""
+}

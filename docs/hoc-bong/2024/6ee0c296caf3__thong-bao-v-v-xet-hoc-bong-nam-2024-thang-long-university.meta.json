@@ -1,0 +1,29 @@
+{
+  "doc_id": "6ee0c296caf3",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1dfWqny6KmaECQC978w6zW603zZEwnscm",
+  "target_url": "https://drive.google.com/file/d/1dfWqny6KmaECQC978w6zW603zZEwnscm/preview",
+  "target_title": "Legacy embedded document",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-v-v-xet-hoc-bong-nam-2024",
+  "source_title": "THÔNG BÁO V/v xét học bổng năm 2024 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-v-v-xet-hoc-bong-nam-2024",
+      "source_title": "THÔNG BÁO V/v xét học bổng năm 2024 - Thang Long University"
+    }
+  ],
+  "link_type": "document",
+  "topic": "học bổng",
+  "topic_slug": "hoc-bong",
+  "year": "2024",
+  "discovered_at": "2026-12-09T21:02:57+07:00",
+  "docx_path": "docs/hoc-bong/2024/6ee0c296caf3__thong-bao-v-v-xet-hoc-bong-nam-2024-thang-long-university.docx",
+  "meta_path": "docs/hoc-bong/2024/6ee0c296caf3__thong-bao-v-v-xet-hoc-bong-nam-2024-thang-long-university.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1dfWqny6KmaECQC978w6zW603zZEwnscm",
+  "final_url": "https://drive.usercontent.google.com/download?id=1dfWqny6KmaECQC978w6zW603zZEwnscm&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T07:05:22+07:00",
+  "status": "ok",
+  "extraction_method": "pdf2docx",
+  "error": ""
+}

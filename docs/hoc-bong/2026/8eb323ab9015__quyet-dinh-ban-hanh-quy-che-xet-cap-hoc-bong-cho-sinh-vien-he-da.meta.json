@@ -1,0 +1,29 @@
+{
+  "doc_id": "8eb323ab9015",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1UrppGXqfqIqUGUNX06BdBQy_8owu1yMd",
+  "target_url": "https://drive.google.com/file/d/1UrppGXqfqIqUGUNX06BdBQy_8owu1yMd/view?usp=drive_link",
+  "target_title": "QUYẾT ĐỊNH Ban hành Quy chế xét, cấp học bổng cho sinh viên hệ đại học chính quy Trường Đại học Thăng Long",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-vv-xet-hoc-bong-cho-sinh-vien-nhan-ngay-thanh-lap-truong-1512-nam-2026",
+  "source_title": "THÔNG BÁO V/v xét học bổng cho sinh viên nhân ngày thành lập Trường 15/12 năm 2026 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-vv-xet-hoc-bong-cho-sinh-vien-nhan-ngay-thanh-lap-truong-1512-nam-2026",
+      "source_title": "THÔNG BÁO V/v xét học bổng cho sinh viên nhân ngày thành lập Trường 15/12 năm 2026 - Thang Long University"
+    }
+  ],
+  "link_type": "document",
+  "topic": "học bổng",
+  "topic_slug": "hoc-bong",
+  "year": "2026",
+  "discovered_at": "2026-12-08T23:40:00+07:00",
+  "docx_path": "docs/hoc-bong/2026/8eb323ab9015__quyet-dinh-ban-hanh-quy-che-xet-cap-hoc-bong-cho-sinh-vien-he-da.docx",
+  "meta_path": "docs/hoc-bong/2026/8eb323ab9015__quyet-dinh-ban-hanh-quy-che-xet-cap-hoc-bong-cho-sinh-vien-he-da.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1UrppGXqfqIqUGUNX06BdBQy_8owu1yMd",
+  "final_url": "https://drive.usercontent.google.com/download?id=1UrppGXqfqIqUGUNX06BdBQy_8owu1yMd&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-09T21:31:50+07:00",
+  "status": "ok",
+  "extraction_method": "pdf2docx",
+  "error": ""
+}

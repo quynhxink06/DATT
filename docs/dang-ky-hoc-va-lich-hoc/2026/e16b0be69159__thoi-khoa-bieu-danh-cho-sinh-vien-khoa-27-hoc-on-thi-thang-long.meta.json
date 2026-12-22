@@ -1,0 +1,29 @@
+{
+  "doc_id": "e16b0be69159",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1GM-LuYf1GBDz-tn9kz-5CBCSsaXaE-RV",
+  "target_url": "https://drive.google.com/file/d/1GM-LuYf1GBDz-tn9kz-5CBCSsaXaE-RV/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thoi-khoa-bieu-danh-cho-sinh-vien-khoa-27-hoc-on-thi",
+  "source_title": "Thời khóa biểu dành cho sinh viên Khóa ≤27 học ôn thi - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thoi-khoa-bieu-danh-cho-sinh-vien-khoa-27-hoc-on-thi",
+      "source_title": "Thời khóa biểu dành cho sinh viên Khóa ≤27 học ôn thi - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "dang-ky-hoc-va-lich-hoc",
+  "year": "2026",
+  "discovered_at": "2026-12-10T00:11:05+07:00",
+  "docx_path": "docs/dang-ky-hoc-va-lich-hoc/2026/e16b0be69159__thoi-khoa-bieu-danh-cho-sinh-vien-khoa-27-hoc-on-thi-thang-long.docx",
+  "meta_path": "docs/dang-ky-hoc-va-lich-hoc/2026/e16b0be69159__thoi-khoa-bieu-danh-cho-sinh-vien-khoa-27-hoc-on-thi-thang-long.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1GM-LuYf1GBDz-tn9kz-5CBCSsaXaE-RV",
+  "final_url": "https://drive.usercontent.google.com/download?id=1GM-LuYf1GBDz-tn9kz-5CBCSsaXaE-RV&export=download",
+  "detected_type": "xlsx",
+  "converted_at": "2026-12-10T10:04:43+07:00",
+  "status": "ok",
+  "extraction_method": "openpyxl_compact_text",
+  "error": ""
+}

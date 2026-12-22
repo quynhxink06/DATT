@@ -1,0 +1,29 @@
+{
+  "doc_id": "a6e8f7dcbcbc",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1R0MdVpEMSV0uxgxQIPu2Qu6IiMvu9qry",
+  "target_url": "https://drive.google.com/file/d/1R0MdVpEMSV0uxgxQIPu2Qu6IiMvu9qry/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-ve-viec-thu-hoc-phi-chuong-trinh-thac-si-khoa-15-1",
+  "source_title": "THÔNG BÁO Về việc thu học phí chương trình Thạc sĩ khóa 15.1 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-ve-viec-thu-hoc-phi-chuong-trinh-thac-si-khoa-15-1",
+      "source_title": "THÔNG BÁO Về việc thu học phí chương trình Thạc sĩ khóa 15.1 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học phí",
+  "topic_slug": "hoc-phi",
+  "year": "2026",
+  "discovered_at": "2026-12-09T00:04:00+07:00",
+  "docx_path": "docs/hoc-phi/2026/a6e8f7dcbcbc__thong-bao-ve-viec-thu-hoc-phi-chuong-trinh-thac-si-khoa-15-1-tha.docx",
+  "meta_path": "docs/hoc-phi/2026/a6e8f7dcbcbc__thong-bao-ve-viec-thu-hoc-phi-chuong-trinh-thac-si-khoa-15-1-tha.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1R0MdVpEMSV0uxgxQIPu2Qu6IiMvu9qry",
+  "final_url": "https://drive.usercontent.google.com/download?id=1R0MdVpEMSV0uxgxQIPu2Qu6IiMvu9qry&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-09T21:56:10+07:00",
+  "status": "ok",
+  "extraction_method": "pdf2docx",
+  "error": ""
+}

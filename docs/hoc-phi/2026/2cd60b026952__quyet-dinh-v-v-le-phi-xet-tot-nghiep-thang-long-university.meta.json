@@ -1,0 +1,29 @@
+{
+  "doc_id": "2cd60b026952",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1RIQl3RXlJFHkP3wpizEX-Zq_N5BCAUvA",
+  "target_url": "https://drive.google.com/file/d/1RIQl3RXlJFHkP3wpizEX-Zq_N5BCAUvA/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-v-v-le-phi-xet-tot-nghiep",
+  "source_title": "QUYẾT ĐỊNH v/v Lệ phí xét tốt nghiệp - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-v-v-le-phi-xet-tot-nghiep",
+      "source_title": "QUYẾT ĐỊNH v/v Lệ phí xét tốt nghiệp - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học phí",
+  "topic_slug": "hoc-phi",
+  "year": "2026",
+  "discovered_at": "2026-12-09T22:51:33+07:00",
+  "docx_path": "docs/hoc-phi/2026/2cd60b026952__quyet-dinh-v-v-le-phi-xet-tot-nghiep-thang-long-university.docx",
+  "meta_path": "docs/hoc-phi/2026/2cd60b026952__quyet-dinh-v-v-le-phi-xet-tot-nghiep-thang-long-university.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1RIQl3RXlJFHkP3wpizEX-Zq_N5BCAUvA",
+  "final_url": "https://drive.usercontent.google.com/download?id=1RIQl3RXlJFHkP3wpizEX-Zq_N5BCAUvA&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T08:10:38+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pdf2docx_low_text_length",
+  "error": ""
+}

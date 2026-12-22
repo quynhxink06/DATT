@@ -1,0 +1,29 @@
+{
+  "doc_id": "df6f62a88e17",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1MUfEOtTtLuwj6_6qELakiOmmzVPW-iSH",
+  "target_url": "https://drive.google.com/file/d/1MUfEOtTtLuwj6_6qELakiOmmzVPW-iSH/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-v-v-quy-dinh-ve-muc-thu-hoc-phi-thuoc-lop-hoc-tang-cuong-he-dao-tao-lien-thong-nganh-dieu-duong",
+  "source_title": "QUYẾT ĐỊNH V/v Quy định về mức thu học phí thuộc lớp học tăng cường hệ đào tạo Liên thông ngành Điều dưỡng - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-v-v-quy-dinh-ve-muc-thu-hoc-phi-thuoc-lop-hoc-tang-cuong-he-dao-tao-lien-thong-nganh-dieu-duong",
+      "source_title": "QUYẾT ĐỊNH V/v Quy định về mức thu học phí thuộc lớp học tăng cường hệ đào tạo Liên thông ngành Điều dưỡng - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học phí",
+  "topic_slug": "hoc-phi",
+  "year": "2026",
+  "discovered_at": "2026-12-09T00:04:00+07:00",
+  "docx_path": "docs/hoc-phi/2026/df6f62a88e17__quyet-dinh-v-v-quy-dinh-ve-muc-thu-hoc-phi-thuoc-lop-hoc-tang-cu.docx",
+  "meta_path": "docs/hoc-phi/2026/df6f62a88e17__quyet-dinh-v-v-quy-dinh-ve-muc-thu-hoc-phi-thuoc-lop-hoc-tang-cu.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1MUfEOtTtLuwj6_6qELakiOmmzVPW-iSH",
+  "final_url": "https://drive.usercontent.google.com/download?id=1MUfEOtTtLuwj6_6qELakiOmmzVPW-iSH&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-09T21:56:53+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pdf2docx_low_text_length",
+  "error": ""
+}

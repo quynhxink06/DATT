@@ -1,0 +1,29 @@
+{
+  "doc_id": "b59c370a99e3",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1CzI4EXtXwtp4vPx9XcUBsORJnhp4ufh6",
+  "target_url": "https://drive.google.com/file/d/1CzI4EXtXwtp4vPx9XcUBsORJnhp4ufh6/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/lich-thi-tuyen-sinh-thac-si-nam-2024-dot-1",
+  "source_title": "Lịch thi tuyển sinh thạc sĩ năm 2024 - đợt 1 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/lich-thi-tuyen-sinh-thac-si-nam-2024-dot-1",
+      "source_title": "Lịch thi tuyển sinh thạc sĩ năm 2024 - đợt 1 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "thi-va-danh-gia",
+  "year": "2024",
+  "discovered_at": "2026-12-09T21:23:41+07:00",
+  "docx_path": "docs/thi-va-danh-gia/2024/b59c370a99e3__lich-thi-tuyen-sinh-thac-si-nam-2024-dot-1-thang-long-university.docx",
+  "meta_path": "docs/thi-va-danh-gia/2024/b59c370a99e3__lich-thi-tuyen-sinh-thac-si-nam-2024-dot-1-thang-long-university.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1CzI4EXtXwtp4vPx9XcUBsORJnhp4ufh6",
+  "final_url": "https://drive.usercontent.google.com/download?id=1CzI4EXtXwtp4vPx9XcUBsORJnhp4ufh6&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T08:28:49+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pdf2docx_low_text_length",
+  "error": ""
+}

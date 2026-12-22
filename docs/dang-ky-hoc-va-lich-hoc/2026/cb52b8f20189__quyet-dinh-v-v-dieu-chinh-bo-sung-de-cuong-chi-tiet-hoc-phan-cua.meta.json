@@ -1,0 +1,29 @@
+{
+  "doc_id": "cb52b8f20189",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1QAhEqNJpGkIRy-mK97QAu8QhDWzML9ob",
+  "target_url": "https://drive.google.com/file/d/1QAhEqNJpGkIRy-mK97QAu8QhDWzML9ob/preview",
+  "target_title": "Legacy embedded document",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-v-v-dieu-chinh-bo-sung-de-cuong-chi-tiet-hoc-phan-cua-chuong-trinh-dao-tao-trinh-do-dai-hoc-ap-dung-tu-khoa-nhap-hoc-nam-hoc-2026-2027-khoa-39",
+  "source_title": "QUYẾT ĐỊNH V/v điều chỉnh, bổ sung đề cương chi tiết học phần của chương trình đào tạo trình độ đại học áp dụng từ khoá nhập học năm học 2026 - 2027 (Khoá 39) - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-v-v-dieu-chinh-bo-sung-de-cuong-chi-tiet-hoc-phan-cua-chuong-trinh-dao-tao-trinh-do-dai-hoc-ap-dung-tu-khoa-nhap-hoc-nam-hoc-2026-2027-khoa-39",
+      "source_title": "QUYẾT ĐỊNH V/v điều chỉnh, bổ sung đề cương chi tiết học phần của chương trình đào tạo trình độ đại học áp dụng từ khoá nhập học năm học 2026 - 2027 (Khoá 39) - Thang Long University"
+    }
+  ],
+  "link_type": "document",
+  "topic": "quy chế",
+  "topic_slug": "dang-ky-hoc-va-lich-hoc",
+  "year": "2026",
+  "discovered_at": "2026-12-09T00:04:00+07:00",
+  "docx_path": "docs/dang-ky-hoc-va-lich-hoc/2026/cb52b8f20189__quyet-dinh-v-v-dieu-chinh-bo-sung-de-cuong-chi-tiet-hoc-phan-cua.docx",
+  "meta_path": "docs/dang-ky-hoc-va-lich-hoc/2026/cb52b8f20189__quyet-dinh-v-v-dieu-chinh-bo-sung-de-cuong-chi-tiet-hoc-phan-cua.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1QAhEqNJpGkIRy-mK97QAu8QhDWzML9ob",
+  "final_url": "https://drive.usercontent.google.com/download?id=1QAhEqNJpGkIRy-mK97QAu8QhDWzML9ob&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-09T21:55:37+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pdf2docx_low_text_length",
+  "error": ""
+}

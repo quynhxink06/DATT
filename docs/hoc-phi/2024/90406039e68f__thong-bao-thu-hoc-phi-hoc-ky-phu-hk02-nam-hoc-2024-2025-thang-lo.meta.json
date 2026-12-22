@@ -1,0 +1,29 @@
+{
+  "doc_id": "90406039e68f",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1iuI9nXR_NafzKpl4FndnzWui9ubscjPW",
+  "target_url": "https://drive.google.com/file/d/1iuI9nXR_NafzKpl4FndnzWui9ubscjPW/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-thu-hoc-phi-hoc-ky-phu-hk02-nam-hoc-2024-2025",
+  "source_title": "THÔNG BÁO Thu học phí học kỳ phụ (HK02) năm học 2024 - 2025 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-thu-hoc-phi-hoc-ky-phu-hk02-nam-hoc-2024-2025",
+      "source_title": "THÔNG BÁO Thu học phí học kỳ phụ (HK02) năm học 2024 - 2025 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học phí",
+  "topic_slug": "hoc-phi",
+  "year": "2024",
+  "discovered_at": "2026-12-09T20:33:42+07:00",
+  "docx_path": "docs/hoc-phi/2024/90406039e68f__thong-bao-thu-hoc-phi-hoc-ky-phu-hk02-nam-hoc-2024-2025-thang-lo.docx",
+  "meta_path": "docs/hoc-phi/2024/90406039e68f__thong-bao-thu-hoc-phi-hoc-ky-phu-hk02-nam-hoc-2024-2025-thang-lo.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1iuI9nXR_NafzKpl4FndnzWui9ubscjPW",
+  "final_url": "https://drive.usercontent.google.com/download?id=1iuI9nXR_NafzKpl4FndnzWui9ubscjPW&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T06:42:18+07:00",
+  "status": "ok",
+  "extraction_method": "pdf2docx",
+  "error": ""
+}

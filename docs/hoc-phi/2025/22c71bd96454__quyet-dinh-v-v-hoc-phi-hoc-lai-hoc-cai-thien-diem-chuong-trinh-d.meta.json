@@ -1,0 +1,29 @@
+{
+  "doc_id": "22c71bd96454",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1QeigJtogbG2X25Yi1qcHg-hfMsWEGQEP",
+  "target_url": "https://drive.google.com/file/d/1QeigJtogbG2X25Yi1qcHg-hfMsWEGQEP/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-v-v-hoc-phi-hoc-lai-hoc-cai-thien-diem-chuong-trinh-dai-hoc-chinh-quy-khoa-38-nam-hoc-2025-2026",
+  "source_title": "QUYẾT ĐỊNH V/v Học phí học lại, học cải thiện điểm chương trình đại học chính quy khoá 38 năm học 2025 - 2026",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-v-v-hoc-phi-hoc-lai-hoc-cai-thien-diem-chuong-trinh-dai-hoc-chinh-quy-khoa-38-nam-hoc-2025-2026",
+      "source_title": "QUYẾT ĐỊNH V/v Học phí học lại, học cải thiện điểm chương trình đại học chính quy khoá 38 năm học 2025 - 2026"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học phí",
+  "topic_slug": "hoc-phi",
+  "year": "2025",
+  "discovered_at": "2026-12-09T00:31:00+07:00",
+  "docx_path": "docs/hoc-phi/2025/22c71bd96454__quyet-dinh-v-v-hoc-phi-hoc-lai-hoc-cai-thien-diem-chuong-trinh-d.docx",
+  "meta_path": "docs/hoc-phi/2025/22c71bd96454__quyet-dinh-v-v-hoc-phi-hoc-lai-hoc-cai-thien-diem-chuong-trinh-d.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1QeigJtogbG2X25Yi1qcHg-hfMsWEGQEP",
+  "final_url": "https://drive.usercontent.google.com/download?id=1QeigJtogbG2X25Yi1qcHg-hfMsWEGQEP&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-09T22:48:42+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pypdf_low_text_length",
+  "error": ""
+}

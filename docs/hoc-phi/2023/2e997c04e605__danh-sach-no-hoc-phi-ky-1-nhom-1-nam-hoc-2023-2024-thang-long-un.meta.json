@@ -1,0 +1,29 @@
+{
+  "doc_id": "2e997c04e605",
+  "drive_kind": "gsheet",
+  "drive_file_id": "1YVIAjk6DxA2pRRlm83O4HwR-8Ztyp6Pb",
+  "target_url": "https://docs.google.com/spreadsheets/d/1YVIAjk6DxA2pRRlm83O4HwR-8Ztyp6Pb/edit?usp=sharing&ouid=112771084637634554364&rtpof=true&sd=true",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/danh-sach-no-hoc-phi-ky-1-nhom-1-nam-hoc-2023-2024",
+  "source_title": "Danh sách nợ học phí kỳ 1 nhóm 1 năm học 2023-2024 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/danh-sach-no-hoc-phi-ky-1-nhom-1-nam-hoc-2023-2024",
+      "source_title": "Danh sách nợ học phí kỳ 1 nhóm 1 năm học 2023-2024 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học phí",
+  "topic_slug": "hoc-phi",
+  "year": "2023",
+  "discovered_at": "2026-12-09T22:04:09+07:00",
+  "docx_path": "docs/hoc-phi/2023/2e997c04e605__danh-sach-no-hoc-phi-ky-1-nhom-1-nam-hoc-2023-2024-thang-long-un.docx",
+  "meta_path": "docs/hoc-phi/2023/2e997c04e605__danh-sach-no-hoc-phi-ky-1-nhom-1-nam-hoc-2023-2024-thang-long-un.meta.json",
+  "download_url": "https://docs.google.com/spreadsheets/d/1YVIAjk6DxA2pRRlm83O4HwR-8Ztyp6Pb/export?format=xlsx",
+  "final_url": "https://doc-04-9c-sheets.googleusercontent.com/export/3ropqptqom1b57lc45egbob1oo/243tpsf95eihti82lq4v4sgu7k/1796868020000/112771084637634554364/*/1YVIAjk6DxA2pRRlm83O4HwR-8Ztyp6Pb?format=xlsx",
+  "detected_type": "xlsx",
+  "converted_at": "2026-12-10T09:00:21+07:00",
+  "status": "ok",
+  "extraction_method": "openpyxl_compact_text",
+  "error": ""
+}

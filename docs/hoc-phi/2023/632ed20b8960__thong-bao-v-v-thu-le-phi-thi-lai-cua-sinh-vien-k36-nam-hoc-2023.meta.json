@@ -1,0 +1,29 @@
+{
+  "doc_id": "632ed20b8960",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1p3p0vtb_47WRxsQuVsFWho3WCa4FTvqz",
+  "target_url": "https://drive.google.com/file/d/1p3p0vtb_47WRxsQuVsFWho3WCa4FTvqz/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-v-v-thu-le-phi-thi-lai-cua-sinh-vien-k36-nam-hoc-2023-2024",
+  "source_title": "Thông báo v/v Thu lệ phí thi lại của sinh viên K36 năm học 2023-2024 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-v-v-thu-le-phi-thi-lai-cua-sinh-vien-k36-nam-hoc-2023-2024",
+      "source_title": "Thông báo v/v Thu lệ phí thi lại của sinh viên K36 năm học 2023-2024 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học phí",
+  "topic_slug": "hoc-phi",
+  "year": "2023",
+  "discovered_at": "2026-12-09T21:32:19+07:00",
+  "docx_path": "docs/hoc-phi/2023/632ed20b8960__thong-bao-v-v-thu-le-phi-thi-lai-cua-sinh-vien-k36-nam-hoc-2023.docx",
+  "meta_path": "docs/hoc-phi/2023/632ed20b8960__thong-bao-v-v-thu-le-phi-thi-lai-cua-sinh-vien-k36-nam-hoc-2023.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1p3p0vtb_47WRxsQuVsFWho3WCa4FTvqz",
+  "final_url": "https://drive.usercontent.google.com/download?id=1p3p0vtb_47WRxsQuVsFWho3WCa4FTvqz&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T08:30:25+07:00",
+  "status": "ok",
+  "extraction_method": "pdf2docx",
+  "error": ""
+}

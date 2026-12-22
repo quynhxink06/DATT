@@ -1,0 +1,29 @@
+{
+  "doc_id": "b29c3a1c3f77",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1AzPlaMaoQpfK1ST8QKHcQcQjPPnYZEof",
+  "target_url": "https://drive.google.com/file/d/1AzPlaMaoQpfK1ST8QKHcQcQjPPnYZEof/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/ban-mo-ta-chuong-trinh-dao-tao-va-de-cuong-chi-tiet-hoc-phan-nganh-ngon-ngu-anh-nam-2025-trinh-do-dai-hoc",
+  "source_title": "Bản mô tả chương trình đào tạo và đề cương chi tiết học phần ngành Ngôn ngữ Anh năm 2025 (Trình độ Đại học)",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/ban-mo-ta-chuong-trinh-dao-tao-va-de-cuong-chi-tiet-hoc-phan-nganh-ngon-ngu-anh-nam-2025-trinh-do-dai-hoc",
+      "source_title": "Bản mô tả chương trình đào tạo và đề cương chi tiết học phần ngành Ngôn ngữ Anh năm 2025 (Trình độ Đại học)"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "dang-ky-hoc-va-lich-hoc",
+  "year": "2025",
+  "discovered_at": "2026-12-09T00:31:00+07:00",
+  "docx_path": "docs/dang-ky-hoc-va-lich-hoc/2025/b29c3a1c3f77__ban-mo-ta-chuong-trinh-dao-tao-va-de-cuong-chi-tiet-hoc-phan-nga.docx",
+  "meta_path": "docs/dang-ky-hoc-va-lich-hoc/2025/b29c3a1c3f77__ban-mo-ta-chuong-trinh-dao-tao-va-de-cuong-chi-tiet-hoc-phan-nga.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1AzPlaMaoQpfK1ST8QKHcQcQjPPnYZEof",
+  "final_url": "https://drive.usercontent.google.com/download?id=1AzPlaMaoQpfK1ST8QKHcQcQjPPnYZEof&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-09T22:50:45+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pypdf_low_text_length",
+  "error": ""
+}

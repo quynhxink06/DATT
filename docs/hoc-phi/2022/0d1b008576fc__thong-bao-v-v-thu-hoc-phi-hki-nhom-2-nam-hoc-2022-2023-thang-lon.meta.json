@@ -1,0 +1,29 @@
+{
+  "doc_id": "0d1b008576fc",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1A_0Rbu9PHycmgnjWOIiAvFWCStGyXx_a",
+  "target_url": "https://drive.google.com/file/d/1A_0Rbu9PHycmgnjWOIiAvFWCStGyXx_a/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-v-v-thu-hoc-phi-hki-nhom-2-nam-hoc-2022-2023",
+  "source_title": "THÔNG BÁO V/v Thu học phí HKI (nhóm 2) năm học 2022 – 2023 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-v-v-thu-hoc-phi-hki-nhom-2-nam-hoc-2022-2023",
+      "source_title": "THÔNG BÁO V/v Thu học phí HKI (nhóm 2) năm học 2022 – 2023 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học phí",
+  "topic_slug": "hoc-phi",
+  "year": "2022",
+  "discovered_at": "2026-12-09T22:51:33+07:00",
+  "docx_path": "docs/hoc-phi/2022/0d1b008576fc__thong-bao-v-v-thu-hoc-phi-hki-nhom-2-nam-hoc-2022-2023-thang-lon.docx",
+  "meta_path": "docs/hoc-phi/2022/0d1b008576fc__thong-bao-v-v-thu-hoc-phi-hki-nhom-2-nam-hoc-2022-2023-thang-lon.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1A_0Rbu9PHycmgnjWOIiAvFWCStGyXx_a",
+  "final_url": "https://drive.usercontent.google.com/download?id=1A_0Rbu9PHycmgnjWOIiAvFWCStGyXx_a&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T08:10:33+07:00",
+  "status": "ok",
+  "extraction_method": "pdf2docx",
+  "error": ""
+}

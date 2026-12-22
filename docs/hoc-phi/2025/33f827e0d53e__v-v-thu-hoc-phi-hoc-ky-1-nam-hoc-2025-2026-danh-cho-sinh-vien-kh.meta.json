@@ -1,0 +1,29 @@
+{
+  "doc_id": "33f827e0d53e",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1zVtb4x64NTM1vdOKqHDdyfXnobp1_2Gp",
+  "target_url": "https://drive.google.com/file/d/1zVtb4x64NTM1vdOKqHDdyfXnobp1_2Gp/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/v-v-thu-hoc-phi-hoc-ky-1-nam-hoc-2025-2026-danh-cho-sinh-vien-khoa-k37",
+  "source_title": "V/v THU HỌC PHÍ HỌC KỲ 1 NĂM HỌC 2025 – 2026 DÀNH CHO SINH VIÊN KHÓA ≤ K37",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/v-v-thu-hoc-phi-hoc-ky-1-nam-hoc-2025-2026-danh-cho-sinh-vien-khoa-k37",
+      "source_title": "V/v THU HỌC PHÍ HỌC KỲ 1 NĂM HỌC 2025 – 2026 DÀNH CHO SINH VIÊN KHÓA ≤ K37"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học phí",
+  "topic_slug": "hoc-phi",
+  "year": "2025",
+  "discovered_at": "2026-12-09T00:30:00+07:00",
+  "docx_path": "docs/hoc-phi/2025/33f827e0d53e__v-v-thu-hoc-phi-hoc-ky-1-nam-hoc-2025-2026-danh-cho-sinh-vien-kh.docx",
+  "meta_path": "docs/hoc-phi/2025/33f827e0d53e__v-v-thu-hoc-phi-hoc-ky-1-nam-hoc-2025-2026-danh-cho-sinh-vien-kh.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1zVtb4x64NTM1vdOKqHDdyfXnobp1_2Gp",
+  "final_url": "https://drive.usercontent.google.com/download?id=1zVtb4x64NTM1vdOKqHDdyfXnobp1_2Gp&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-09T22:42:43+07:00",
+  "status": "ok",
+  "extraction_method": "pdf2docx",
+  "error": ""
+}

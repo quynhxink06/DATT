@@ -1,0 +1,29 @@
+{
+  "doc_id": "ed9a16dcbe37",
+  "drive_kind": "drive_file",
+  "drive_file_id": "13yg5oe-d69SB3hREg3qcJXf6kDmsb_wH",
+  "target_url": "https://drive.google.com/file/d/13yg5oe-d69SB3hREg3qcJXf6kDmsb_wH/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-ve-viec-xet-hoc-bong-chinh-sach-nam-2022",
+  "source_title": "THÔNG BÁO Về việc xét học bổng chính sách năm 2022 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-ve-viec-xet-hoc-bong-chinh-sach-nam-2022",
+      "source_title": "THÔNG BÁO Về việc xét học bổng chính sách năm 2022 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học bổng",
+  "topic_slug": "hoc-bong",
+  "year": "2022",
+  "discovered_at": "2026-12-09T22:43:31+07:00",
+  "docx_path": "docs/hoc-bong/2022/ed9a16dcbe37__thong-bao-ve-viec-xet-hoc-bong-chinh-sach-nam-2022-thang-long-un.docx",
+  "meta_path": "docs/hoc-bong/2022/ed9a16dcbe37__thong-bao-ve-viec-xet-hoc-bong-chinh-sach-nam-2022-thang-long-un.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=13yg5oe-d69SB3hREg3qcJXf6kDmsb_wH",
+  "final_url": "https://drive.usercontent.google.com/download?id=13yg5oe-d69SB3hREg3qcJXf6kDmsb_wH&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T06:59:44+07:00",
+  "status": "ok",
+  "extraction_method": "pdf2docx",
+  "error": ""
+}

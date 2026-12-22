@@ -1,0 +1,29 @@
+{
+  "doc_id": "f405bf79fb63",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1bqkQGIqM65CpR4T-6xTjVfLqieo0pZiz",
+  "target_url": "https://drive.google.com/file/d/1bqkQGIqM65CpR4T-6xTjVfLqieo0pZiz/preview",
+  "target_title": "Legacy embedded document",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-lich-thi-chinh-thuc-ky-thi-toeic-va-ielts-noi-bo-dot-thang-6-nam-2023-tai-truong",
+  "source_title": "THÔNG BÁO Lịch thi chính thức kỳ thi TOEIC và IELTS nội bộ đợt tháng 6 năm 2023 tại trường - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-lich-thi-chinh-thuc-ky-thi-toeic-va-ielts-noi-bo-dot-thang-6-nam-2023-tai-truong",
+      "source_title": "THÔNG BÁO Lịch thi chính thức kỳ thi TOEIC và IELTS nội bộ đợt tháng 6 năm 2023 tại trường - Thang Long University"
+    }
+  ],
+  "link_type": "document",
+  "topic": "học vụ",
+  "topic_slug": "thi-va-danh-gia",
+  "year": "2023",
+  "discovered_at": "2026-12-09T22:20:23+07:00",
+  "docx_path": "docs/thi-va-danh-gia/2023/f405bf79fb63__thong-bao-lich-thi-chinh-thuc-ky-thi-toeic-va-ielts-noi-bo-dot-t.docx",
+  "meta_path": "docs/thi-va-danh-gia/2023/f405bf79fb63__thong-bao-lich-thi-chinh-thuc-ky-thi-toeic-va-ielts-noi-bo-dot-t.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1bqkQGIqM65CpR4T-6xTjVfLqieo0pZiz",
+  "final_url": "https://drive.usercontent.google.com/download?id=1bqkQGIqM65CpR4T-6xTjVfLqieo0pZiz&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T09:15:39+07:00",
+  "status": "ok",
+  "extraction_method": "pdf2docx",
+  "error": ""
+}

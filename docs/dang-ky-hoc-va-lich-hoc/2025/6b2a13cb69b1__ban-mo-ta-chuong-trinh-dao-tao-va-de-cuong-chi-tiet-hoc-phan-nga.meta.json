@@ -1,0 +1,29 @@
+{
+  "doc_id": "6b2a13cb69b1",
+  "drive_kind": "drive_file",
+  "drive_file_id": "10p4HF6T5P4WbnBpwFPRpx8Rl94mN-CSR",
+  "target_url": "https://drive.google.com/file/d/10p4HF6T5P4WbnBpwFPRpx8Rl94mN-CSR/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/ban-mo-ta-chuong-trinh-dao-tao-va-de-cuong-chi-tiet-hoc-phan-nganh-dieu-duong-nam-2025-trinh-do-thac-si",
+  "source_title": "Bản mô tả chương trình đào tạo và đề cương chi tiết học phần ngành Điều dưỡng năm 2025 (Trình độ Thạc sĩ)",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/ban-mo-ta-chuong-trinh-dao-tao-va-de-cuong-chi-tiet-hoc-phan-nganh-dieu-duong-nam-2025-trinh-do-thac-si",
+      "source_title": "Bản mô tả chương trình đào tạo và đề cương chi tiết học phần ngành Điều dưỡng năm 2025 (Trình độ Thạc sĩ)"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "dang-ky-hoc-va-lich-hoc",
+  "year": "2025",
+  "discovered_at": "2026-12-09T00:29:00+07:00",
+  "docx_path": "docs/dang-ky-hoc-va-lich-hoc/2025/6b2a13cb69b1__ban-mo-ta-chuong-trinh-dao-tao-va-de-cuong-chi-tiet-hoc-phan-nga.docx",
+  "meta_path": "docs/dang-ky-hoc-va-lich-hoc/2025/6b2a13cb69b1__ban-mo-ta-chuong-trinh-dao-tao-va-de-cuong-chi-tiet-hoc-phan-nga.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=10p4HF6T5P4WbnBpwFPRpx8Rl94mN-CSR",
+  "final_url": "https://drive.usercontent.google.com/download?id=10p4HF6T5P4WbnBpwFPRpx8Rl94mN-CSR&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-09T22:37:51+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pypdf_low_text_length",
+  "error": ""
+}

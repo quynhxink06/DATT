@@ -1,0 +1,29 @@
+{
+  "doc_id": "4d88b5e1a8bf",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1-qmgI1SYMOPCJcJeI8_b6QZbIvADuL1O",
+  "target_url": "https://drive.google.com/file/d/1-qmgI1SYMOPCJcJeI8_b6QZbIvADuL1O/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/danh-sach-sinh-vien-chua-dong-hoc-phi-hoc-ky-ii-nhom-2-nam-hoc-2022-2023",
+  "source_title": "DANH SÁCH SINH VIÊN CHƯA ĐÓNG HỌC PHÍ HỌC KỲ II, NHÓM 2, NĂM HỌC 2022 - 2023 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/danh-sach-sinh-vien-chua-dong-hoc-phi-hoc-ky-ii-nhom-2-nam-hoc-2022-2023",
+      "source_title": "DANH SÁCH SINH VIÊN CHƯA ĐÓNG HỌC PHÍ HỌC KỲ II, NHÓM 2, NĂM HỌC 2022 - 2023 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học phí",
+  "topic_slug": "hoc-phi",
+  "year": "2022",
+  "discovered_at": "2026-12-09T22:30:24+07:00",
+  "docx_path": "docs/hoc-phi/2022/4d88b5e1a8bf__danh-sach-sinh-vien-chua-dong-hoc-phi-hoc-ky-ii-nhom-2-nam-hoc-2.docx",
+  "meta_path": "docs/hoc-phi/2022/4d88b5e1a8bf__danh-sach-sinh-vien-chua-dong-hoc-phi-hoc-ky-ii-nhom-2-nam-hoc-2.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1-qmgI1SYMOPCJcJeI8_b6QZbIvADuL1O",
+  "final_url": "https://drive.usercontent.google.com/download?id=1-qmgI1SYMOPCJcJeI8_b6QZbIvADuL1O&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T09:26:18+07:00",
+  "status": "ok",
+  "extraction_method": "pdf2docx",
+  "error": ""
+}

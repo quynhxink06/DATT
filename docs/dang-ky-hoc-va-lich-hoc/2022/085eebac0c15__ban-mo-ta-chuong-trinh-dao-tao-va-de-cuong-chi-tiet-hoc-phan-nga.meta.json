@@ -1,0 +1,29 @@
+{
+  "doc_id": "085eebac0c15",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1bKatZED_RdIvEFBfISiqJnMYpQruZpZj",
+  "target_url": "https://drive.google.com/file/d/1bKatZED_RdIvEFBfISiqJnMYpQruZpZj/preview",
+  "target_title": "Legacy embedded document",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/ban-mo-ta-chuong-trinh-dao-tao-va-de-cuong-chi-tiet-hoc-phan-nganh-logistics-va-quan-ly-chuoi-cung-ung-nam-2022",
+  "source_title": "Bản mô tả Chương trình đào tạo và Đề cương chi tiết học phần ngành Logistics và Quản lý chuỗi cung ứng năm 2022 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/ban-mo-ta-chuong-trinh-dao-tao-va-de-cuong-chi-tiet-hoc-phan-nganh-logistics-va-quan-ly-chuoi-cung-ung-nam-2022",
+      "source_title": "Bản mô tả Chương trình đào tạo và Đề cương chi tiết học phần ngành Logistics và Quản lý chuỗi cung ứng năm 2022 - Thang Long University"
+    }
+  ],
+  "link_type": "document",
+  "topic": "học vụ",
+  "topic_slug": "dang-ky-hoc-va-lich-hoc",
+  "year": "2022",
+  "discovered_at": "2026-12-09T22:51:33+07:00",
+  "docx_path": "docs/dang-ky-hoc-va-lich-hoc/2022/085eebac0c15__ban-mo-ta-chuong-trinh-dao-tao-va-de-cuong-chi-tiet-hoc-phan-nga.docx",
+  "meta_path": "docs/dang-ky-hoc-va-lich-hoc/2022/085eebac0c15__ban-mo-ta-chuong-trinh-dao-tao-va-de-cuong-chi-tiet-hoc-phan-nga.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1bKatZED_RdIvEFBfISiqJnMYpQruZpZj",
+  "final_url": "https://drive.usercontent.google.com/download?id=1bKatZED_RdIvEFBfISiqJnMYpQruZpZj&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T08:10:41+07:00",
+  "status": "ok",
+  "extraction_method": "pypdf_text",
+  "error": ""
+}

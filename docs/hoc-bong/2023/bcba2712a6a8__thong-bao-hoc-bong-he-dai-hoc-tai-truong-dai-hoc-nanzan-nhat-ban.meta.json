@@ -1,0 +1,29 @@
+{
+  "doc_id": "bcba2712a6a8",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1cjdk4Cw3JV-qEKSQrWLPX-u7bJZqYFfF",
+  "target_url": "https://drive.google.com/file/d/1cjdk4Cw3JV-qEKSQrWLPX-u7bJZqYFfF/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-hoc-bong-he-dai-hoc-tai-truong-dai-hoc-nanzan-nhat-ban-2023",
+  "source_title": "Thông báo học bổng hệ Đại học tại Trường Đại học Nanzan, Nhật Bản 2023 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-hoc-bong-he-dai-hoc-tai-truong-dai-hoc-nanzan-nhat-ban-2023",
+      "source_title": "Thông báo học bổng hệ Đại học tại Trường Đại học Nanzan, Nhật Bản 2023 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học bổng",
+  "topic_slug": "hoc-bong",
+  "year": "2023",
+  "discovered_at": "2026-12-09T22:36:50+07:00",
+  "docx_path": "docs/hoc-bong/2023/bcba2712a6a8__thong-bao-hoc-bong-he-dai-hoc-tai-truong-dai-hoc-nanzan-nhat-ban.docx",
+  "meta_path": "docs/hoc-bong/2023/bcba2712a6a8__thong-bao-hoc-bong-he-dai-hoc-tai-truong-dai-hoc-nanzan-nhat-ban.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1cjdk4Cw3JV-qEKSQrWLPX-u7bJZqYFfF",
+  "final_url": "https://drive.usercontent.google.com/download?id=1cjdk4Cw3JV-qEKSQrWLPX-u7bJZqYFfF&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T09:37:43+07:00",
+  "status": "ok",
+  "extraction_method": "pdf2docx",
+  "error": ""
+}

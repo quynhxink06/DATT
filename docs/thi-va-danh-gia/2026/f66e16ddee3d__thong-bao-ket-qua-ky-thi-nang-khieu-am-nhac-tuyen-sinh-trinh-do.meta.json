@@ -1,0 +1,29 @@
+{
+  "doc_id": "f66e16ddee3d",
+  "drive_kind": "drive_file",
+  "drive_file_id": "152iy4sNXYIK-0TJbehi3ILKBv1QdjRwc",
+  "target_url": "https://drive.google.com/file/d/152iy4sNXYIK-0TJbehi3ILKBv1QdjRwc/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-ket-qua-ky-thi-nang-khieu-am-nhac-tuyen-sinh-trinh-do-dai-hoc-nam-2026-dot-2",
+  "source_title": "THÔNG BÁO Kết quả kỳ thi năng khiếu âm nhạc tuyển sinh trình độ đại học năm 2026, đợt 2 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-ket-qua-ky-thi-nang-khieu-am-nhac-tuyen-sinh-trinh-do-dai-hoc-nam-2026-dot-2",
+      "source_title": "THÔNG BÁO Kết quả kỳ thi năng khiếu âm nhạc tuyển sinh trình độ đại học năm 2026, đợt 2 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "thi-va-danh-gia",
+  "year": "2026",
+  "discovered_at": "2026-12-09T00:04:00+07:00",
+  "docx_path": "docs/thi-va-danh-gia/2026/f66e16ddee3d__thong-bao-ket-qua-ky-thi-nang-khieu-am-nhac-tuyen-sinh-trinh-do.docx",
+  "meta_path": "docs/thi-va-danh-gia/2026/f66e16ddee3d__thong-bao-ket-qua-ky-thi-nang-khieu-am-nhac-tuyen-sinh-trinh-do.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=152iy4sNXYIK-0TJbehi3ILKBv1QdjRwc",
+  "final_url": "https://drive.usercontent.google.com/download?id=152iy4sNXYIK-0TJbehi3ILKBv1QdjRwc&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-09T21:57:10+07:00",
+  "status": "ok",
+  "extraction_method": "pdf2docx",
+  "error": ""
+}

@@ -1,0 +1,29 @@
+{
+  "doc_id": "b77adc11fef8",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1BOeZ0_4llT0RZig3Y4qIcz86wU3RFS_A",
+  "target_url": "https://drive.google.com/file/d/1BOeZ0_4llT0RZig3Y4qIcz86wU3RFS_A/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/ban-mo-ta-chuong-trinh-dao-tao-va-de-cuong-chi-tiet-hoc-phan-nganh-dieu-duong-nam-2022-trinh-do-thac-sy",
+  "source_title": "Bản mô tả chương trình đào tạo và đề cương chi tiết học phần ngành Điều dưỡng năm 2022 (Trình độ Thạc sĩ) - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/ban-mo-ta-chuong-trinh-dao-tao-va-de-cuong-chi-tiet-hoc-phan-nganh-dieu-duong-nam-2022-trinh-do-thac-sy",
+      "source_title": "Bản mô tả chương trình đào tạo và đề cương chi tiết học phần ngành Điều dưỡng năm 2022 (Trình độ Thạc sĩ) - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "dang-ky-hoc-va-lich-hoc",
+  "year": "2022",
+  "discovered_at": "2026-12-09T22:54:00+07:00",
+  "docx_path": "docs/dang-ky-hoc-va-lich-hoc/2022/b77adc11fef8__ban-mo-ta-chuong-trinh-dao-tao-va-de-cuong-chi-tiet-hoc-phan-nga.docx",
+  "meta_path": "docs/dang-ky-hoc-va-lich-hoc/2022/b77adc11fef8__ban-mo-ta-chuong-trinh-dao-tao-va-de-cuong-chi-tiet-hoc-phan-nga.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1BOeZ0_4llT0RZig3Y4qIcz86wU3RFS_A",
+  "final_url": "https://drive.usercontent.google.com/download?id=1BOeZ0_4llT0RZig3Y4qIcz86wU3RFS_A&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T08:15:56+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pypdf_low_text_length",
+  "error": ""
+}

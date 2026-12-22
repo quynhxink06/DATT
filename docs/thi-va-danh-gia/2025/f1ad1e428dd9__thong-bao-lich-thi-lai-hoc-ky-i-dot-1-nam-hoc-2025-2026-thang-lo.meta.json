@@ -1,0 +1,29 @@
+{
+  "doc_id": "f1ad1e428dd9",
+  "drive_kind": "drive_file",
+  "drive_file_id": "186CprNNkuz9BZ5qRQhV_x8j0VdnQeHyC",
+  "target_url": "https://drive.google.com/file/d/186CprNNkuz9BZ5qRQhV_x8j0VdnQeHyC/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-lich-thi-lai-hoc-ky-i-dot-1-nam-hoc-2025-2026",
+  "source_title": "THÔNG BÁO Lịch thi lại học kỳ I (đợt 1), năm học 2025 - 2026 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-lich-thi-lai-hoc-ky-i-dot-1-nam-hoc-2025-2026",
+      "source_title": "THÔNG BÁO Lịch thi lại học kỳ I (đợt 1), năm học 2025 - 2026 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "thi-va-danh-gia",
+  "year": "2025",
+  "discovered_at": "2026-12-09T00:12:00+07:00",
+  "docx_path": "docs/thi-va-danh-gia/2025/f1ad1e428dd9__thong-bao-lich-thi-lai-hoc-ky-i-dot-1-nam-hoc-2025-2026-thang-lo.docx",
+  "meta_path": "docs/thi-va-danh-gia/2025/f1ad1e428dd9__thong-bao-lich-thi-lai-hoc-ky-i-dot-1-nam-hoc-2025-2026-thang-lo.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=186CprNNkuz9BZ5qRQhV_x8j0VdnQeHyC",
+  "final_url": "https://drive.usercontent.google.com/download?id=186CprNNkuz9BZ5qRQhV_x8j0VdnQeHyC&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-09T22:20:45+07:00",
+  "status": "ok",
+  "extraction_method": "pdf2docx",
+  "error": ""
+}

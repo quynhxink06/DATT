@@ -1,0 +1,29 @@
+{
+  "doc_id": "6f62bb4d5897",
+  "drive_kind": "drive_file",
+  "drive_file_id": "17L1LwrSiYbKnkzwU8AtW4cTg0t0CVMgA",
+  "target_url": "https://drive.google.com/file/d/17L1LwrSiYbKnkzwU8AtW4cTg0t0CVMgA/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-dang-ky-hoc-thi-lai-thi-nang-mon-cong-dan-so",
+  "source_title": "THÔNG BÁO Đăng ký học, thi lại, thi nâng môn Công dân số - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-dang-ky-hoc-thi-lai-thi-nang-mon-cong-dan-so",
+      "source_title": "THÔNG BÁO Đăng ký học, thi lại, thi nâng môn Công dân số - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "dang-ky-hoc-va-lich-hoc",
+  "year": "2026",
+  "discovered_at": "2026-12-09T23:43:29+07:00",
+  "docx_path": "docs/dang-ky-hoc-va-lich-hoc/2026/6f62bb4d5897__thong-bao-dang-ky-hoc-thi-lai-thi-nang-mon-cong-dan-so-thang-lon.docx",
+  "meta_path": "docs/dang-ky-hoc-va-lich-hoc/2026/6f62bb4d5897__thong-bao-dang-ky-hoc-thi-lai-thi-nang-mon-cong-dan-so-thang-lon.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=17L1LwrSiYbKnkzwU8AtW4cTg0t0CVMgA",
+  "final_url": "https://drive.usercontent.google.com/download?id=17L1LwrSiYbKnkzwU8AtW4cTg0t0CVMgA&export=download",
+  "detected_type": "docx",
+  "converted_at": "2026-12-10T09:46:46+07:00",
+  "status": "ok",
+  "extraction_method": "direct_docx",
+  "error": ""
+}

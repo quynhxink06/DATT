@@ -1,0 +1,29 @@
+{
+  "doc_id": "23d5ad7059ad",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1rB8SM7nfc2cjWTILVN2tsxX40tAQFZ62",
+  "target_url": "https://drive.google.com/file/d/1rB8SM7nfc2cjWTILVN2tsxX40tAQFZ62/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-lich-thi-chinh-thuc-ky-thi-toeic-noi-bo-dot-thang-02-nam-2023",
+  "source_title": "THÔNG BÁO Lịch thi chính thức kỳ thi Toeic nội bộ đợt tháng 02 năm 2023 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-lich-thi-chinh-thuc-ky-thi-toeic-noi-bo-dot-thang-02-nam-2023",
+      "source_title": "THÔNG BÁO Lịch thi chính thức kỳ thi Toeic nội bộ đợt tháng 02 năm 2023 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "thi-va-danh-gia",
+  "year": "2023",
+  "discovered_at": "2026-12-09T22:32:19+07:00",
+  "docx_path": "docs/thi-va-danh-gia/2023/23d5ad7059ad__thong-bao-lich-thi-chinh-thuc-ky-thi-toeic-noi-bo-dot-thang-02-n.docx",
+  "meta_path": "docs/thi-va-danh-gia/2023/23d5ad7059ad__thong-bao-lich-thi-chinh-thuc-ky-thi-toeic-noi-bo-dot-thang-02-n.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1rB8SM7nfc2cjWTILVN2tsxX40tAQFZ62",
+  "final_url": "https://drive.usercontent.google.com/download?id=1rB8SM7nfc2cjWTILVN2tsxX40tAQFZ62&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T09:28:02+07:00",
+  "status": "ok",
+  "extraction_method": "pdf2docx",
+  "error": ""
+}

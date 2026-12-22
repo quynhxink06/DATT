@@ -1,0 +1,29 @@
+{
+  "doc_id": "a2b72d9d086c",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1hXYAo1UgnhO8VAGMR-_IKrGVw8_ondhF",
+  "target_url": "https://drive.google.com/file/d/1hXYAo1UgnhO8VAGMR-_IKrGVw8_ondhF/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-ket-qua-va-nhan-don-phuc-khao-tuyen-sinh-thac-si-nam-2023-dot-2",
+  "source_title": "Thông báo kết quả và nhận đơn phúc khảo tuyển sinh thạc sĩ năm 2023 đợt 2 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-ket-qua-va-nhan-don-phuc-khao-tuyen-sinh-thac-si-nam-2023-dot-2",
+      "source_title": "Thông báo kết quả và nhận đơn phúc khảo tuyển sinh thạc sĩ năm 2023 đợt 2 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "thi-va-danh-gia",
+  "year": "2023",
+  "discovered_at": "2026-12-09T21:53:07+07:00",
+  "docx_path": "docs/thi-va-danh-gia/2023/a2b72d9d086c__thong-bao-ket-qua-va-nhan-don-phuc-khao-tuyen-sinh-thac-si-nam-2.docx",
+  "meta_path": "docs/thi-va-danh-gia/2023/a2b72d9d086c__thong-bao-ket-qua-va-nhan-don-phuc-khao-tuyen-sinh-thac-si-nam-2.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1hXYAo1UgnhO8VAGMR-_IKrGVw8_ondhF",
+  "final_url": "https://drive.usercontent.google.com/download?id=1hXYAo1UgnhO8VAGMR-_IKrGVw8_ondhF&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T08:45:13+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pdf2docx_low_text_length",
+  "error": ""
+}

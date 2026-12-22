@@ -1,0 +1,29 @@
+{
+  "doc_id": "b7311ad109c8",
+  "drive_kind": "drive_file",
+  "drive_file_id": "130vBvjWWbhWz9GR_oe8B9PWa86tDYR1c",
+  "target_url": "https://drive.google.com/file/d/130vBvjWWbhWz9GR_oe8B9PWa86tDYR1c/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-nghi-hoc-hk-iii-nhom-2-nhom-3-thay-doi-phong-hoc-hk-iii-nhom-1-nam-hoc-2022-2023",
+  "source_title": "THÔNG BÁO Nghỉ học HK III nhóm 2, nhóm 3 Thay đổi phòng học HK III nhóm 1, năm học 2022 – 2023 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-nghi-hoc-hk-iii-nhom-2-nhom-3-thay-doi-phong-hoc-hk-iii-nhom-1-nam-hoc-2022-2023",
+      "source_title": "THÔNG BÁO Nghỉ học HK III nhóm 2, nhóm 3 Thay đổi phòng học HK III nhóm 1, năm học 2022 – 2023 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "dang-ky-hoc-va-lich-hoc",
+  "year": "2022",
+  "discovered_at": "2026-12-09T22:25:03+07:00",
+  "docx_path": "docs/dang-ky-hoc-va-lich-hoc/2022/b7311ad109c8__thong-bao-nghi-hoc-hk-iii-nhom-2-nhom-3-thay-doi-phong-hoc-hk-ii.docx",
+  "meta_path": "docs/dang-ky-hoc-va-lich-hoc/2022/b7311ad109c8__thong-bao-nghi-hoc-hk-iii-nhom-2-nhom-3-thay-doi-phong-hoc-hk-ii.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=130vBvjWWbhWz9GR_oe8B9PWa86tDYR1c",
+  "final_url": "https://drive.usercontent.google.com/download?id=130vBvjWWbhWz9GR_oe8B9PWa86tDYR1c&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T09:19:58+07:00",
+  "status": "ok",
+  "extraction_method": "pypdf_text",
+  "error": ""
+}

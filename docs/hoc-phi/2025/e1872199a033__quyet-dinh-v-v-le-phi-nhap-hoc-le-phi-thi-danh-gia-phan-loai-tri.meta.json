@@ -1,0 +1,29 @@
+{
+  "doc_id": "e1872199a033",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1I12mGX0uMUOHRTggBRXYA1ui-LhRz91M",
+  "target_url": "https://drive.google.com/file/d/1I12mGX0uMUOHRTggBRXYA1ui-LhRz91M/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-v-v-le-phi-nhap-hoc-le-phi-thi-danh-gia-phan-loai-trinh-do-dau-vao-tieng-anh-khoa-38-nam-hoc-2025-2026",
+  "source_title": "QUYẾT ĐỊNH V/v Lệ phí nhập học & Lệ phí thi đánh giá phân loại trình độ đầu vào tiếng Anh khoá 38 năm học 2025 - 2026",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-v-v-le-phi-nhap-hoc-le-phi-thi-danh-gia-phan-loai-trinh-do-dau-vao-tieng-anh-khoa-38-nam-hoc-2025-2026",
+      "source_title": "QUYẾT ĐỊNH V/v Lệ phí nhập học & Lệ phí thi đánh giá phân loại trình độ đầu vào tiếng Anh khoá 38 năm học 2025 - 2026"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "hoc-phi",
+  "year": "2025",
+  "discovered_at": "2026-12-09T00:32:00+07:00",
+  "docx_path": "docs/hoc-phi/2025/e1872199a033__quyet-dinh-v-v-le-phi-nhap-hoc-le-phi-thi-danh-gia-phan-loai-tri.docx",
+  "meta_path": "docs/hoc-phi/2025/e1872199a033__quyet-dinh-v-v-le-phi-nhap-hoc-le-phi-thi-danh-gia-phan-loai-tri.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1I12mGX0uMUOHRTggBRXYA1ui-LhRz91M",
+  "final_url": "https://drive.usercontent.google.com/download?id=1I12mGX0uMUOHRTggBRXYA1ui-LhRz91M&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-09T22:58:27+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pdf2docx_low_text_length",
+  "error": ""
+}

@@ -1,0 +1,29 @@
+{
+  "doc_id": "4e8e3f3e36a1",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1GsmnLhZENvErZknJarRIqvacV6L-47xR",
+  "target_url": "https://drive.google.com/file/d/1GsmnLhZENvErZknJarRIqvacV6L-47xR/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thoi-khoa-bieu-tung-lop-chuyen-nganh-sinh-vien-k35",
+  "source_title": "Thời khóa biểu từng lớp chuyên ngành sinh viên K35 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thoi-khoa-bieu-tung-lop-chuyen-nganh-sinh-vien-k35",
+      "source_title": "Thời khóa biểu từng lớp chuyên ngành sinh viên K35 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "dang-ky-hoc-va-lich-hoc",
+  "year": "2026",
+  "discovered_at": "2026-12-09T22:45:05+07:00",
+  "docx_path": "docs/dang-ky-hoc-va-lich-hoc/2026/4e8e3f3e36a1__thoi-khoa-bieu-tung-lop-chuyen-nganh-sinh-vien-k35-thang-long-un.docx",
+  "meta_path": "docs/dang-ky-hoc-va-lich-hoc/2026/4e8e3f3e36a1__thoi-khoa-bieu-tung-lop-chuyen-nganh-sinh-vien-k35-thang-long-un.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1GsmnLhZENvErZknJarRIqvacV6L-47xR",
+  "final_url": "https://drive.usercontent.google.com/download?id=1GsmnLhZENvErZknJarRIqvacV6L-47xR&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T07:05:10+07:00",
+  "status": "ok",
+  "extraction_method": "pypdf_text",
+  "error": ""
+}

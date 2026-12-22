@@ -1,0 +1,29 @@
+{
+  "doc_id": "bd6ac6f7cba8",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1fTOdLU8JCxjtUK4F3UJyshWyHeJx-mZK",
+  "target_url": "https://drive.google.com/file/d/1fTOdLU8JCxjtUK4F3UJyshWyHeJx-mZK/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-thay-doi-phong-hoc-phuc-vu-kham-suc-khoe-cbnv",
+  "source_title": "Thông báo thay đổi phòng học phục vụ khám sức khỏe CBNV - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-thay-doi-phong-hoc-phuc-vu-kham-suc-khoe-cbnv",
+      "source_title": "Thông báo thay đổi phòng học phục vụ khám sức khỏe CBNV - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "dang-ky-hoc-va-lich-hoc",
+  "year": "2026",
+  "discovered_at": "2026-12-09T22:02:26+07:00",
+  "docx_path": "docs/dang-ky-hoc-va-lich-hoc/2026/bd6ac6f7cba8__thong-bao-thay-doi-phong-hoc-phuc-vu-kham-suc-khoe-cbnv-thang-lo.docx",
+  "meta_path": "docs/dang-ky-hoc-va-lich-hoc/2026/bd6ac6f7cba8__thong-bao-thay-doi-phong-hoc-phuc-vu-kham-suc-khoe-cbnv-thang-lo.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1fTOdLU8JCxjtUK4F3UJyshWyHeJx-mZK",
+  "final_url": "https://drive.usercontent.google.com/download?id=1fTOdLU8JCxjtUK4F3UJyshWyHeJx-mZK&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T08:57:49+07:00",
+  "status": "ok",
+  "extraction_method": "pdf2docx",
+  "error": ""
+}

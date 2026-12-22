@@ -1,0 +1,29 @@
+{
+  "doc_id": "bee5da7c1147",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1pzXznZ6F4H9dRhGEjUKcsu0tr7X2xfTV",
+  "target_url": "https://drive.google.com/file/d/1pzXznZ6F4H9dRhGEjUKcsu0tr7X2xfTV/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-thu-hoc-phi-ky-1-nhom-3-danh-cho-cac-khoa-hoc-cung-k36",
+  "source_title": "THÔNG BÁO THU HỌC PHÍ KỲ 1 NHÓM 3 DÀNH CHO CÁC KHÓA HỌC CÙNG K36 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-thu-hoc-phi-ky-1-nhom-3-danh-cho-cac-khoa-hoc-cung-k36",
+      "source_title": "THÔNG BÁO THU HỌC PHÍ KỲ 1 NHÓM 3 DÀNH CHO CÁC KHÓA HỌC CÙNG K36 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học phí",
+  "topic_slug": "hoc-phi",
+  "year": "2026",
+  "discovered_at": "2026-12-09T22:02:26+07:00",
+  "docx_path": "docs/hoc-phi/2026/bee5da7c1147__thong-bao-thu-hoc-phi-ky-1-nhom-3-danh-cho-cac-khoa-hoc-cung-k36.docx",
+  "meta_path": "docs/hoc-phi/2026/bee5da7c1147__thong-bao-thu-hoc-phi-ky-1-nhom-3-danh-cho-cac-khoa-hoc-cung-k36.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1pzXznZ6F4H9dRhGEjUKcsu0tr7X2xfTV",
+  "final_url": "https://drive.usercontent.google.com/download?id=1pzXznZ6F4H9dRhGEjUKcsu0tr7X2xfTV&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T08:57:58+07:00",
+  "status": "ok",
+  "extraction_method": "pdf2docx",
+  "error": ""
+}

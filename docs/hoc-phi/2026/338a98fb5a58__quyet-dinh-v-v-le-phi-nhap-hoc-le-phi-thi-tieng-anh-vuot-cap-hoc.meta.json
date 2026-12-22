@@ -1,0 +1,29 @@
+{
+  "doc_id": "338a98fb5a58",
+  "drive_kind": "drive_file",
+  "drive_file_id": "16vYYSX8D6ax1bct1MSSRvorPtIz59AnS",
+  "target_url": "https://drive.google.com/file/d/16vYYSX8D6ax1bct1MSSRvorPtIz59AnS/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-v-v-le-phi-nhap-hoc-le-phi-thi-tieng-anh-vuot-cap-hoc-phi-hoc-phan-quy-doi-chung-chi-quoc-te-va-quy-doi-tieng-anh-vuot-cap-khoa-37",
+  "source_title": "Quyết định V/v Lệ phí nhập học; Lệ phí thi Tiếng Anh vượt cấp; Học phí học phần quy đổi chứng chỉ Quốc tế và quy đổi Tiếng Anh vượt cấp Khóa 37 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-v-v-le-phi-nhap-hoc-le-phi-thi-tieng-anh-vuot-cap-hoc-phi-hoc-phan-quy-doi-chung-chi-quoc-te-va-quy-doi-tieng-anh-vuot-cap-khoa-37",
+      "source_title": "Quyết định V/v Lệ phí nhập học; Lệ phí thi Tiếng Anh vượt cấp; Học phí học phần quy đổi chứng chỉ Quốc tế và quy đổi Tiếng Anh vượt cấp Khóa 37 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học phí",
+  "topic_slug": "hoc-phi",
+  "year": "2026",
+  "discovered_at": "2026-12-09T21:17:33+07:00",
+  "docx_path": "docs/hoc-phi/2026/338a98fb5a58__quyet-dinh-v-v-le-phi-nhap-hoc-le-phi-thi-tieng-anh-vuot-cap-hoc.docx",
+  "meta_path": "docs/hoc-phi/2026/338a98fb5a58__quyet-dinh-v-v-le-phi-nhap-hoc-le-phi-thi-tieng-anh-vuot-cap-hoc.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=16vYYSX8D6ax1bct1MSSRvorPtIz59AnS",
+  "final_url": "https://drive.usercontent.google.com/download?id=16vYYSX8D6ax1bct1MSSRvorPtIz59AnS&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T08:17:10+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pdf2docx_low_text_length",
+  "error": ""
+}

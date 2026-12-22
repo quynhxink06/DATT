@@ -1,0 +1,29 @@
+{
+  "doc_id": "c6bbce3f4ddd",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1dmMShix2pVez1BUysmOW7W4uixkalRuG",
+  "target_url": "https://drive.google.com/file/d/1dmMShix2pVez1BUysmOW7W4uixkalRuG/preview",
+  "target_title": "Legacy embedded document",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-v-v-phat-hoc-bong-nhan-ngay-thanh-lap-truong-15-12-nam-2024",
+  "source_title": "THÔNG BÁO V/v phát học bổng nhân ngày thành lập trường 15/12 năm 2024 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-v-v-phat-hoc-bong-nhan-ngay-thanh-lap-truong-15-12-nam-2024",
+      "source_title": "THÔNG BÁO V/v phát học bổng nhân ngày thành lập trường 15/12 năm 2024 - Thang Long University"
+    }
+  ],
+  "link_type": "document",
+  "topic": "học bổng",
+  "topic_slug": "hoc-bong",
+  "year": "2024",
+  "discovered_at": "2026-12-09T20:58:58+07:00",
+  "docx_path": "docs/hoc-bong/2024/c6bbce3f4ddd__thong-bao-v-v-phat-hoc-bong-nhan-ngay-thanh-lap-truong-15-12-nam.docx",
+  "meta_path": "docs/hoc-bong/2024/c6bbce3f4ddd__thong-bao-v-v-phat-hoc-bong-nhan-ngay-thanh-lap-truong-15-12-nam.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1dmMShix2pVez1BUysmOW7W4uixkalRuG",
+  "final_url": "https://drive.usercontent.google.com/download?id=1dmMShix2pVez1BUysmOW7W4uixkalRuG&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T07:02:04+07:00",
+  "status": "ok",
+  "extraction_method": "pdf2docx",
+  "error": ""
+}

@@ -1,0 +1,29 @@
+{
+  "doc_id": "57abe21bb431",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1nx6xtZUchgFl6_iiA1KHpxrmPjXZp4yh",
+  "target_url": "https://drive.google.com/file/d/1nx6xtZUchgFl6_iiA1KHpxrmPjXZp4yh/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-ve-hoc-phi-khoa-hoc-ung-dung-phan-mem-ke-toan-misa-amis",
+  "source_title": "QUYẾT ĐỊNH Về học phí khóa học Ứng dụng phần mềm kế toán MISA AMIS - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-ve-hoc-phi-khoa-hoc-ung-dung-phan-mem-ke-toan-misa-amis",
+      "source_title": "QUYẾT ĐỊNH Về học phí khóa học Ứng dụng phần mềm kế toán MISA AMIS - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học phí",
+  "topic_slug": "hoc-phi",
+  "year": "2026",
+  "discovered_at": "2026-12-09T00:11:00+07:00",
+  "docx_path": "docs/hoc-phi/2026/57abe21bb431__quyet-dinh-ve-hoc-phi-khoa-hoc-ung-dung-phan-mem-ke-toan-misa-am.docx",
+  "meta_path": "docs/hoc-phi/2026/57abe21bb431__quyet-dinh-ve-hoc-phi-khoa-hoc-ung-dung-phan-mem-ke-toan-misa-am.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1nx6xtZUchgFl6_iiA1KHpxrmPjXZp4yh",
+  "final_url": "https://drive.usercontent.google.com/download?id=1nx6xtZUchgFl6_iiA1KHpxrmPjXZp4yh&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-09T22:09:12+07:00",
+  "status": "ok",
+  "extraction_method": "pdf2docx",
+  "error": ""
+}

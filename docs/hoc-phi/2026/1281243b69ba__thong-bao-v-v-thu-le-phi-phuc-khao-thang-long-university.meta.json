@@ -1,0 +1,29 @@
+{
+  "doc_id": "1281243b69ba",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1H-oMP5OzQyrYs6kysrKL4i9-E3Rc9B-M",
+  "target_url": "https://drive.google.com/file/d/1H-oMP5OzQyrYs6kysrKL4i9-E3Rc9B-M/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-v-v-thu-le-phi-phuc-khao",
+  "source_title": "THÔNG BÁO V/v Thu lệ phí phúc khảo - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-v-v-thu-le-phi-phuc-khao",
+      "source_title": "THÔNG BÁO V/v Thu lệ phí phúc khảo - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "hoc-phi",
+  "year": "2026",
+  "discovered_at": "2026-12-09T00:14:00+07:00",
+  "docx_path": "docs/hoc-phi/2026/1281243b69ba__thong-bao-v-v-thu-le-phi-phuc-khao-thang-long-university.docx",
+  "meta_path": "docs/hoc-phi/2026/1281243b69ba__thong-bao-v-v-thu-le-phi-phuc-khao-thang-long-university.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1H-oMP5OzQyrYs6kysrKL4i9-E3Rc9B-M",
+  "final_url": "https://drive.usercontent.google.com/download?id=1H-oMP5OzQyrYs6kysrKL4i9-E3Rc9B-M&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-09T22:22:26+07:00",
+  "status": "ok",
+  "extraction_method": "pdf2docx",
+  "error": ""
+}

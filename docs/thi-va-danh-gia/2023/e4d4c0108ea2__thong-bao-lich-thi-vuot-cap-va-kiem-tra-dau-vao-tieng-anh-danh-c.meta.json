@@ -1,0 +1,29 @@
+{
+  "doc_id": "e4d4c0108ea2",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1yEZ31JdvGYioltAsllcb4_O7LkKAbzmG",
+  "target_url": "https://drive.google.com/file/d/1yEZ31JdvGYioltAsllcb4_O7LkKAbzmG/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-lich-thi-vuot-cap-va-kiem-tra-dau-vao-tieng-anh-danh-cho-sinh-vien-khoa-36-he-chinh-quy-nam-hoc-2023-2024",
+  "source_title": "THÔNG BÁO Lịch thi vượt cấp và kiểm tra đầu vào Tiếng Anh dành cho sinh viên khoá 36 hệ chính quy năm học 2023 – 2024 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-lich-thi-vuot-cap-va-kiem-tra-dau-vao-tieng-anh-danh-cho-sinh-vien-khoa-36-he-chinh-quy-nam-hoc-2023-2024",
+      "source_title": "THÔNG BÁO Lịch thi vượt cấp và kiểm tra đầu vào Tiếng Anh dành cho sinh viên khoá 36 hệ chính quy năm học 2023 – 2024 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "thi-va-danh-gia",
+  "year": "2023",
+  "discovered_at": "2026-12-09T22:07:43+07:00",
+  "docx_path": "docs/thi-va-danh-gia/2023/e4d4c0108ea2__thong-bao-lich-thi-vuot-cap-va-kiem-tra-dau-vao-tieng-anh-danh-c.docx",
+  "meta_path": "docs/thi-va-danh-gia/2023/e4d4c0108ea2__thong-bao-lich-thi-vuot-cap-va-kiem-tra-dau-vao-tieng-anh-danh-c.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1yEZ31JdvGYioltAsllcb4_O7LkKAbzmG",
+  "final_url": "https://drive.usercontent.google.com/download?id=1yEZ31JdvGYioltAsllcb4_O7LkKAbzmG&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T09:01:51+07:00",
+  "status": "ok",
+  "extraction_method": "pdf2docx",
+  "error": ""
+}

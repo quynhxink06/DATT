@@ -1,0 +1,29 @@
+{
+  "doc_id": "6edc6547f67d",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1BF29VdHVB621_g8CZLw6UYPvl-h32I1O",
+  "target_url": "https://drive.google.com/file/d/1BF29VdHVB621_g8CZLw6UYPvl-h32I1O/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-v-v-quy-dinh-ve-muc-thu-le-phi-thi-va-xet-tuyen-ho-so-danh-cho-thi-sinh-tham-du-thi-mon-nang-khieu-nganh-thiet-ke-do-hoa-nam-2025",
+  "source_title": "QUYẾT ĐỊNH V/v Quy định về mức thu lệ phí thi và xét tuyển hồ sơ dành cho thí sinh tham dự thi môn năng khiếu ngành Thiết kế đồ hoạ năm 2025 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-v-v-quy-dinh-ve-muc-thu-le-phi-thi-va-xet-tuyen-ho-so-danh-cho-thi-sinh-tham-du-thi-mon-nang-khieu-nganh-thiet-ke-do-hoa-nam-2025",
+      "source_title": "QUYẾT ĐỊNH V/v Quy định về mức thu lệ phí thi và xét tuyển hồ sơ dành cho thí sinh tham dự thi môn năng khiếu ngành Thiết kế đồ hoạ năm 2025 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học phí",
+  "topic_slug": "hoc-phi",
+  "year": "2025",
+  "discovered_at": "2026-12-09T20:35:06+07:00",
+  "docx_path": "docs/hoc-phi/2025/6edc6547f67d__quyet-dinh-v-v-quy-dinh-ve-muc-thu-le-phi-thi-va-xet-tuyen-ho-so.docx",
+  "meta_path": "docs/hoc-phi/2025/6edc6547f67d__quyet-dinh-v-v-quy-dinh-ve-muc-thu-le-phi-thi-va-xet-tuyen-ho-so.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1BF29VdHVB621_g8CZLw6UYPvl-h32I1O",
+  "final_url": "https://drive.usercontent.google.com/download?id=1BF29VdHVB621_g8CZLw6UYPvl-h32I1O&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T06:44:01+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pdf2docx_low_text_length",
+  "error": ""
+}

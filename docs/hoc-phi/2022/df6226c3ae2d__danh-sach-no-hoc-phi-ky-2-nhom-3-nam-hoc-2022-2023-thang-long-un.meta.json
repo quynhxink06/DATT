@@ -1,0 +1,29 @@
+{
+  "doc_id": "df6226c3ae2d",
+  "drive_kind": "gsheet",
+  "drive_file_id": "1toosvYTl-cIfckFMWyGe-d7jJ4__aQh9",
+  "target_url": "https://docs.google.com/spreadsheets/d/1toosvYTl-cIfckFMWyGe-d7jJ4__aQh9/edit?usp=share_link&ouid=112771084637634554364&rtpof=true&sd=true",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/danh-sach-no-hoc-phi-ky-2-nhom-3-nam-hoc-2022-2023",
+  "source_title": "DANH SÁCH NỢ HỌC PHÍ KỲ 2 NHÓM 3 NĂM HỌC 2022-2023 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/danh-sach-no-hoc-phi-ky-2-nhom-3-nam-hoc-2022-2023",
+      "source_title": "DANH SÁCH NỢ HỌC PHÍ KỲ 2 NHÓM 3 NĂM HỌC 2022-2023 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học phí",
+  "topic_slug": "hoc-phi",
+  "year": "2022",
+  "discovered_at": "2026-12-09T22:26:44+07:00",
+  "docx_path": "docs/hoc-phi/2022/df6226c3ae2d__danh-sach-no-hoc-phi-ky-2-nhom-3-nam-hoc-2022-2023-thang-long-un.docx",
+  "meta_path": "docs/hoc-phi/2022/df6226c3ae2d__danh-sach-no-hoc-phi-ky-2-nhom-3-nam-hoc-2022-2023-thang-long-un.meta.json",
+  "download_url": "https://docs.google.com/spreadsheets/d/1toosvYTl-cIfckFMWyGe-d7jJ4__aQh9/export?format=xlsx",
+  "final_url": "https://doc-0s-9c-sheets.googleusercontent.com/export/3ropqptqom1b57lc45egbob1oo/g0e8va7lr2e02jsc6nmlhud2f4/1796869385000/112771084637634554364/*/1toosvYTl-cIfckFMWyGe-d7jJ4__aQh9?format=xlsx",
+  "detected_type": "xlsx",
+  "converted_at": "2026-12-10T09:23:06+07:00",
+  "status": "ok",
+  "extraction_method": "openpyxl_to_docx",
+  "error": ""
+}

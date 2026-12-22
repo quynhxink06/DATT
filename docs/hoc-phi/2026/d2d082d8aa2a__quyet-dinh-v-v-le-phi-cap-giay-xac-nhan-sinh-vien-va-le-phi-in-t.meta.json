@@ -1,0 +1,29 @@
+{
+  "doc_id": "d2d082d8aa2a",
+  "drive_kind": "drive_file",
+  "drive_file_id": "10Qh7r8q7k3k_YTmPeF1YobLCq_yrusrT",
+  "target_url": "https://drive.google.com/file/d/10Qh7r8q7k3k_YTmPeF1YobLCq_yrusrT/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-v-v-le-phi-cap-giay-xac-nhan-sinh-vien-va-le-phi-in-the-sinh-vien",
+  "source_title": "QUYẾT ĐỊNH V/v lệ phí cấp giấy xác nhận sinh viên và lệ phí in thẻ sinh viên - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-v-v-le-phi-cap-giay-xac-nhan-sinh-vien-va-le-phi-in-the-sinh-vien",
+      "source_title": "QUYẾT ĐỊNH V/v lệ phí cấp giấy xác nhận sinh viên và lệ phí in thẻ sinh viên - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "quy chế",
+  "topic_slug": "hoc-phi",
+  "year": "2026",
+  "discovered_at": "2026-12-08T23:45:00+07:00",
+  "docx_path": "docs/hoc-phi/2026/d2d082d8aa2a__quyet-dinh-v-v-le-phi-cap-giay-xac-nhan-sinh-vien-va-le-phi-in-t.docx",
+  "meta_path": "docs/hoc-phi/2026/d2d082d8aa2a__quyet-dinh-v-v-le-phi-cap-giay-xac-nhan-sinh-vien-va-le-phi-in-t.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=10Qh7r8q7k3k_YTmPeF1YobLCq_yrusrT",
+  "final_url": "https://drive.usercontent.google.com/download?id=10Qh7r8q7k3k_YTmPeF1YobLCq_yrusrT&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-09T21:47:17+07:00",
+  "status": "ok",
+  "extraction_method": "pdf2docx",
+  "error": ""
+}

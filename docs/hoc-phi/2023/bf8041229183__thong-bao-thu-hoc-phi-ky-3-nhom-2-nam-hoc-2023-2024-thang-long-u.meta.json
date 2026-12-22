@@ -1,0 +1,29 @@
+{
+  "doc_id": "bf8041229183",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1koCYP_LZmpGxaUo4CjCsp4_RoeFVuj8p",
+  "target_url": "https://drive.google.com/file/d/1koCYP_LZmpGxaUo4CjCsp4_RoeFVuj8p/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-thu-hoc-phi-ky-3-nhom-2-nam-hoc-2023-2024",
+  "source_title": "THÔNG BÁO THU HỌC PHÍ KỲ 3 NHÓM 2 NĂM HỌC 2023 - 2024 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-thu-hoc-phi-ky-3-nhom-2-nam-hoc-2023-2024",
+      "source_title": "THÔNG BÁO THU HỌC PHÍ KỲ 3 NHÓM 2 NĂM HỌC 2023 - 2024 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học phí",
+  "topic_slug": "hoc-phi",
+  "year": "2023",
+  "discovered_at": "2026-12-09T21:35:55+07:00",
+  "docx_path": "docs/hoc-phi/2023/bf8041229183__thong-bao-thu-hoc-phi-ky-3-nhom-2-nam-hoc-2023-2024-thang-long-u.docx",
+  "meta_path": "docs/hoc-phi/2023/bf8041229183__thong-bao-thu-hoc-phi-ky-3-nhom-2-nam-hoc-2023-2024-thang-long-u.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1koCYP_LZmpGxaUo4CjCsp4_RoeFVuj8p",
+  "final_url": "https://drive.usercontent.google.com/download?id=1koCYP_LZmpGxaUo4CjCsp4_RoeFVuj8p&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T08:33:48+07:00",
+  "status": "ok",
+  "extraction_method": "pdf2docx",
+  "error": ""
+}

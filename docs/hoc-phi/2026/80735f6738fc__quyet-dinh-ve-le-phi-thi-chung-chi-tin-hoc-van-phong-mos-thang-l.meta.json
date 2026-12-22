@@ -1,0 +1,29 @@
+{
+  "doc_id": "80735f6738fc",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1tXF-ptXAiX2yJ0sYpqB8GkhiVhSD3hFJ",
+  "target_url": "https://drive.google.com/file/d/1tXF-ptXAiX2yJ0sYpqB8GkhiVhSD3hFJ/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-ve-le-phi-thi-chung-chi-tin-hoc-van-phong-mos",
+  "source_title": "QUYẾT ĐỊNH Về Lệ phí thi chứng chỉ tin học văn phòng MOS - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-ve-le-phi-thi-chung-chi-tin-hoc-van-phong-mos",
+      "source_title": "QUYẾT ĐỊNH Về Lệ phí thi chứng chỉ tin học văn phòng MOS - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "hoc-phi",
+  "year": "2026",
+  "discovered_at": "2026-12-09T00:31:00+07:00",
+  "docx_path": "docs/hoc-phi/2026/80735f6738fc__quyet-dinh-ve-le-phi-thi-chung-chi-tin-hoc-van-phong-mos-thang-l.docx",
+  "meta_path": "docs/hoc-phi/2026/80735f6738fc__quyet-dinh-ve-le-phi-thi-chung-chi-tin-hoc-van-phong-mos-thang-l.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1tXF-ptXAiX2yJ0sYpqB8GkhiVhSD3hFJ",
+  "final_url": "https://drive.usercontent.google.com/download?id=1tXF-ptXAiX2yJ0sYpqB8GkhiVhSD3hFJ&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T06:36:56+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pdf2docx_low_text_length",
+  "error": ""
+}

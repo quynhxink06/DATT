@@ -1,0 +1,29 @@
+{
+  "doc_id": "25860b991257",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1suBKiBUtCz9fN5a2RA0vZwg151kTDzmU",
+  "target_url": "https://drive.google.com/file/d/1suBKiBUtCz9fN5a2RA0vZwg151kTDzmU/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-thay-doi-lich-thi-tuyen-sinh-thac-si-2021",
+  "source_title": "Thông báo Thay đổi lịch thi tuyển sinh Thạc sĩ 2021 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-thay-doi-lich-thi-tuyen-sinh-thac-si-2021",
+      "source_title": "Thông báo Thay đổi lịch thi tuyển sinh Thạc sĩ 2021 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "thi-va-danh-gia",
+  "year": "2021",
+  "discovered_at": "2026-12-09T23:36:38+07:00",
+  "docx_path": "docs/thi-va-danh-gia/2021/25860b991257__thong-bao-thay-doi-lich-thi-tuyen-sinh-thac-si-2021-thang-long-u.docx",
+  "meta_path": "docs/thi-va-danh-gia/2021/25860b991257__thong-bao-thay-doi-lich-thi-tuyen-sinh-thac-si-2021-thang-long-u.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1suBKiBUtCz9fN5a2RA0vZwg151kTDzmU",
+  "final_url": "https://drive.usercontent.google.com/download?id=1suBKiBUtCz9fN5a2RA0vZwg151kTDzmU&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T09:42:16+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pdf2docx_low_text_length",
+  "error": ""
+}

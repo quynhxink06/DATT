@@ -1,0 +1,33 @@
+{
+  "doc_id": "a43ae9e60d6a",
+  "drive_kind": "drive_file",
+  "drive_file_id": "139nU9A36Yla5Ix7O2nZhHdlDWrS3lCfA",
+  "target_url": "https://drive.google.com/file/d/139nU9A36Yla5Ix7O2nZhHdlDWrS3lCfA/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-thi-vuot-cap-tieng-anh-quy-doi-diem-thi-va-xep-lop-hoc-phan-tieng-anh-188",
+  "source_title": "THÔNG BÁO Thi vượt cấp Tiếng Anh, quy đổi điểm thi và xếp lớp học phần tiếng Anh - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-thi-vuot-cap-tieng-anh-quy-doi-diem-thi-va-xep-lop-hoc-phan-tieng-anh-188",
+      "source_title": "THÔNG BÁO Thi vượt cấp Tiếng Anh, quy đổi điểm thi và xếp lớp học phần tiếng Anh - Thang Long University"
+    },
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-thi-vuot-cap-tieng-anh-quy-doi-diem-thi-va-xep-lop-hoc-phan-tieng-anh",
+      "source_title": "THÔNG BÁO Thi vượt cấp Tiếng Anh, quy đổi điểm thi và xếp lớp học phần tiếng Anh - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "thi-va-danh-gia",
+  "year": "2026",
+  "discovered_at": "2026-12-10T00:01:14+07:00",
+  "docx_path": "docs/thi-va-danh-gia/2026/a43ae9e60d6a__thong-bao-thi-vuot-cap-tieng-anh-quy-doi-diem-thi-va-xep-lop-hoc.docx",
+  "meta_path": "docs/thi-va-danh-gia/2026/a43ae9e60d6a__thong-bao-thi-vuot-cap-tieng-anh-quy-doi-diem-thi-va-xep-lop-hoc.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=139nU9A36Yla5Ix7O2nZhHdlDWrS3lCfA",
+  "final_url": "https://drive.usercontent.google.com/download?id=139nU9A36Yla5Ix7O2nZhHdlDWrS3lCfA&export=download",
+  "detected_type": "docx",
+  "converted_at": "2026-12-10T09:59:55+07:00",
+  "status": "ok",
+  "extraction_method": "direct_docx",
+  "error": ""
+}

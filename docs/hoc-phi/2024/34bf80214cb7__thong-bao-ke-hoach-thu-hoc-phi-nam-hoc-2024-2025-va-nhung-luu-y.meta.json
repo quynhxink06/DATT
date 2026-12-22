@@ -1,0 +1,29 @@
+{
+  "doc_id": "34bf80214cb7",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1pXuhW15RgzO_qsIYbe7sh8pihOFB9QMi",
+  "target_url": "https://drive.google.com/file/d/1pXuhW15RgzO_qsIYbe7sh8pihOFB9QMi/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-ke-hoach-thu-hoc-phi-nam-hoc-2024-2025-va-nhung-luu-y-quan-trong",
+  "source_title": "THÔNG BÁO Kế hoạch thu học phí năm học 2024 - 2025 và những lưu ý quan trọng - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-ke-hoach-thu-hoc-phi-nam-hoc-2024-2025-va-nhung-luu-y-quan-trong",
+      "source_title": "THÔNG BÁO Kế hoạch thu học phí năm học 2024 - 2025 và những lưu ý quan trọng - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học phí",
+  "topic_slug": "hoc-phi",
+  "year": "2024",
+  "discovered_at": "2026-12-09T21:28:52+07:00",
+  "docx_path": "docs/hoc-phi/2024/34bf80214cb7__thong-bao-ke-hoach-thu-hoc-phi-nam-hoc-2024-2025-va-nhung-luu-y.docx",
+  "meta_path": "docs/hoc-phi/2024/34bf80214cb7__thong-bao-ke-hoach-thu-hoc-phi-nam-hoc-2024-2025-va-nhung-luu-y.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1pXuhW15RgzO_qsIYbe7sh8pihOFB9QMi",
+  "final_url": "https://drive.usercontent.google.com/download?id=1pXuhW15RgzO_qsIYbe7sh8pihOFB9QMi&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T08:30:13+07:00",
+  "status": "ok",
+  "extraction_method": "pdf2docx",
+  "error": ""
+}

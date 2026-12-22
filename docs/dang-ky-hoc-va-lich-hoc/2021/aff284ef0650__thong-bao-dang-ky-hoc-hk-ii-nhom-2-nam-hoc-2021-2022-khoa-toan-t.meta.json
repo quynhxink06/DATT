@@ -1,0 +1,29 @@
+{
+  "doc_id": "aff284ef0650",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1vqk4T6HjEkpYkPZEG81tGJbiDtPgv3-3",
+  "target_url": "https://drive.google.com/file/d/1vqk4T6HjEkpYkPZEG81tGJbiDtPgv3-3/preview",
+  "target_title": "Legacy embedded document",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-dang-ky-hoc-hk-ii-nhom-2-nam-hoc-2021-2022-khoa-toan-tin-khoa-kh-suc-khoe-khoa-khxh-va-nhan-van-khoa-thanh-nhac-khoa-33-khoa-kinh-te-quan-ly-khoa-du-lich-khoa-ngoai-ngu-khoa-33",
+  "source_title": "THÔNG BÁO Đăng ký học HK II, nhóm 2, năm học 2021 - 2022 (khoa Toán – Tin, khoa KH Sức khỏe, khoa KHXH và Nhân văn, khoa Thanh nhạc khóa ≤ 33; Khoa Kinh tế - Quản lý, khoa Du lịch, khoa Ngoại ngữ khóa 33) - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-dang-ky-hoc-hk-ii-nhom-2-nam-hoc-2021-2022-khoa-toan-tin-khoa-kh-suc-khoe-khoa-khxh-va-nhan-van-khoa-thanh-nhac-khoa-33-khoa-kinh-te-quan-ly-khoa-du-lich-khoa-ngoai-ngu-khoa-33",
+      "source_title": "THÔNG BÁO Đăng ký học HK II, nhóm 2, năm học 2021 - 2022 (khoa Toán – Tin, khoa KH Sức khỏe, khoa KHXH và Nhân văn, khoa Thanh nhạc khóa ≤ 33; Khoa Kinh tế - Quản lý, khoa Du lịch, khoa Ngoại ngữ khóa 33) - Thang Long University"
+    }
+  ],
+  "link_type": "document",
+  "topic": "học vụ",
+  "topic_slug": "dang-ky-hoc-va-lich-hoc",
+  "year": "2021",
+  "discovered_at": "2026-12-09T23:15:11+07:00",
+  "docx_path": "docs/dang-ky-hoc-va-lich-hoc/2021/aff284ef0650__thong-bao-dang-ky-hoc-hk-ii-nhom-2-nam-hoc-2021-2022-khoa-toan-t.docx",
+  "meta_path": "docs/dang-ky-hoc-va-lich-hoc/2021/aff284ef0650__thong-bao-dang-ky-hoc-hk-ii-nhom-2-nam-hoc-2021-2022-khoa-toan-t.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1vqk4T6HjEkpYkPZEG81tGJbiDtPgv3-3",
+  "final_url": "https://drive.usercontent.google.com/download?id=1vqk4T6HjEkpYkPZEG81tGJbiDtPgv3-3&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T08:58:15+07:00",
+  "status": "ok",
+  "extraction_method": "pdf2docx",
+  "error": ""
+}

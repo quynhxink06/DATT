@@ -1,0 +1,29 @@
+{
+  "doc_id": "5a9b86ed9ed4",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1_ai1c66eC1SNrmESxtSrmEm2rFhgdqW2",
+  "target_url": "https://drive.google.com/file/d/1_ai1c66eC1SNrmESxtSrmEm2rFhgdqW2/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-ban-hanh-chuong-trinh-dao-tao-dai-hoc-he-chinh-quy-theo-he-thong-tin-chi-nam-2018",
+  "source_title": "Quyết định Ban hành chương trình đào tạo đại học hệ chính quy theo hệ thống tín chỉ (năm 2018) - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-ban-hanh-chuong-trinh-dao-tao-dai-hoc-he-chinh-quy-theo-he-thong-tin-chi-nam-2018",
+      "source_title": "Quyết định Ban hành chương trình đào tạo đại học hệ chính quy theo hệ thống tín chỉ (năm 2018) - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "quy chế",
+  "topic_slug": "dang-ky-hoc-va-lich-hoc",
+  "year": "2018",
+  "discovered_at": "2026-12-10T00:19:27+07:00",
+  "docx_path": "docs/dang-ky-hoc-va-lich-hoc/2018/5a9b86ed9ed4__quyet-dinh-ban-hanh-chuong-trinh-dao-tao-dai-hoc-he-chinh-quy-th.docx",
+  "meta_path": "docs/dang-ky-hoc-va-lich-hoc/2018/5a9b86ed9ed4__quyet-dinh-ban-hanh-chuong-trinh-dao-tao-dai-hoc-he-chinh-quy-th.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1_ai1c66eC1SNrmESxtSrmEm2rFhgdqW2",
+  "final_url": "https://drive.usercontent.google.com/download?id=1_ai1c66eC1SNrmESxtSrmEm2rFhgdqW2&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T10:45:48+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pdf2docx_low_text_length",
+  "error": ""
+}

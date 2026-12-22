@@ -1,0 +1,29 @@
+{
+  "doc_id": "8bf1bd1ecfeb",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1gYw-q8zqB5ldSdY8oDbG0g_i_rdLyDeG",
+  "target_url": "https://drive.google.com/file/d/1gYw-q8zqB5ldSdY8oDbG0g_i_rdLyDeG/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-v-v-dang-ky-hoc-thi-cac-hoc-phan-giao-duc-quoc-phong-an-ninh-danh-cho-sinh-vien-khoa-k34",
+  "source_title": "THÔNG BÁO V/v Đăng ký học, thi các học phần Giáo dục Quốc phòng & An ninh Dành cho sinh viên khóa K34 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-v-v-dang-ky-hoc-thi-cac-hoc-phan-giao-duc-quoc-phong-an-ninh-danh-cho-sinh-vien-khoa-k34",
+      "source_title": "THÔNG BÁO V/v Đăng ký học, thi các học phần Giáo dục Quốc phòng & An ninh Dành cho sinh viên khóa K34 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "dang-ky-hoc-va-lich-hoc",
+  "year": "2026",
+  "discovered_at": "2026-12-09T22:41:59+07:00",
+  "docx_path": "docs/dang-ky-hoc-va-lich-hoc/2026/8bf1bd1ecfeb__thong-bao-v-v-dang-ky-hoc-thi-cac-hoc-phan-giao-duc-quoc-phong-a.docx",
+  "meta_path": "docs/dang-ky-hoc-va-lich-hoc/2026/8bf1bd1ecfeb__thong-bao-v-v-dang-ky-hoc-thi-cac-hoc-phan-giao-duc-quoc-phong-a.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1gYw-q8zqB5ldSdY8oDbG0g_i_rdLyDeG",
+  "final_url": "https://drive.usercontent.google.com/download?id=1gYw-q8zqB5ldSdY8oDbG0g_i_rdLyDeG&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T06:57:02+07:00",
+  "status": "ok",
+  "extraction_method": "pdf2docx",
+  "error": ""
+}

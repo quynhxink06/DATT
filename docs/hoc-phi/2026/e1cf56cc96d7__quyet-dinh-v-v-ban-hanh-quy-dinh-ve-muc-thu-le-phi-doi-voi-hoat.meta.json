@@ -1,0 +1,29 @@
+{
+  "doc_id": "e1cf56cc96d7",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1sZZctPbC9aF36k9462sY05SGHY27KxU8",
+  "target_url": "https://drive.google.com/file/d/1sZZctPbC9aF36k9462sY05SGHY27KxU8/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-v-v-ban-hanh-quy-dinh-ve-muc-thu-le-phi-doi-voi-hoat-dong-dao-tao-trinh-do-tien-si-cua-truong-dai-hoc-thang-long",
+  "source_title": "QUYẾT ĐỊNH V/v Ban hành quy định về mức thu lệ phí đối với hoạt động đào tạo trình độ Tiến sĩ của Trường Đại học Thăng Long",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-v-v-ban-hanh-quy-dinh-ve-muc-thu-le-phi-doi-voi-hoat-dong-dao-tao-trinh-do-tien-si-cua-truong-dai-hoc-thang-long",
+      "source_title": "QUYẾT ĐỊNH V/v Ban hành quy định về mức thu lệ phí đối với hoạt động đào tạo trình độ Tiến sĩ của Trường Đại học Thăng Long"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "hoc-phi",
+  "year": "2026",
+  "discovered_at": "2026-12-09T00:34:00+07:00",
+  "docx_path": "docs/hoc-phi/2026/e1cf56cc96d7__quyet-dinh-v-v-ban-hanh-quy-dinh-ve-muc-thu-le-phi-doi-voi-hoat.docx",
+  "meta_path": "docs/hoc-phi/2026/e1cf56cc96d7__quyet-dinh-v-v-ban-hanh-quy-dinh-ve-muc-thu-le-phi-doi-voi-hoat.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1sZZctPbC9aF36k9462sY05SGHY27KxU8",
+  "final_url": "https://drive.usercontent.google.com/download?id=1sZZctPbC9aF36k9462sY05SGHY27KxU8&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-09T23:02:04+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pdf2docx_low_text_length",
+  "error": ""
+}

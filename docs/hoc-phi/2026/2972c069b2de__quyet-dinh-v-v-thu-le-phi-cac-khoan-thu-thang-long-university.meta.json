@@ -1,0 +1,29 @@
+{
+  "doc_id": "2972c069b2de",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1lYLplil79GCkuKySEkux1Kc6Q-qt8qp9",
+  "target_url": "https://drive.google.com/file/d/1lYLplil79GCkuKySEkux1Kc6Q-qt8qp9/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-v-v-thu-le-phi-cac-khoan-thu",
+  "source_title": "QUYẾT ĐỊNH V/v Thu lệ phí các khoản thu - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-v-v-thu-le-phi-cac-khoan-thu",
+      "source_title": "QUYẾT ĐỊNH V/v Thu lệ phí các khoản thu - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học phí",
+  "topic_slug": "hoc-phi",
+  "year": "2026",
+  "discovered_at": "2026-12-09T21:15:42+07:00",
+  "docx_path": "docs/hoc-phi/2026/2972c069b2de__quyet-dinh-v-v-thu-le-phi-cac-khoan-thu-thang-long-university.docx",
+  "meta_path": "docs/hoc-phi/2026/2972c069b2de__quyet-dinh-v-v-thu-le-phi-cac-khoan-thu-thang-long-university.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1lYLplil79GCkuKySEkux1Kc6Q-qt8qp9",
+  "final_url": "https://drive.usercontent.google.com/download?id=1lYLplil79GCkuKySEkux1Kc6Q-qt8qp9&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T08:15:14+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pdf2docx_low_text_length",
+  "error": ""
+}

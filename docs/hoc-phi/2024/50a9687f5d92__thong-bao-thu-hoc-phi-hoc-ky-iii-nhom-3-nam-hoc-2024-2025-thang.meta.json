@@ -1,0 +1,29 @@
+{
+  "doc_id": "50a9687f5d92",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1hNtDjjdZ6f5sGCECT_g9MkPYkYLHScvh",
+  "target_url": "https://drive.google.com/file/d/1hNtDjjdZ6f5sGCECT_g9MkPYkYLHScvh/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-thu-hoc-phi-hoc-ky-iii-nhom-3-nam-hoc-2024-2025",
+  "source_title": "THÔNG BÁO Thu học phí học kỳ III, nhóm 3, năm học 2024 - 2025 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-thu-hoc-phi-hoc-ky-iii-nhom-3-nam-hoc-2024-2025",
+      "source_title": "THÔNG BÁO Thu học phí học kỳ III, nhóm 3, năm học 2024 - 2025 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học phí",
+  "topic_slug": "hoc-phi",
+  "year": "2024",
+  "discovered_at": "2026-12-09T20:36:34+07:00",
+  "docx_path": "docs/hoc-phi/2024/50a9687f5d92__thong-bao-thu-hoc-phi-hoc-ky-iii-nhom-3-nam-hoc-2024-2025-thang.docx",
+  "meta_path": "docs/hoc-phi/2024/50a9687f5d92__thong-bao-thu-hoc-phi-hoc-ky-iii-nhom-3-nam-hoc-2024-2025-thang.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1hNtDjjdZ6f5sGCECT_g9MkPYkYLHScvh",
+  "final_url": "https://drive.usercontent.google.com/download?id=1hNtDjjdZ6f5sGCECT_g9MkPYkYLHScvh&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T06:47:25+07:00",
+  "status": "ok",
+  "extraction_method": "pdf2docx",
+  "error": ""
+}

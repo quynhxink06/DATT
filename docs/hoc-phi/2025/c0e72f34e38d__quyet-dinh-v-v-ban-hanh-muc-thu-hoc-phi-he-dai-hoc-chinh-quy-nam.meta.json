@@ -1,0 +1,29 @@
+{
+  "doc_id": "c0e72f34e38d",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1MNDqsN6ZAcf14HLyxmFdm3zW7_PKIdAE",
+  "target_url": "https://drive.google.com/file/d/1MNDqsN6ZAcf14HLyxmFdm3zW7_PKIdAE/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-v-v-ban-hanh-muc-thu-hoc-phi-he-dai-hoc-chinh-quy-nam-hoc-2025-2026",
+  "source_title": "QUYẾT ĐỊNH V/v Ban hành mức thu học phí hệ đại học chính quy năm học 2025 - 2026 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-v-v-ban-hanh-muc-thu-hoc-phi-he-dai-hoc-chinh-quy-nam-hoc-2025-2026",
+      "source_title": "QUYẾT ĐỊNH V/v Ban hành mức thu học phí hệ đại học chính quy năm học 2025 - 2026 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học phí",
+  "topic_slug": "hoc-phi",
+  "year": "2025",
+  "discovered_at": "2026-12-09T20:31:05+07:00",
+  "docx_path": "docs/hoc-phi/2025/c0e72f34e38d__quyet-dinh-v-v-ban-hanh-muc-thu-hoc-phi-he-dai-hoc-chinh-quy-nam.docx",
+  "meta_path": "docs/hoc-phi/2025/c0e72f34e38d__quyet-dinh-v-v-ban-hanh-muc-thu-hoc-phi-he-dai-hoc-chinh-quy-nam.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1MNDqsN6ZAcf14HLyxmFdm3zW7_PKIdAE",
+  "final_url": "https://drive.usercontent.google.com/download?id=1MNDqsN6ZAcf14HLyxmFdm3zW7_PKIdAE&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T06:40:18+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pdf2docx_low_text_length",
+  "error": ""
+}

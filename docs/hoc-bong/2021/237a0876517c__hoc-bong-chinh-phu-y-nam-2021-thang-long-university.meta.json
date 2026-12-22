@@ -1,0 +1,29 @@
+{
+  "doc_id": "237a0876517c",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1m1LJk9YpqOLpVzGWalzsSvpZ4y_3CDyX",
+  "target_url": "https://drive.google.com/file/d/1m1LJk9YpqOLpVzGWalzsSvpZ4y_3CDyX/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/hoc-bong-chinh-phu-y-nam-2021",
+  "source_title": "HỌC BỔNG CHÍNH PHỦ Ý NĂM 2021 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/hoc-bong-chinh-phu-y-nam-2021",
+      "source_title": "HỌC BỔNG CHÍNH PHỦ Ý NĂM 2021 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học bổng",
+  "topic_slug": "hoc-bong",
+  "year": "2021",
+  "discovered_at": "2026-12-09T23:30:12+07:00",
+  "docx_path": "docs/hoc-bong/2021/237a0876517c__hoc-bong-chinh-phu-y-nam-2021-thang-long-university.docx",
+  "meta_path": "docs/hoc-bong/2021/237a0876517c__hoc-bong-chinh-phu-y-nam-2021-thang-long-university.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1m1LJk9YpqOLpVzGWalzsSvpZ4y_3CDyX",
+  "final_url": "https://drive.usercontent.google.com/download?id=1m1LJk9YpqOLpVzGWalzsSvpZ4y_3CDyX&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T09:39:52+07:00",
+  "status": "ok",
+  "extraction_method": "pdf2docx",
+  "error": ""
+}

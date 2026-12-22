@@ -1,0 +1,29 @@
+{
+  "doc_id": "c627885156b8",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1DXg3uA6hKtU0uKIFXRtttan3KrUA5-eV",
+  "target_url": "https://drive.google.com/file/d/1DXg3uA6hKtU0uKIFXRtttan3KrUA5-eV/preview",
+  "target_title": "Legacy embedded document",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/ban-mo-ta-chuong-trinh-dao-tao-va-de-cuong-chi-tiet-hoc-phan-nganh-luat-kinh-te-2019",
+  "source_title": "Bản mô tả Chương trình đào tạo và đề cương chi tiết học phần ngành Luật Kinh tế 2019 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/ban-mo-ta-chuong-trinh-dao-tao-va-de-cuong-chi-tiet-hoc-phan-nganh-luat-kinh-te-2019",
+      "source_title": "Bản mô tả Chương trình đào tạo và đề cương chi tiết học phần ngành Luật Kinh tế 2019 - Thang Long University"
+    }
+  ],
+  "link_type": "document",
+  "topic": "học vụ",
+  "topic_slug": "dang-ky-hoc-va-lich-hoc",
+  "year": "2019",
+  "discovered_at": "2026-12-10T00:16:17+07:00",
+  "docx_path": "docs/dang-ky-hoc-va-lich-hoc/2019/c627885156b8__ban-mo-ta-chuong-trinh-dao-tao-va-de-cuong-chi-tiet-hoc-phan-nga.docx",
+  "meta_path": "docs/dang-ky-hoc-va-lich-hoc/2019/c627885156b8__ban-mo-ta-chuong-trinh-dao-tao-va-de-cuong-chi-tiet-hoc-phan-nga.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1DXg3uA6hKtU0uKIFXRtttan3KrUA5-eV",
+  "final_url": "https://drive.usercontent.google.com/download?id=1DXg3uA6hKtU0uKIFXRtttan3KrUA5-eV&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T10:11:36+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pdf2docx_low_text_length",
+  "error": ""
+}

@@ -1,0 +1,29 @@
+{
+  "doc_id": "3c9939f92ace",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1unldMiiTDvTk8Q0OrL6seg6qJx5uN-cz",
+  "target_url": "https://drive.google.com/file/d/1unldMiiTDvTk8Q0OrL6seg6qJx5uN-cz/preview",
+  "target_title": "Legacy embedded document",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-v-v-thi-lai-cac-hoc-phan-gdqp-an-hp1-hp2-hp3-danh-cho-sinh-vien-khoa-k33",
+  "source_title": "THÔNG BÁO V/v Thi lại các học phần GDQP AN: HP1, HP2, HP3 dành cho sinh viên khóa < K33 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-v-v-thi-lai-cac-hoc-phan-gdqp-an-hp1-hp2-hp3-danh-cho-sinh-vien-khoa-k33",
+      "source_title": "THÔNG BÁO V/v Thi lại các học phần GDQP AN: HP1, HP2, HP3 dành cho sinh viên khóa < K33 - Thang Long University"
+    }
+  ],
+  "link_type": "document",
+  "topic": "học vụ",
+  "topic_slug": "dang-ky-hoc-va-lich-hoc",
+  "year": "2026",
+  "discovered_at": "2026-12-09T23:00:04+07:00",
+  "docx_path": "docs/dang-ky-hoc-va-lich-hoc/2026/3c9939f92ace__thong-bao-v-v-thi-lai-cac-hoc-phan-gdqp-an-hp1-hp2-hp3-danh-cho.docx",
+  "meta_path": "docs/dang-ky-hoc-va-lich-hoc/2026/3c9939f92ace__thong-bao-v-v-thi-lai-cac-hoc-phan-gdqp-an-hp1-hp2-hp3-danh-cho.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1unldMiiTDvTk8Q0OrL6seg6qJx5uN-cz",
+  "final_url": "https://drive.usercontent.google.com/download?id=1unldMiiTDvTk8Q0OrL6seg6qJx5uN-cz&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T08:32:11+07:00",
+  "status": "ok",
+  "extraction_method": "pdf2docx",
+  "error": ""
+}

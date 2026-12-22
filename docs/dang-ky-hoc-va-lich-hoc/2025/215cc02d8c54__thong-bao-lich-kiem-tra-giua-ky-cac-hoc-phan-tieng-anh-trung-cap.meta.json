@@ -1,0 +1,29 @@
+{
+  "doc_id": "215cc02d8c54",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1DLCrYnWzia2qVAF5HefhLBPysOZOXuoS",
+  "target_url": "https://drive.google.com/file/d/1DLCrYnWzia2qVAF5HefhLBPysOZOXuoS/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-lich-kiem-tra-giua-ky-cac-hoc-phan-tieng-anh-trung-cap-1-2-3-hoc-ki-i-nam-hoc-2025-2026",
+  "source_title": "THÔNG BÁO Lịch kiểm tra giữa kỳ các học phần Tiếng Anh trung cấp 1, 2, 3 học kì I, năm học 2025 - 2026",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-lich-kiem-tra-giua-ky-cac-hoc-phan-tieng-anh-trung-cap-1-2-3-hoc-ki-i-nam-hoc-2025-2026",
+      "source_title": "THÔNG BÁO Lịch kiểm tra giữa kỳ các học phần Tiếng Anh trung cấp 1, 2, 3 học kì I, năm học 2025 - 2026"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "dang-ky-hoc-va-lich-hoc",
+  "year": "2025",
+  "discovered_at": "2026-12-09T00:27:00+07:00",
+  "docx_path": "docs/dang-ky-hoc-va-lich-hoc/2025/215cc02d8c54__thong-bao-lich-kiem-tra-giua-ky-cac-hoc-phan-tieng-anh-trung-cap.docx",
+  "meta_path": "docs/dang-ky-hoc-va-lich-hoc/2025/215cc02d8c54__thong-bao-lich-kiem-tra-giua-ky-cac-hoc-phan-tieng-anh-trung-cap.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1DLCrYnWzia2qVAF5HefhLBPysOZOXuoS",
+  "final_url": "https://drive.usercontent.google.com/download?id=1DLCrYnWzia2qVAF5HefhLBPysOZOXuoS&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-09T22:33:25+07:00",
+  "status": "ok",
+  "extraction_method": "pdf2docx",
+  "error": ""
+}

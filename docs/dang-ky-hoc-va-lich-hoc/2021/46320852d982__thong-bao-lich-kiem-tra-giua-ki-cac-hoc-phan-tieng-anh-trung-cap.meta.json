@@ -1,0 +1,29 @@
+{
+  "doc_id": "46320852d982",
+  "drive_kind": "gsheet",
+  "drive_file_id": "121biI3pDyfskrt05WkHmQVuaIi2m5zSB",
+  "target_url": "https://docs.google.com/spreadsheets/d/121biI3pDyfskrt05WkHmQVuaIi2m5zSB/",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-lich-kiem-tra-giua-ki-cac-hoc-phan-tieng-anh-trung-cap-1-2-3-hoc-ky-i-nhom-2-nam-hoc-2021-2022",
+  "source_title": "THÔNG BÁO Lịch kiểm tra giữa kì các học phần Tiếng Anh trung cấp 1, 2, 3 Học kỳ I, nhóm 2, năm học 2021 - 2022 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-lich-kiem-tra-giua-ki-cac-hoc-phan-tieng-anh-trung-cap-1-2-3-hoc-ky-i-nhom-2-nam-hoc-2021-2022",
+      "source_title": "THÔNG BÁO Lịch kiểm tra giữa kì các học phần Tiếng Anh trung cấp 1, 2, 3 Học kỳ I, nhóm 2, năm học 2021 - 2022 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "dang-ky-hoc-va-lich-hoc",
+  "year": "2021",
+  "discovered_at": "2026-12-09T23:20:13+07:00",
+  "docx_path": "docs/dang-ky-hoc-va-lich-hoc/2021/46320852d982__thong-bao-lich-kiem-tra-giua-ki-cac-hoc-phan-tieng-anh-trung-cap.docx",
+  "meta_path": "docs/dang-ky-hoc-va-lich-hoc/2021/46320852d982__thong-bao-lich-kiem-tra-giua-ki-cac-hoc-phan-tieng-anh-trung-cap.meta.json",
+  "download_url": "https://docs.google.com/spreadsheets/d/121biI3pDyfskrt05WkHmQVuaIi2m5zSB/export?format=xlsx",
+  "final_url": "https://doc-0g-9c-sheets.googleusercontent.com/export/3ropqptqom1b57lc45egbob1oo/g93ncgp0c1dlii6qm93bne3bvg/1796868170000/112771084637634554364/*/121biI3pDyfskrt05WkHmQVuaIi2m5zSB?format=xlsx",
+  "detected_type": "xlsx",
+  "converted_at": "2026-12-10T09:02:50+07:00",
+  "status": "ok",
+  "extraction_method": "openpyxl_compact_text",
+  "error": ""
+}

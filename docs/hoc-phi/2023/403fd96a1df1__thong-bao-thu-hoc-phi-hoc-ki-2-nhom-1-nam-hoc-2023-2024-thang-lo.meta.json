@@ -1,0 +1,29 @@
+{
+  "doc_id": "403fd96a1df1",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1wqcn_CwMZDtAsW0BeqKCIFy9U-bGCdqV",
+  "target_url": "https://drive.google.com/file/d/1wqcn_CwMZDtAsW0BeqKCIFy9U-bGCdqV/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-thu-hoc-phi-hoc-ki-2-nhom-1-nam-hoc-2023-2024",
+  "source_title": "THÔNG BÁO Thu học phí học kì 2 nhóm 1 năm học 2023 – 2024 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-thu-hoc-phi-hoc-ki-2-nhom-1-nam-hoc-2023-2024",
+      "source_title": "THÔNG BÁO Thu học phí học kì 2 nhóm 1 năm học 2023 – 2024 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học phí",
+  "topic_slug": "hoc-phi",
+  "year": "2023",
+  "discovered_at": "2026-12-09T21:58:44+07:00",
+  "docx_path": "docs/hoc-phi/2023/403fd96a1df1__thong-bao-thu-hoc-phi-hoc-ki-2-nhom-1-nam-hoc-2023-2024-thang-lo.docx",
+  "meta_path": "docs/hoc-phi/2023/403fd96a1df1__thong-bao-thu-hoc-phi-hoc-ki-2-nhom-1-nam-hoc-2023-2024-thang-lo.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1wqcn_CwMZDtAsW0BeqKCIFy9U-bGCdqV",
+  "final_url": "https://drive.usercontent.google.com/download?id=1wqcn_CwMZDtAsW0BeqKCIFy9U-bGCdqV&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T08:53:13+07:00",
+  "status": "ok",
+  "extraction_method": "pdf2docx",
+  "error": ""
+}

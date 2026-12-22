@@ -1,0 +1,29 @@
+{
+  "doc_id": "1f24ffb92518",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1JptaQr9F2LIEtSXczhroz4G1LXa2puHv",
+  "target_url": "https://drive.google.com/file/d/1JptaQr9F2LIEtSXczhroz4G1LXa2puHv/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/de-cuong-chi-tiet-hoc-phan-trinh-do-thac-si-chuyen-nganh-y-te-cong-cong-nam-2022",
+  "source_title": "Đề cương chi tiết học phần trình độ thạc sĩ chuyên ngành Y tế công cộng năm 2022 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/de-cuong-chi-tiet-hoc-phan-trinh-do-thac-si-chuyen-nganh-y-te-cong-cong-nam-2022",
+      "source_title": "Đề cương chi tiết học phần trình độ thạc sĩ chuyên ngành Y tế công cộng năm 2022 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "dang-ky-hoc-va-lich-hoc",
+  "year": "2022",
+  "discovered_at": "2026-12-09T22:48:19+07:00",
+  "docx_path": "docs/dang-ky-hoc-va-lich-hoc/2022/1f24ffb92518__de-cuong-chi-tiet-hoc-phan-trinh-do-thac-si-chuyen-nganh-y-te-co.docx",
+  "meta_path": "docs/dang-ky-hoc-va-lich-hoc/2022/1f24ffb92518__de-cuong-chi-tiet-hoc-phan-trinh-do-thac-si-chuyen-nganh-y-te-co.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1JptaQr9F2LIEtSXczhroz4G1LXa2puHv",
+  "final_url": "https://drive.usercontent.google.com/download?id=1JptaQr9F2LIEtSXczhroz4G1LXa2puHv&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T07:08:43+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pypdf_garbage_ocr_layer(vi_ratio=0.0003,garbage=1120/58080)",
+  "error": ""
+}

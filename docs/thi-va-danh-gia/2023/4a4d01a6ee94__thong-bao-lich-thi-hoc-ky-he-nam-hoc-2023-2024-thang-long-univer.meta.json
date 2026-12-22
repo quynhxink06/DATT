@@ -1,0 +1,29 @@
+{
+  "doc_id": "4a4d01a6ee94",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1XLsflL_Pf3FmHGqrARCtxfFa6ytK-fcX",
+  "target_url": "https://drive.google.com/file/d/1XLsflL_Pf3FmHGqrARCtxfFa6ytK-fcX/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-lich-thi-hoc-ky-he-nam-hoc-2023-2024",
+  "source_title": "THÔNG BÁO Lịch thi học kỳ hè năm học 2023 - 2024 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-lich-thi-hoc-ky-he-nam-hoc-2023-2024",
+      "source_title": "THÔNG BÁO Lịch thi học kỳ hè năm học 2023 - 2024 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "thi-va-danh-gia",
+  "year": "2023",
+  "discovered_at": "2026-12-09T21:19:28+07:00",
+  "docx_path": "docs/thi-va-danh-gia/2023/4a4d01a6ee94__thong-bao-lich-thi-hoc-ky-he-nam-hoc-2023-2024-thang-long-univer.docx",
+  "meta_path": "docs/thi-va-danh-gia/2023/4a4d01a6ee94__thong-bao-lich-thi-hoc-ky-he-nam-hoc-2023-2024-thang-long-univer.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1XLsflL_Pf3FmHGqrARCtxfFa6ytK-fcX",
+  "final_url": "https://drive.usercontent.google.com/download?id=1XLsflL_Pf3FmHGqrARCtxfFa6ytK-fcX&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T08:19:52+07:00",
+  "status": "ok",
+  "extraction_method": "pdf2docx",
+  "error": ""
+}

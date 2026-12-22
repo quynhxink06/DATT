@@ -1,0 +1,29 @@
+{
+  "doc_id": "9131e654a43f",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1-hvRTI_u6Q8YI49F7YT3F-OAVDyez2eY",
+  "target_url": "https://drive.google.com/file/d/1-hvRTI_u6Q8YI49F7YT3F-OAVDyez2eY/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-ve-hoc-phi-khoa-hoc-cac-khoa-hoc-vo-thuat",
+  "source_title": "QUYẾT ĐỊNH Về học phí khóa học các khoá học Võ thuật - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-ve-hoc-phi-khoa-hoc-cac-khoa-hoc-vo-thuat",
+      "source_title": "QUYẾT ĐỊNH Về học phí khóa học các khoá học Võ thuật - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học phí",
+  "topic_slug": "hoc-phi",
+  "year": "2026",
+  "discovered_at": "2026-12-09T00:11:00+07:00",
+  "docx_path": "docs/hoc-phi/2026/9131e654a43f__quyet-dinh-ve-hoc-phi-khoa-hoc-cac-khoa-hoc-vo-thuat-thang-long.docx",
+  "meta_path": "docs/hoc-phi/2026/9131e654a43f__quyet-dinh-ve-hoc-phi-khoa-hoc-cac-khoa-hoc-vo-thuat-thang-long.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1-hvRTI_u6Q8YI49F7YT3F-OAVDyez2eY",
+  "final_url": "https://drive.usercontent.google.com/download?id=1-hvRTI_u6Q8YI49F7YT3F-OAVDyez2eY&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-09T22:09:06+07:00",
+  "status": "ok",
+  "extraction_method": "pdf2docx",
+  "error": ""
+}

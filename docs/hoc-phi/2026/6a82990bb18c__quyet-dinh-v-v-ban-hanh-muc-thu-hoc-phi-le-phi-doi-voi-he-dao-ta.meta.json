@@ -1,0 +1,29 @@
+{
+  "doc_id": "6a82990bb18c",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1mOVh4f46FRU26Q2h4n1WNsjGFIHraY2y",
+  "target_url": "https://drive.google.com/file/d/1mOVh4f46FRU26Q2h4n1WNsjGFIHraY2y/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-vv-ban-hanh-muc-thu-hoc-phi-le-phi-doi-voi-he-dao-tao-lien-thong-khoa-8-nganh-dieu-duong-cua-truong-dai-hoc-thang-long",
+  "source_title": "QUYẾT ĐỊNH V/v Ban hành mức thu học phí, lệ phí đối với hệ đào tạo liên thông Khoá 8 ngành Điều dưỡng của Trường Đại học Thăng Long - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-vv-ban-hanh-muc-thu-hoc-phi-le-phi-doi-voi-he-dao-tao-lien-thong-khoa-8-nganh-dieu-duong-cua-truong-dai-hoc-thang-long",
+      "source_title": "QUYẾT ĐỊNH V/v Ban hành mức thu học phí, lệ phí đối với hệ đào tạo liên thông Khoá 8 ngành Điều dưỡng của Trường Đại học Thăng Long - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học phí",
+  "topic_slug": "hoc-phi",
+  "year": "2026",
+  "discovered_at": "2026-12-09T00:05:00+07:00",
+  "docx_path": "docs/hoc-phi/2026/6a82990bb18c__quyet-dinh-v-v-ban-hanh-muc-thu-hoc-phi-le-phi-doi-voi-he-dao-ta.docx",
+  "meta_path": "docs/hoc-phi/2026/6a82990bb18c__quyet-dinh-v-v-ban-hanh-muc-thu-hoc-phi-le-phi-doi-voi-he-dao-ta.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1mOVh4f46FRU26Q2h4n1WNsjGFIHraY2y",
+  "final_url": "https://drive.usercontent.google.com/download?id=1mOVh4f46FRU26Q2h4n1WNsjGFIHraY2y&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-09T21:57:28+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pdf2docx_low_text_length",
+  "error": ""
+}

@@ -1,0 +1,29 @@
+{
+  "doc_id": "f92d0eac5bd0",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1kUP1ydNWuGa4Z4Z6QUQ4NrDYja28QDMR",
+  "target_url": "https://drive.google.com/file/d/1kUP1ydNWuGa4Z4Z6QUQ4NrDYja28QDMR/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-v-v-le-phi-xet-chuyen-doi-diem-va-tin-chi-danh-cho-sinh-vien-di-du-hoc-thuc-tap",
+  "source_title": "QUYẾT ĐỊNH V/v Lệ phí xét chuyển đổi điểm và tín chỉ dành cho sinh viên đi du học, thực tập - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-v-v-le-phi-xet-chuyen-doi-diem-va-tin-chi-danh-cho-sinh-vien-di-du-hoc-thuc-tap",
+      "source_title": "QUYẾT ĐỊNH V/v Lệ phí xét chuyển đổi điểm và tín chỉ dành cho sinh viên đi du học, thực tập - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học phí",
+  "topic_slug": "hoc-phi",
+  "year": "2026",
+  "discovered_at": "2026-12-09T22:18:42+07:00",
+  "docx_path": "docs/hoc-phi/2026/f92d0eac5bd0__quyet-dinh-v-v-le-phi-xet-chuyen-doi-diem-va-tin-chi-danh-cho-si.docx",
+  "meta_path": "docs/hoc-phi/2026/f92d0eac5bd0__quyet-dinh-v-v-le-phi-xet-chuyen-doi-diem-va-tin-chi-danh-cho-si.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1kUP1ydNWuGa4Z4Z6QUQ4NrDYja28QDMR",
+  "final_url": "https://drive.usercontent.google.com/download?id=1kUP1ydNWuGa4Z4Z6QUQ4NrDYja28QDMR&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T09:15:14+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pdf2docx_low_text_length",
+  "error": ""
+}

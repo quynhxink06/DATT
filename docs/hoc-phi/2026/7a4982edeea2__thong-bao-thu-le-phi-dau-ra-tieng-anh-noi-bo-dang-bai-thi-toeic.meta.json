@@ -1,0 +1,29 @@
+{
+  "doc_id": "7a4982edeea2",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1AEtFHCdIrzcRcXPx7aqxqvWMy3vW8b42",
+  "target_url": "https://drive.google.com/file/d/1AEtFHCdIrzcRcXPx7aqxqvWMy3vW8b42/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-thu-le-phi-dau-ra-tieng-anh-noi-bo-dang-bai-thi-toeic-danh-cho-cac-lop-khong-chuyen-anh-va-dang-bai-thi-ielts-danh-cho-sinh-vien-cac-lop-chuyen-anh",
+  "source_title": "THÔNG BÁO Thu lệ phí đầu ra tiếng Anh nội bộ dạng bài thi TOEIC (dành cho các lớp không chuyên anh) và dạng bài thi IELTS (dành cho sinh viên các lớp chuyên anh) - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-thu-le-phi-dau-ra-tieng-anh-noi-bo-dang-bai-thi-toeic-danh-cho-cac-lop-khong-chuyen-anh-va-dang-bai-thi-ielts-danh-cho-sinh-vien-cac-lop-chuyen-anh",
+      "source_title": "THÔNG BÁO Thu lệ phí đầu ra tiếng Anh nội bộ dạng bài thi TOEIC (dành cho các lớp không chuyên anh) và dạng bài thi IELTS (dành cho sinh viên các lớp chuyên anh) - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học phí",
+  "topic_slug": "hoc-phi",
+  "year": "2026",
+  "discovered_at": "2026-12-09T20:31:05+07:00",
+  "docx_path": "docs/hoc-phi/2026/7a4982edeea2__thong-bao-thu-le-phi-dau-ra-tieng-anh-noi-bo-dang-bai-thi-toeic.docx",
+  "meta_path": "docs/hoc-phi/2026/7a4982edeea2__thong-bao-thu-le-phi-dau-ra-tieng-anh-noi-bo-dang-bai-thi-toeic.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1AEtFHCdIrzcRcXPx7aqxqvWMy3vW8b42",
+  "final_url": "https://drive.usercontent.google.com/download?id=1AEtFHCdIrzcRcXPx7aqxqvWMy3vW8b42&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T06:40:00+07:00",
+  "status": "ok",
+  "extraction_method": "pdf2docx",
+  "error": ""
+}

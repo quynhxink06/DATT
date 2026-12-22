@@ -1,0 +1,29 @@
+{
+  "doc_id": "6d5ffbd5051e",
+  "drive_kind": "drive_file",
+  "drive_file_id": "16Dtm4rWyRecfef4wHzfHnukXwpSLcn0M",
+  "target_url": "https://drive.google.com/file/d/16Dtm4rWyRecfef4wHzfHnukXwpSLcn0M/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-ve-dinh-muc-hoc-bong-doi-voi-nguoi-hoc-chuong-trinh-sau-dai-hoc-tai-truong-dai-hoc-thang-long",
+  "source_title": "QUYẾT ĐỊNH Về định mức học bổng đối với người học chương trình Sau đại học tại Trường Đại học Thăng Long - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-ve-dinh-muc-hoc-bong-doi-voi-nguoi-hoc-chuong-trinh-sau-dai-hoc-tai-truong-dai-hoc-thang-long",
+      "source_title": "QUYẾT ĐỊNH Về định mức học bổng đối với người học chương trình Sau đại học tại Trường Đại học Thăng Long - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học bổng",
+  "topic_slug": "hoc-bong",
+  "year": "2026",
+  "discovered_at": "2026-12-09T00:22:00+07:00",
+  "docx_path": "docs/hoc-bong/2026/6d5ffbd5051e__quyet-dinh-ve-dinh-muc-hoc-bong-doi-voi-nguoi-hoc-chuong-trinh-s.docx",
+  "meta_path": "docs/hoc-bong/2026/6d5ffbd5051e__quyet-dinh-ve-dinh-muc-hoc-bong-doi-voi-nguoi-hoc-chuong-trinh-s.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=16Dtm4rWyRecfef4wHzfHnukXwpSLcn0M",
+  "final_url": "https://drive.usercontent.google.com/download?id=16Dtm4rWyRecfef4wHzfHnukXwpSLcn0M&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-09T22:26:42+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pdf2docx_low_text_length",
+  "error": ""
+}

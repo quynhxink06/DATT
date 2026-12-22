@@ -1,0 +1,29 @@
+{
+  "doc_id": "af3633333bc7",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1B0sfQ16KAbetlSZotkW1fmmYGIMu8Bmp",
+  "target_url": "https://drive.google.com/file/d/1B0sfQ16KAbetlSZotkW1fmmYGIMu8Bmp/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-v-v-thu-hoc-phi-hki-nhom-3-nam-hoc-2022-2023-danh-cho-nhung-sinh-vien-dang-ky-hoc-cung-khoa-35",
+  "source_title": "THÔNG BÁO V/v Thu học phí HKI (nhóm 3) năm học 2022 – 2023 Dành cho những sinh viên đăng ký học cùng khóa 35 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-v-v-thu-hoc-phi-hki-nhom-3-nam-hoc-2022-2023-danh-cho-nhung-sinh-vien-dang-ky-hoc-cung-khoa-35",
+      "source_title": "THÔNG BÁO V/v Thu học phí HKI (nhóm 3) năm học 2022 – 2023 Dành cho những sinh viên đăng ký học cùng khóa 35 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học phí",
+  "topic_slug": "hoc-phi",
+  "year": "2022",
+  "discovered_at": "2026-12-09T22:45:05+07:00",
+  "docx_path": "docs/hoc-phi/2022/af3633333bc7__thong-bao-v-v-thu-hoc-phi-hki-nhom-3-nam-hoc-2022-2023-danh-cho.docx",
+  "meta_path": "docs/hoc-phi/2022/af3633333bc7__thong-bao-v-v-thu-hoc-phi-hki-nhom-3-nam-hoc-2022-2023-danh-cho.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1B0sfQ16KAbetlSZotkW1fmmYGIMu8Bmp",
+  "final_url": "https://drive.usercontent.google.com/download?id=1B0sfQ16KAbetlSZotkW1fmmYGIMu8Bmp&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T07:04:29+07:00",
+  "status": "ok",
+  "extraction_method": "pdf2docx",
+  "error": ""
+}

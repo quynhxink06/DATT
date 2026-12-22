@@ -1,0 +1,29 @@
+{
+  "doc_id": "c63289b8b75b",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1WXCjJGcbXC8-mpgmTr-A09sRU02LYltS",
+  "target_url": "https://drive.google.com/file/d/1WXCjJGcbXC8-mpgmTr-A09sRU02LYltS/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-hoc-truoc-mot-so-hoc-phan-thac-si",
+  "source_title": "Thông báo học trước một số học phần thạc sĩ - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-hoc-truoc-mot-so-hoc-phan-thac-si",
+      "source_title": "Thông báo học trước một số học phần thạc sĩ - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "dang-ky-hoc-va-lich-hoc",
+  "year": "2026",
+  "discovered_at": "2026-12-09T22:05:55+07:00",
+  "docx_path": "docs/dang-ky-hoc-va-lich-hoc/2026/c63289b8b75b__thong-bao-hoc-truoc-mot-so-hoc-phan-thac-si-thang-long-universit.docx",
+  "meta_path": "docs/dang-ky-hoc-va-lich-hoc/2026/c63289b8b75b__thong-bao-hoc-truoc-mot-so-hoc-phan-thac-si-thang-long-universit.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1WXCjJGcbXC8-mpgmTr-A09sRU02LYltS",
+  "final_url": "https://drive.usercontent.google.com/download?id=1WXCjJGcbXC8-mpgmTr-A09sRU02LYltS&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T09:00:34+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pdf2docx_low_text_length",
+  "error": ""
+}

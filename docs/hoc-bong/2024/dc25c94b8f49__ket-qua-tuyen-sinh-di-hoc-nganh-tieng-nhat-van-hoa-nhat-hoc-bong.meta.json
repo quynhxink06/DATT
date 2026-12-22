@@ -1,0 +1,29 @@
+{
+  "doc_id": "dc25c94b8f49",
+  "drive_kind": "drive_file",
+  "drive_file_id": "19NJK65XB2vJNfLIvYket44pBH5bfwc8-",
+  "target_url": "https://drive.google.com/file/d/19NJK65XB2vJNfLIvYket44pBH5bfwc8-/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/ket-qua-tuyen-sinh-di-hoc-nganh-tieng-nhat-van-hoa-nhat-hoc-bong-chinh-phu-nhat-ban-cap-nam-2024",
+  "source_title": "KẾT QUẢ TUYỂN SINH ĐI HỌC NGÀNH TIẾNG NHẬT - VĂN HÓA NHẬT (HỌC BỔNG CHÍNH PHỦ NHẬT BẢN CẤP NĂM 2024) - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/ket-qua-tuyen-sinh-di-hoc-nganh-tieng-nhat-van-hoa-nhat-hoc-bong-chinh-phu-nhat-ban-cap-nam-2024",
+      "source_title": "KẾT QUẢ TUYỂN SINH ĐI HỌC NGÀNH TIẾNG NHẬT - VĂN HÓA NHẬT (HỌC BỔNG CHÍNH PHỦ NHẬT BẢN CẤP NĂM 2024) - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học bổng",
+  "topic_slug": "hoc-bong",
+  "year": "2024",
+  "discovered_at": "2026-12-09T21:51:18+07:00",
+  "docx_path": "docs/hoc-bong/2024/dc25c94b8f49__ket-qua-tuyen-sinh-di-hoc-nganh-tieng-nhat-van-hoa-nhat-hoc-bong.docx",
+  "meta_path": "docs/hoc-bong/2024/dc25c94b8f49__ket-qua-tuyen-sinh-di-hoc-nganh-tieng-nhat-van-hoa-nhat-hoc-bong.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=19NJK65XB2vJNfLIvYket44pBH5bfwc8-",
+  "final_url": "https://drive.usercontent.google.com/download?id=19NJK65XB2vJNfLIvYket44pBH5bfwc8-&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T08:43:24+07:00",
+  "status": "ok",
+  "extraction_method": "pdf2docx",
+  "error": ""
+}

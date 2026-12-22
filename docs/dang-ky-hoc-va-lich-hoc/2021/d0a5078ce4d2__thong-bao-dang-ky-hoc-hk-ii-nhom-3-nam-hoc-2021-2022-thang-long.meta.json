@@ -1,0 +1,29 @@
+{
+  "doc_id": "d0a5078ce4d2",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1q_bjFRP_1oEC5WR0uWmU5xZZ4MnfF27N",
+  "target_url": "https://drive.google.com/file/d/1q_bjFRP_1oEC5WR0uWmU5xZZ4MnfF27N/preview",
+  "target_title": "Legacy embedded document",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-dang-ky-hoc-hk-ii-nhom-3-nam-hoc-2021-2022",
+  "source_title": "THÔNG BÁO Đăng ký học HK II, nhóm 3, năm học 2021 - 2022 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-dang-ky-hoc-hk-ii-nhom-3-nam-hoc-2021-2022",
+      "source_title": "THÔNG BÁO Đăng ký học HK II, nhóm 3, năm học 2021 - 2022 - Thang Long University"
+    }
+  ],
+  "link_type": "document",
+  "topic": "học vụ",
+  "topic_slug": "dang-ky-hoc-va-lich-hoc",
+  "year": "2021",
+  "discovered_at": "2026-12-09T23:13:31+07:00",
+  "docx_path": "docs/dang-ky-hoc-va-lich-hoc/2021/d0a5078ce4d2__thong-bao-dang-ky-hoc-hk-ii-nhom-3-nam-hoc-2021-2022-thang-long.docx",
+  "meta_path": "docs/dang-ky-hoc-va-lich-hoc/2021/d0a5078ce4d2__thong-bao-dang-ky-hoc-hk-ii-nhom-3-nam-hoc-2021-2022-thang-long.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1q_bjFRP_1oEC5WR0uWmU5xZZ4MnfF27N",
+  "final_url": "https://drive.usercontent.google.com/download?id=1q_bjFRP_1oEC5WR0uWmU5xZZ4MnfF27N&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T08:53:44+07:00",
+  "status": "ok",
+  "extraction_method": "pdf2docx",
+  "error": ""
+}

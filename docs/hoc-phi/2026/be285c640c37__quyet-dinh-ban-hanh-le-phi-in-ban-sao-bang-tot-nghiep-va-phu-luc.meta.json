@@ -1,0 +1,29 @@
+{
+  "doc_id": "be285c640c37",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1FhVcxn2EGJGylwNwcuJrpoEOt3xpI-bE",
+  "target_url": "https://drive.google.com/file/d/1FhVcxn2EGJGylwNwcuJrpoEOt3xpI-bE/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-ban-hanh-le-phi-in-ban-sao-bang-tot-nghiep-va-phu-luc-van-bang",
+  "source_title": "QUYẾT ĐỊNH Ban hành lệ phí in bản sao bằng tốt nghiệp và phụ lục văn bằng - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-ban-hanh-le-phi-in-ban-sao-bang-tot-nghiep-va-phu-luc-van-bang",
+      "source_title": "QUYẾT ĐỊNH Ban hành lệ phí in bản sao bằng tốt nghiệp và phụ lục văn bằng - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học phí",
+  "topic_slug": "hoc-phi",
+  "year": "2026",
+  "discovered_at": "2026-12-09T20:37:58+07:00",
+  "docx_path": "docs/hoc-phi/2026/be285c640c37__quyet-dinh-ban-hanh-le-phi-in-ban-sao-bang-tot-nghiep-va-phu-luc.docx",
+  "meta_path": "docs/hoc-phi/2026/be285c640c37__quyet-dinh-ban-hanh-le-phi-in-ban-sao-bang-tot-nghiep-va-phu-luc.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1FhVcxn2EGJGylwNwcuJrpoEOt3xpI-bE",
+  "final_url": "https://drive.usercontent.google.com/download?id=1FhVcxn2EGJGylwNwcuJrpoEOt3xpI-bE&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T06:48:28+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pdf2docx_low_text_length",
+  "error": ""
+}

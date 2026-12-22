@@ -1,0 +1,29 @@
+{
+  "doc_id": "61da2c37c775",
+  "drive_kind": "drive_file",
+  "drive_file_id": "16LJmMgUW7Rw8MioFSNGrQxS47L5Vk0VV",
+  "target_url": "https://drive.google.com/file/d/16LJmMgUW7Rw8MioFSNGrQxS47L5Vk0VV/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/lich-thi-danh-gia-nang-luc-ngoai-ngu-nam-2024-tuyen-sinh-thac-si-dot-1",
+  "source_title": "Lịch thi đánh giá năng lực ngoại ngữ năm 2024 - Tuyển sinh Thạc sĩ đợt 1 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/lich-thi-danh-gia-nang-luc-ngoai-ngu-nam-2024-tuyen-sinh-thac-si-dot-1",
+      "source_title": "Lịch thi đánh giá năng lực ngoại ngữ năm 2024 - Tuyển sinh Thạc sĩ đợt 1 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "thi-va-danh-gia",
+  "year": "2024",
+  "discovered_at": "2026-12-09T21:23:41+07:00",
+  "docx_path": "docs/thi-va-danh-gia/2024/61da2c37c775__lich-thi-danh-gia-nang-luc-ngoai-ngu-nam-2024-tuyen-sinh-thac-si.docx",
+  "meta_path": "docs/thi-va-danh-gia/2024/61da2c37c775__lich-thi-danh-gia-nang-luc-ngoai-ngu-nam-2024-tuyen-sinh-thac-si.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=16LJmMgUW7Rw8MioFSNGrQxS47L5Vk0VV",
+  "final_url": "https://drive.usercontent.google.com/download?id=16LJmMgUW7Rw8MioFSNGrQxS47L5Vk0VV&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T08:28:52+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pdf2docx_low_text_length",
+  "error": ""
+}

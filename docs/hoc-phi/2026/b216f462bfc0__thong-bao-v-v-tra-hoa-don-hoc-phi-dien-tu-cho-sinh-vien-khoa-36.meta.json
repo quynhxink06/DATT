@@ -1,0 +1,29 @@
+{
+  "doc_id": "b216f462bfc0",
+  "drive_kind": "drive_file",
+  "drive_file_id": "19xNIgt5xcy3PDHFuCrx2gAp0kKqHtsM9",
+  "target_url": "https://drive.google.com/file/d/19xNIgt5xcy3PDHFuCrx2gAp0kKqHtsM9/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-v-v-tra-hoa-don-hoc-phi-dien-tu-cho-sinh-vien-khoa-36",
+  "source_title": "THÔNG BÁO V/v Trả hóa đơn học phí điện tử cho sinh viên khóa 36 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-v-v-tra-hoa-don-hoc-phi-dien-tu-cho-sinh-vien-khoa-36",
+      "source_title": "THÔNG BÁO V/v Trả hóa đơn học phí điện tử cho sinh viên khóa 36 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học phí",
+  "topic_slug": "hoc-phi",
+  "year": "2026",
+  "discovered_at": "2026-12-09T22:05:55+07:00",
+  "docx_path": "docs/hoc-phi/2026/b216f462bfc0__thong-bao-v-v-tra-hoa-don-hoc-phi-dien-tu-cho-sinh-vien-khoa-36.docx",
+  "meta_path": "docs/hoc-phi/2026/b216f462bfc0__thong-bao-v-v-tra-hoa-don-hoc-phi-dien-tu-cho-sinh-vien-khoa-36.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=19xNIgt5xcy3PDHFuCrx2gAp0kKqHtsM9",
+  "final_url": "https://drive.usercontent.google.com/download?id=19xNIgt5xcy3PDHFuCrx2gAp0kKqHtsM9&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T09:01:01+07:00",
+  "status": "ok",
+  "extraction_method": "pdf2docx",
+  "error": ""
+}

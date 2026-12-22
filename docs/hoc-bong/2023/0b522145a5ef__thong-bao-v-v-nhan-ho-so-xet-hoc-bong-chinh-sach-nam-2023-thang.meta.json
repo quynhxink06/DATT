@@ -1,0 +1,29 @@
+{
+  "doc_id": "0b522145a5ef",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1YJBwO-Sg0J_4sGjRu9yaiT-XNSBBNY_V",
+  "target_url": "https://drive.google.com/file/d/1YJBwO-Sg0J_4sGjRu9yaiT-XNSBBNY_V/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-v-v-nhan-ho-so-xet-hoc-bong-chinh-sach-nam-2023",
+  "source_title": "THÔNG BÁO V/v Nhận hồ sơ xét học bổng chính sách năm 2023 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-v-v-nhan-ho-so-xet-hoc-bong-chinh-sach-nam-2023",
+      "source_title": "THÔNG BÁO V/v Nhận hồ sơ xét học bổng chính sách năm 2023 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học bổng",
+  "topic_slug": "hoc-bong",
+  "year": "2023",
+  "discovered_at": "2026-12-09T21:58:44+07:00",
+  "docx_path": "docs/hoc-bong/2023/0b522145a5ef__thong-bao-v-v-nhan-ho-so-xet-hoc-bong-chinh-sach-nam-2023-thang.docx",
+  "meta_path": "docs/hoc-bong/2023/0b522145a5ef__thong-bao-v-v-nhan-ho-so-xet-hoc-bong-chinh-sach-nam-2023-thang.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1YJBwO-Sg0J_4sGjRu9yaiT-XNSBBNY_V",
+  "final_url": "https://drive.usercontent.google.com/download?id=1YJBwO-Sg0J_4sGjRu9yaiT-XNSBBNY_V&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T08:52:18+07:00",
+  "status": "ok",
+  "extraction_method": "pdf2docx",
+  "error": ""
+}

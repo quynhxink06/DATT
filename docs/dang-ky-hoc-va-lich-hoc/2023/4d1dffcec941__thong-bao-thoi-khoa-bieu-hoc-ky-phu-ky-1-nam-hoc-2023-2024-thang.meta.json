@@ -1,0 +1,29 @@
+{
+  "doc_id": "4d1dffcec941",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1UUjX7dOeKnbVY8-jhpyBMJVT58CLDRJN",
+  "target_url": "https://drive.google.com/file/d/1UUjX7dOeKnbVY8-jhpyBMJVT58CLDRJN/preview",
+  "target_title": "Legacy embedded document",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-thoi-khoa-bieu-hoc-ky-phu-ky-1-nam-hoc-2023-2024",
+  "source_title": "THÔNG BÁO Thời khóa biểu học kỳ phụ - kỳ 1 năm học 2023 - 2024 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-thoi-khoa-bieu-hoc-ky-phu-ky-1-nam-hoc-2023-2024",
+      "source_title": "THÔNG BÁO Thời khóa biểu học kỳ phụ - kỳ 1 năm học 2023 - 2024 - Thang Long University"
+    }
+  ],
+  "link_type": "document",
+  "topic": "học vụ",
+  "topic_slug": "dang-ky-hoc-va-lich-hoc",
+  "year": "2023",
+  "discovered_at": "2026-12-09T21:56:59+07:00",
+  "docx_path": "docs/dang-ky-hoc-va-lich-hoc/2023/4d1dffcec941__thong-bao-thoi-khoa-bieu-hoc-ky-phu-ky-1-nam-hoc-2023-2024-thang.docx",
+  "meta_path": "docs/dang-ky-hoc-va-lich-hoc/2023/4d1dffcec941__thong-bao-thoi-khoa-bieu-hoc-ky-phu-ky-1-nam-hoc-2023-2024-thang.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1UUjX7dOeKnbVY8-jhpyBMJVT58CLDRJN",
+  "final_url": "https://drive.usercontent.google.com/download?id=1UUjX7dOeKnbVY8-jhpyBMJVT58CLDRJN&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T08:51:19+07:00",
+  "status": "ok",
+  "extraction_method": "pdf2docx",
+  "error": ""
+}

@@ -1,0 +1,29 @@
+{
+  "doc_id": "46010344e869",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1szkvWgjGeASdpl2lhHnicsGed9WSvhsi",
+  "target_url": "https://drive.google.com/file/d/1szkvWgjGeASdpl2lhHnicsGed9WSvhsi/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/danh-sach-sinh-vien-chua-dong-hoc-phi-hoc-ky-i-nhom-1-nam-hoc-2022-2023",
+  "source_title": "DANH SÁCH SINH VIÊN CHƯA ĐÓNG HỌC PHÍ HỌC KỲ I, NHÓM 1, NĂM HỌC 2022 - 2023 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/danh-sach-sinh-vien-chua-dong-hoc-phi-hoc-ky-i-nhom-1-nam-hoc-2022-2023",
+      "source_title": "DANH SÁCH SINH VIÊN CHƯA ĐÓNG HỌC PHÍ HỌC KỲ I, NHÓM 1, NĂM HỌC 2022 - 2023 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học phí",
+  "topic_slug": "hoc-phi",
+  "year": "2022",
+  "discovered_at": "2026-12-09T22:45:05+07:00",
+  "docx_path": "docs/hoc-phi/2022/46010344e869__danh-sach-sinh-vien-chua-dong-hoc-phi-hoc-ky-i-nhom-1-nam-hoc-20.docx",
+  "meta_path": "docs/hoc-phi/2022/46010344e869__danh-sach-sinh-vien-chua-dong-hoc-phi-hoc-ky-i-nhom-1-nam-hoc-20.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1szkvWgjGeASdpl2lhHnicsGed9WSvhsi",
+  "final_url": "https://drive.usercontent.google.com/download?id=1szkvWgjGeASdpl2lhHnicsGed9WSvhsi&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T07:04:32+07:00",
+  "status": "ok",
+  "extraction_method": "pdf2docx",
+  "error": ""
+}

@@ -1,0 +1,29 @@
+{
+  "doc_id": "8cc001e56a76",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1557Z2C9s9iYRPSWMWN05LUeNxXvUhfWi",
+  "target_url": "https://drive.google.com/file/d/1557Z2C9s9iYRPSWMWN05LUeNxXvUhfWi/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-v-v-thay-doi-lich-thi-tuyen-sinh-dao-tao-thac-si-2022-dot-1",
+  "source_title": "Thông báo V/v Thay đổi lịch thi tuyển sinh đào tạo thạc sĩ 2022 - đợt 1 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-v-v-thay-doi-lich-thi-tuyen-sinh-dao-tao-thac-si-2022-dot-1",
+      "source_title": "Thông báo V/v Thay đổi lịch thi tuyển sinh đào tạo thạc sĩ 2022 - đợt 1 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "thi-va-danh-gia",
+  "year": "2022",
+  "discovered_at": "2026-12-09T23:01:32+07:00",
+  "docx_path": "docs/thi-va-danh-gia/2022/8cc001e56a76__thong-bao-v-v-thay-doi-lich-thi-tuyen-sinh-dao-tao-thac-si-2022.docx",
+  "meta_path": "docs/thi-va-danh-gia/2022/8cc001e56a76__thong-bao-v-v-thay-doi-lich-thi-tuyen-sinh-dao-tao-thac-si-2022.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1557Z2C9s9iYRPSWMWN05LUeNxXvUhfWi",
+  "final_url": "https://drive.usercontent.google.com/download?id=1557Z2C9s9iYRPSWMWN05LUeNxXvUhfWi&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T08:33:18+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pdf2docx_low_text_length",
+  "error": ""
+}

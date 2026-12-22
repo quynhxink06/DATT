@@ -1,0 +1,29 @@
+{
+  "doc_id": "640043d7d2d6",
+  "drive_kind": "gsheet",
+  "drive_file_id": "15KWN-9FO0-D7mPJ2SiS8WNg7bMc0_pvR",
+  "target_url": "https://docs.google.com/spreadsheets/d/15KWN-9FO0-D7mPJ2SiS8WNg7bMc0_pvR/",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-lich-thi-chinh-thuc-ki-thi-toeic-noi-bo-dot-thang-12-nam-2021-theo-hinh-thuc-truc-tuyen",
+  "source_title": "THÔNG BÁO Lịch thi chính thức kì thi Toeic nội bộ đợt tháng 12 năm 2021 theo hình thức trực tuyến - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-lich-thi-chinh-thuc-ki-thi-toeic-noi-bo-dot-thang-12-nam-2021-theo-hinh-thuc-truc-tuyen",
+      "source_title": "THÔNG BÁO Lịch thi chính thức kì thi Toeic nội bộ đợt tháng 12 năm 2021 theo hình thức trực tuyến - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "thi-va-danh-gia",
+  "year": "2021",
+  "discovered_at": "2026-12-09T23:15:11+07:00",
+  "docx_path": "docs/thi-va-danh-gia/2021/640043d7d2d6__thong-bao-lich-thi-chinh-thuc-ki-thi-toeic-noi-bo-dot-thang-12-n.docx",
+  "meta_path": "docs/thi-va-danh-gia/2021/640043d7d2d6__thong-bao-lich-thi-chinh-thuc-ki-thi-toeic-noi-bo-dot-thang-12-n.meta.json",
+  "download_url": "https://docs.google.com/spreadsheets/d/15KWN-9FO0-D7mPJ2SiS8WNg7bMc0_pvR/export?format=xlsx",
+  "final_url": "https://doc-14-9c-sheets.googleusercontent.com/export/3ropqptqom1b57lc45egbob1oo/d90i4eqtkmteh8hm1uob3s35pg/1796867710000/112771084637634554364/*/15KWN-9FO0-D7mPJ2SiS8WNg7bMc0_pvR?format=xlsx",
+  "detected_type": "xlsx",
+  "converted_at": "2026-12-10T08:55:14+07:00",
+  "status": "ok",
+  "extraction_method": "openpyxl_compact_text",
+  "error": ""
+}

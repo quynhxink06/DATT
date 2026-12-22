@@ -1,0 +1,29 @@
+{
+  "doc_id": "b3dc7b5d2dda",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1VJsHCdAaOdsPbprkIkQxEzpXC_moqopt",
+  "target_url": "https://drive.google.com/file/d/1VJsHCdAaOdsPbprkIkQxEzpXC_moqopt/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-ve-viec-thu-hoc-phi-chuong-trinh-thac-si-khoa-13-1-dot-4",
+  "source_title": "THÔNG BÁO Về việc thu học phí Chương trình Thạc sĩ khoá 13.1 đợt 4 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/thong-bao-ve-viec-thu-hoc-phi-chuong-trinh-thac-si-khoa-13-1-dot-4",
+      "source_title": "THÔNG BÁO Về việc thu học phí Chương trình Thạc sĩ khoá 13.1 đợt 4 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học phí",
+  "topic_slug": "hoc-phi",
+  "year": "2026",
+  "discovered_at": "2026-12-09T00:22:00+07:00",
+  "docx_path": "docs/hoc-phi/2026/b3dc7b5d2dda__thong-bao-ve-viec-thu-hoc-phi-chuong-trinh-thac-si-khoa-13-1-dot.docx",
+  "meta_path": "docs/hoc-phi/2026/b3dc7b5d2dda__thong-bao-ve-viec-thu-hoc-phi-chuong-trinh-thac-si-khoa-13-1-dot.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1VJsHCdAaOdsPbprkIkQxEzpXC_moqopt",
+  "final_url": "https://drive.usercontent.google.com/download?id=1VJsHCdAaOdsPbprkIkQxEzpXC_moqopt&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-09T22:27:54+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pdf2docx_low_text_length",
+  "error": ""
+}
