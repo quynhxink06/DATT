@@ -1,0 +1,29 @@
+{
+  "doc_id": "761ecc35e824",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1ubAYal35qeSv6w9FuvCk1HmFDt_u8bj-",
+  "target_url": "https://drive.google.com/file/d/1ubAYal35qeSv6w9FuvCk1HmFDt_u8bj-/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-vv-ban-hanh-quy-dinh-ve-cong-khai-trong-hoat-dong-cua-truong-dai-hoc-thang-long",
+  "source_title": "Quyết định vv ban hành Quy định về công khai trong hoạt động của Trường Đại học Thăng Long - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-vv-ban-hanh-quy-dinh-ve-cong-khai-trong-hoat-dong-cua-truong-dai-hoc-thang-long",
+      "source_title": "Quyết định vv ban hành Quy định về công khai trong hoạt động của Trường Đại học Thăng Long - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "quy chế",
+  "topic_slug": "quy-che-quy-dinh",
+  "year": "2026",
+  "discovered_at": "2026-12-09T21:07:26+07:00",
+  "docx_path": "docs/quy-che-quy-dinh/2026/761ecc35e824__quyet-dinh-vv-ban-hanh-quy-dinh-ve-cong-khai-trong-hoat-dong-cua.docx",
+  "meta_path": "docs/quy-che-quy-dinh/2026/761ecc35e824__quyet-dinh-vv-ban-hanh-quy-dinh-ve-cong-khai-trong-hoat-dong-cua.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1ubAYal35qeSv6w9FuvCk1HmFDt_u8bj-",
+  "final_url": "https://drive.usercontent.google.com/download?id=1ubAYal35qeSv6w9FuvCk1HmFDt_u8bj-&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T07:09:47+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pdf2docx_low_text_length",
+  "error": ""
+}

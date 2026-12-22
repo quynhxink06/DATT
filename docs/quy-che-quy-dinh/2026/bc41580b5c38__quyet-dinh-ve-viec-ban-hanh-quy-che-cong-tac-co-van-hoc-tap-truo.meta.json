@@ -1,0 +1,29 @@
+{
+  "doc_id": "bc41580b5c38",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1pZ1MnOIVW25DiY-3FF-qDdp_4n41j8Yi",
+  "target_url": "https://drive.google.com/file/d/1pZ1MnOIVW25DiY-3FF-qDdp_4n41j8Yi/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-ve-viec-ban-hanh-quy-che-cong-tac-co-van-hoc-tap-truong-dai-hoc-thang-long",
+  "source_title": "Quyết định về việc ban hành Quy chế công tác cố vấn học tập trường Đại học Thăng Long - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-ve-viec-ban-hanh-quy-che-cong-tac-co-van-hoc-tap-truong-dai-hoc-thang-long",
+      "source_title": "Quyết định về việc ban hành Quy chế công tác cố vấn học tập trường Đại học Thăng Long - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "quy chế",
+  "topic_slug": "quy-che-quy-dinh",
+  "year": "2026",
+  "discovered_at": "2026-12-09T21:56:59+07:00",
+  "docx_path": "docs/quy-che-quy-dinh/2026/bc41580b5c38__quyet-dinh-ve-viec-ban-hanh-quy-che-cong-tac-co-van-hoc-tap-truo.docx",
+  "meta_path": "docs/quy-che-quy-dinh/2026/bc41580b5c38__quyet-dinh-ve-viec-ban-hanh-quy-che-cong-tac-co-van-hoc-tap-truo.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1pZ1MnOIVW25DiY-3FF-qDdp_4n41j8Yi",
+  "final_url": "https://drive.usercontent.google.com/download?id=1pZ1MnOIVW25DiY-3FF-qDdp_4n41j8Yi&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T08:50:41+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pdf2docx_low_text_length",
+  "error": ""
+}

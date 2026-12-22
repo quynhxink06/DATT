@@ -1,0 +1,29 @@
+{
+  "doc_id": "a3335f8ad3cf",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1qi1dFRk6k8Tcgc4ksDrSJaVLA1h8tEdU",
+  "target_url": "https://drive.google.com/file/d/1qi1dFRk6k8Tcgc4ksDrSJaVLA1h8tEdU/preview",
+  "target_title": "Legacy embedded document",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-v-v-phe-duyet-mau-phoi-van-bang-trinh-do-dai-hoc",
+  "source_title": "QUYẾT ĐỊNH V/v phê duyệt mẫu phôi văn bằng trình độ đại học - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-v-v-phe-duyet-mau-phoi-van-bang-trinh-do-dai-hoc",
+      "source_title": "QUYẾT ĐỊNH V/v phê duyệt mẫu phôi văn bằng trình độ đại học - Thang Long University"
+    }
+  ],
+  "link_type": "document",
+  "topic": "quy chế",
+  "topic_slug": "quy-che-quy-dinh",
+  "year": "2026",
+  "discovered_at": "2026-12-09T20:29:41+07:00",
+  "docx_path": "docs/quy-che-quy-dinh/2026/a3335f8ad3cf__quyet-dinh-v-v-phe-duyet-mau-phoi-van-bang-trinh-do-dai-hoc-than.docx",
+  "meta_path": "docs/quy-che-quy-dinh/2026/a3335f8ad3cf__quyet-dinh-v-v-phe-duyet-mau-phoi-van-bang-trinh-do-dai-hoc-than.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1qi1dFRk6k8Tcgc4ksDrSJaVLA1h8tEdU",
+  "final_url": "https://drive.usercontent.google.com/download?id=1qi1dFRk6k8Tcgc4ksDrSJaVLA1h8tEdU&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T06:38:46+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pdf2docx_low_text_length",
+  "error": ""
+}

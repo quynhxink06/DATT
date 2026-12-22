@@ -1,0 +1,29 @@
+{
+  "doc_id": "3dc2eda17341",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1y-oty2f_qH-DAxPEoQ9_it4y51gt8If7",
+  "target_url": "https://drive.google.com/file/d/1y-oty2f_qH-DAxPEoQ9_it4y51gt8If7/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-quy-doi-chung-chi-quoc-te-mon-ngoai-ngu-cho-sinh-vien-khoa-37",
+  "source_title": "Quyết định Quy đổi chứng chỉ quốc tế môn ngoại ngữ cho sinh viên khóa >=37 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-quy-doi-chung-chi-quoc-te-mon-ngoai-ngu-cho-sinh-vien-khoa-37",
+      "source_title": "Quyết định Quy đổi chứng chỉ quốc tế môn ngoại ngữ cho sinh viên khóa >=37 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "quy chế",
+  "topic_slug": "quy-che-quy-dinh",
+  "year": "2026",
+  "discovered_at": "2026-12-09T21:17:33+07:00",
+  "docx_path": "docs/quy-che-quy-dinh/2026/3dc2eda17341__quyet-dinh-quy-doi-chung-chi-quoc-te-mon-ngoai-ngu-cho-sinh-vien.docx",
+  "meta_path": "docs/quy-che-quy-dinh/2026/3dc2eda17341__quyet-dinh-quy-doi-chung-chi-quoc-te-mon-ngoai-ngu-cho-sinh-vien.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1y-oty2f_qH-DAxPEoQ9_it4y51gt8If7",
+  "final_url": "https://drive.usercontent.google.com/download?id=1y-oty2f_qH-DAxPEoQ9_it4y51gt8If7&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T08:17:01+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pdf2docx_low_text_length",
+  "error": ""
+}

@@ -1,0 +1,33 @@
+{
+  "doc_id": "2aa5a697f333",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1fbN2EaPL7zQGw1l4BXt7AtQG5o4J_Zke",
+  "target_url": "https://drive.google.com/file/d/1fbN2EaPL7zQGw1l4BXt7AtQG5o4J_Zke/view",
+  "target_title": "Kết quả tuyển sinh và đào tạo hằng năm đối với từng trình độ đào tạo",
+  "source_page_url": "https://thanglong.edu.vn/vi/cong-khai",
+  "source_title": "Công khai - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/cong-khai",
+      "source_title": "Công khai - Thang Long University"
+    },
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/ket-qua-tuyen-sinh-va-dao-tao-hang-nam-doi-voi-tung-trinh-do-dao-tao",
+      "source_title": "Kết quả tuyển sinh và đào tạo hằng năm đối với từng trình độ đào tạo - Thang Long University"
+    }
+  ],
+  "link_type": "document",
+  "topic": "quy chế",
+  "topic_slug": "quy-che-quy-dinh",
+  "year": "2026",
+  "discovered_at": "2026-12-09T20:13:59+07:00",
+  "docx_path": "docs/quy-che-quy-dinh/2026/2aa5a697f333__ket-qua-tuyen-sinh-va-dao-tao-hang-nam-doi-voi-tung-trinh-do-dao.docx",
+  "meta_path": "docs/quy-che-quy-dinh/2026/2aa5a697f333__ket-qua-tuyen-sinh-va-dao-tao-hang-nam-doi-voi-tung-trinh-do-dao.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1fbN2EaPL7zQGw1l4BXt7AtQG5o4J_Zke",
+  "final_url": "https://drive.usercontent.google.com/download?id=1fbN2EaPL7zQGw1l4BXt7AtQG5o4J_Zke&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-09T23:02:56+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pdf2docx_low_text_length",
+  "error": ""
+}

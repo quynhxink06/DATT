@@ -1,0 +1,29 @@
+{
+  "doc_id": "152976a94bc7",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1Q0FM6LZT2K29545yQl2yoXT4V-PgA2UA",
+  "target_url": "https://drive.google.com/file/d/1Q0FM6LZT2K29545yQl2yoXT4V-PgA2UA/preview",
+  "target_title": "Legacy embedded document",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-ban-hanh-quy-che-dao-tao-trinh-do-dai-hoc-cua-truong-dai-hoc-thang-long-2281",
+  "source_title": "QUYẾT ĐỊNH Ban hành Quy chế đào tạo trình độ đại học của Trường Đại học Thăng Long - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-ban-hanh-quy-che-dao-tao-trinh-do-dai-hoc-cua-truong-dai-hoc-thang-long-2281",
+      "source_title": "QUYẾT ĐỊNH Ban hành Quy chế đào tạo trình độ đại học của Trường Đại học Thăng Long - Thang Long University"
+    }
+  ],
+  "link_type": "document",
+  "topic": "quy chế",
+  "topic_slug": "quy-che-quy-dinh",
+  "year": "2026",
+  "discovered_at": "2026-12-08T23:45:00+07:00",
+  "docx_path": "docs/quy-che-quy-dinh/2026/152976a94bc7__quyet-dinh-ban-hanh-quy-che-dao-tao-trinh-do-dai-hoc-cua-truong.docx",
+  "meta_path": "docs/quy-che-quy-dinh/2026/152976a94bc7__quyet-dinh-ban-hanh-quy-che-dao-tao-trinh-do-dai-hoc-cua-truong.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1Q0FM6LZT2K29545yQl2yoXT4V-PgA2UA",
+  "final_url": "https://drive.usercontent.google.com/download?id=1Q0FM6LZT2K29545yQl2yoXT4V-PgA2UA&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-09T21:46:24+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pdf2docx_low_text_length",
+  "error": ""
+}

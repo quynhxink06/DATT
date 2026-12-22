@@ -1,0 +1,33 @@
+{
+  "doc_id": "312a78f7eb06",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1VA_NEGIm-YNmCNdR_0NM6NMG6nL1gtB3",
+  "target_url": "https://drive.google.com/file/d/1VA_NEGIm-YNmCNdR_0NM6NMG6nL1gtB3/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/huong-dan-hoc-sinh-hoat-dau-khoa-online-danh-cho-sinh-vien-k37",
+  "source_title": "HƯỚNG DẪN HỌC SINH HOẠT ĐẦU KHÓA ONLINE DÀNH CHO SINH VIÊN K37 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/huong-dan-hoc-sinh-hoat-dau-khoa-online-danh-cho-sinh-vien-k37",
+      "source_title": "HƯỚNG DẪN HỌC SINH HOẠT ĐẦU KHÓA ONLINE DÀNH CHO SINH VIÊN K37 - Thang Long University"
+    },
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/huong-dan-hoc-sinh-hoat-dau-khoa-online-danh-cho-sinh-vien-khoa-37",
+      "source_title": "Hướng dẫn học sinh hoạt đầu khoá online dành cho sinh viên khoá 37 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "quy-che-quy-dinh",
+  "year": "2026",
+  "discovered_at": "2026-12-09T21:13:46+07:00",
+  "docx_path": "docs/quy-che-quy-dinh/2026/312a78f7eb06__huong-dan-hoc-sinh-hoat-dau-khoa-online-danh-cho-sinh-vien-k37-t.docx",
+  "meta_path": "docs/quy-che-quy-dinh/2026/312a78f7eb06__huong-dan-hoc-sinh-hoat-dau-khoa-online-danh-cho-sinh-vien-k37-t.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1VA_NEGIm-YNmCNdR_0NM6NMG6nL1gtB3",
+  "final_url": "https://drive.usercontent.google.com/download?id=1VA_NEGIm-YNmCNdR_0NM6NMG6nL1gtB3&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T08:13:04+07:00",
+  "status": "ok",
+  "extraction_method": "pdf2docx",
+  "error": ""
+}

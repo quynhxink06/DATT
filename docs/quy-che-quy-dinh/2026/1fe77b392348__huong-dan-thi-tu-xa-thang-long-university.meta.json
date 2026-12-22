@@ -1,0 +1,29 @@
+{
+  "doc_id": "1fe77b392348",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1Re1YpLEQszXmjnRHcoMu5VESfPwzXW-A",
+  "target_url": "https://drive.google.com/file/d/1Re1YpLEQszXmjnRHcoMu5VESfPwzXW-A/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/huong-dan-thi-tu-xa",
+  "source_title": "HƯỚNG DẪN THI TỪ XA - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/huong-dan-thi-tu-xa",
+      "source_title": "HƯỚNG DẪN THI TỪ XA - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "quy-che-quy-dinh",
+  "year": "2026",
+  "discovered_at": "2026-12-09T23:20:13+07:00",
+  "docx_path": "docs/quy-che-quy-dinh/2026/1fe77b392348__huong-dan-thi-tu-xa-thang-long-university.docx",
+  "meta_path": "docs/quy-che-quy-dinh/2026/1fe77b392348__huong-dan-thi-tu-xa-thang-long-university.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1Re1YpLEQszXmjnRHcoMu5VESfPwzXW-A",
+  "final_url": "https://drive.usercontent.google.com/download?id=1Re1YpLEQszXmjnRHcoMu5VESfPwzXW-A&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T09:02:53+07:00",
+  "status": "ok",
+  "extraction_method": "pdf2docx",
+  "error": ""
+}

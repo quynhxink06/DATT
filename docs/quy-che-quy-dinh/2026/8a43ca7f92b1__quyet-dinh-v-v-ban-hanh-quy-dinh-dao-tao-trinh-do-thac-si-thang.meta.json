@@ -1,0 +1,29 @@
+{
+  "doc_id": "8a43ca7f92b1",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1YF5KPOcRaU0P-VfxuOuOSZFEYR7g5AcY",
+  "target_url": "https://drive.google.com/file/d/1YF5KPOcRaU0P-VfxuOuOSZFEYR7g5AcY/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-v-v-ban-hanh-quy-dinh-dao-tao-trinh-do-thac-si",
+  "source_title": "QUYẾT ĐỊNH V/v Ban hành quy định đào tạo trình độ Thạc sĩ - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-v-v-ban-hanh-quy-dinh-dao-tao-trinh-do-thac-si",
+      "source_title": "QUYẾT ĐỊNH V/v Ban hành quy định đào tạo trình độ Thạc sĩ - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "quy chế",
+  "topic_slug": "quy-che-quy-dinh",
+  "year": "2026",
+  "discovered_at": "2026-12-10T00:22:40+07:00",
+  "docx_path": "docs/quy-che-quy-dinh/2026/8a43ca7f92b1__quyet-dinh-v-v-ban-hanh-quy-dinh-dao-tao-trinh-do-thac-si-thang.docx",
+  "meta_path": "docs/quy-che-quy-dinh/2026/8a43ca7f92b1__quyet-dinh-v-v-ban-hanh-quy-dinh-dao-tao-trinh-do-thac-si-thang.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1YF5KPOcRaU0P-VfxuOuOSZFEYR7g5AcY",
+  "final_url": "https://drive.usercontent.google.com/download?id=1YF5KPOcRaU0P-VfxuOuOSZFEYR7g5AcY&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T10:51:56+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pypdf_low_text_length",
+  "error": ""
+}

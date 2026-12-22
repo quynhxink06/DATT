@@ -1,0 +1,29 @@
+{
+  "doc_id": "85b5c562de9b",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1e8sCtdxuXawxGeKfVWpi0IylsaKzrJSl",
+  "target_url": "https://drive.google.com/file/d/1e8sCtdxuXawxGeKfVWpi0IylsaKzrJSl/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-ve-dinh-muc-thu-khoa-hoc-tieng-trung-so-cap-1-cua-truong-dai-hoc-thang-long",
+  "source_title": "QUYẾT ĐỊNH về định mức thu khóa học Tiếng Trung sơ cấp 1 của Trường Đại học Thăng Long",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-ve-dinh-muc-thu-khoa-hoc-tieng-trung-so-cap-1-cua-truong-dai-hoc-thang-long",
+      "source_title": "QUYẾT ĐỊNH về định mức thu khóa học Tiếng Trung sơ cấp 1 của Trường Đại học Thăng Long"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "quy-che-quy-dinh",
+  "year": "2026",
+  "discovered_at": "2026-12-09T00:29:00+07:00",
+  "docx_path": "docs/quy-che-quy-dinh/2026/85b5c562de9b__quyet-dinh-ve-dinh-muc-thu-khoa-hoc-tieng-trung-so-cap-1-cua-tru.docx",
+  "meta_path": "docs/quy-che-quy-dinh/2026/85b5c562de9b__quyet-dinh-ve-dinh-muc-thu-khoa-hoc-tieng-trung-so-cap-1-cua-tru.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1e8sCtdxuXawxGeKfVWpi0IylsaKzrJSl",
+  "final_url": "https://drive.usercontent.google.com/download?id=1e8sCtdxuXawxGeKfVWpi0IylsaKzrJSl&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-09T22:40:14+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pdf2docx_low_text_length",
+  "error": ""
+}

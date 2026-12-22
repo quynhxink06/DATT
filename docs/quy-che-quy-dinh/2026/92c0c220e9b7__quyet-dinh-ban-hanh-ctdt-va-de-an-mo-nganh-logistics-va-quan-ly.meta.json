@@ -1,0 +1,29 @@
+{
+  "doc_id": "92c0c220e9b7",
+  "drive_kind": "drive_file",
+  "drive_file_id": "17aanIdIxrPTiSMlOOl2BqzVDPrCnD5Cm",
+  "target_url": "https://drive.google.com/file/d/17aanIdIxrPTiSMlOOl2BqzVDPrCnD5Cm/preview",
+  "target_title": "Legacy embedded document",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-ban-hanh-ctdt-va-de-an-mo-nganh-logistics-va-quan-ly-chuoi-cung-ung-trinh-do-thac-si",
+  "source_title": "Quyết định ban hành CTĐT và Đề án mở ngành Logistics và Quản lý chuỗi cung ứng trình độ Thạc sĩ - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-ban-hanh-ctdt-va-de-an-mo-nganh-logistics-va-quan-ly-chuoi-cung-ung-trinh-do-thac-si",
+      "source_title": "Quyết định ban hành CTĐT và Đề án mở ngành Logistics và Quản lý chuỗi cung ứng trình độ Thạc sĩ - Thang Long University"
+    }
+  ],
+  "link_type": "document",
+  "topic": "quy chế",
+  "topic_slug": "quy-che-quy-dinh",
+  "year": "2026",
+  "discovered_at": "2026-12-09T21:17:33+07:00",
+  "docx_path": "docs/quy-che-quy-dinh/2026/92c0c220e9b7__quyet-dinh-ban-hanh-ctdt-va-de-an-mo-nganh-logistics-va-quan-ly.docx",
+  "meta_path": "docs/quy-che-quy-dinh/2026/92c0c220e9b7__quyet-dinh-ban-hanh-ctdt-va-de-an-mo-nganh-logistics-va-quan-ly.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=17aanIdIxrPTiSMlOOl2BqzVDPrCnD5Cm",
+  "final_url": "https://drive.usercontent.google.com/download?id=17aanIdIxrPTiSMlOOl2BqzVDPrCnD5Cm&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T08:17:40+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pypdf_low_text_length",
+  "error": ""
+}

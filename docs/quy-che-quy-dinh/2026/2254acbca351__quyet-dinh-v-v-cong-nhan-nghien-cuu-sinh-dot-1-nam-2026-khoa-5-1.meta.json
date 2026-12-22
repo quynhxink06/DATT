@@ -1,0 +1,29 @@
+{
+  "doc_id": "2254acbca351",
+  "drive_kind": "drive_file",
+  "drive_file_id": "192MQs4YWZBDm276hJFxKgnO95Z-EktoR",
+  "target_url": "https://drive.google.com/file/d/192MQs4YWZBDm276hJFxKgnO95Z-EktoR/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-v-v-cong-nhan-nghien-cuu-sinh-dot-1-nam-2026-khoa-5-1",
+  "source_title": "QUYẾT ĐỊNH V/v công nhận nghiên cứu sinh đợt 1 năm 2026 (khoá 5.1) - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-v-v-cong-nhan-nghien-cuu-sinh-dot-1-nam-2026-khoa-5-1",
+      "source_title": "QUYẾT ĐỊNH V/v công nhận nghiên cứu sinh đợt 1 năm 2026 (khoá 5.1) - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "quy chế",
+  "topic_slug": "quy-che-quy-dinh",
+  "year": "2026",
+  "discovered_at": "2026-12-09T00:03:00+07:00",
+  "docx_path": "docs/quy-che-quy-dinh/2026/2254acbca351__quyet-dinh-v-v-cong-nhan-nghien-cuu-sinh-dot-1-nam-2026-khoa-5-1.docx",
+  "meta_path": "docs/quy-che-quy-dinh/2026/2254acbca351__quyet-dinh-v-v-cong-nhan-nghien-cuu-sinh-dot-1-nam-2026-khoa-5-1.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=192MQs4YWZBDm276hJFxKgnO95Z-EktoR",
+  "final_url": "https://drive.usercontent.google.com/download?id=192MQs4YWZBDm276hJFxKgnO95Z-EktoR&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-09T21:54:19+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pdf2docx_garbage_ocr_layer(vi_ratio=0.0000,garbage=269/2557)",
+  "error": ""
+}

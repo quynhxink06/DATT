@@ -1,0 +1,29 @@
+{
+  "doc_id": "09375e306a0a",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1pTAbGowd2MOJFla_uiBOvUo8F89xEFvD",
+  "target_url": "https://drive.google.com/file/d/1pTAbGowd2MOJFla_uiBOvUo8F89xEFvD/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-v-v-cho-phep-truong-dai-hoc-thang-long-dao-tao-nganh-quan-tri-kinh-doanh-trinh-do-tien-si",
+  "source_title": "QUYẾT ĐỊNH V/v cho phép Trường Đại học Thăng Long đào tạo ngành Quản trị kinh doanh trình độ tiến sĩ - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-v-v-cho-phep-truong-dai-hoc-thang-long-dao-tao-nganh-quan-tri-kinh-doanh-trinh-do-tien-si",
+      "source_title": "QUYẾT ĐỊNH V/v cho phép Trường Đại học Thăng Long đào tạo ngành Quản trị kinh doanh trình độ tiến sĩ - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "quy chế",
+  "topic_slug": "quy-che-quy-dinh",
+  "year": "2026",
+  "discovered_at": "2026-12-09T21:11:41+07:00",
+  "docx_path": "docs/quy-che-quy-dinh/2026/09375e306a0a__quyet-dinh-v-v-cho-phep-truong-dai-hoc-thang-long-dao-tao-nganh.docx",
+  "meta_path": "docs/quy-che-quy-dinh/2026/09375e306a0a__quyet-dinh-v-v-cho-phep-truong-dai-hoc-thang-long-dao-tao-nganh.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1pTAbGowd2MOJFla_uiBOvUo8F89xEFvD",
+  "final_url": "https://drive.usercontent.google.com/download?id=1pTAbGowd2MOJFla_uiBOvUo8F89xEFvD&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T08:09:04+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pdf2docx_low_text_length",
+  "error": ""
+}

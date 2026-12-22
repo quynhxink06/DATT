@@ -1,0 +1,29 @@
+{
+  "doc_id": "b05369e11db5",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1ST4w9aw9WzzAESK1n6mUrMpaYwhGDBQU",
+  "target_url": "https://drive.google.com/file/d/1ST4w9aw9WzzAESK1n6mUrMpaYwhGDBQU/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-ve-viec-cho-phep-truong-dai-hoc-thang-long-dao-tao-nganh-thanh-nhac-va-ngon-ngu-han-quoc-trinh-do-dai-hoc-he-chinh-quy",
+  "source_title": "Quyết định Về việc cho phép Trường Đại học Thăng Long đào tạo ngành Thanh nhạc và Ngôn ngữ Hàn Quốc trình độ đại học hệ chính quy - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-ve-viec-cho-phep-truong-dai-hoc-thang-long-dao-tao-nganh-thanh-nhac-va-ngon-ngu-han-quoc-trinh-do-dai-hoc-he-chinh-quy",
+      "source_title": "Quyết định Về việc cho phép Trường Đại học Thăng Long đào tạo ngành Thanh nhạc và Ngôn ngữ Hàn Quốc trình độ đại học hệ chính quy - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "quy chế",
+  "topic_slug": "quy-che-quy-dinh",
+  "year": "2026",
+  "discovered_at": "2026-12-10T00:21:08+07:00",
+  "docx_path": "docs/quy-che-quy-dinh/2026/b05369e11db5__quyet-dinh-ve-viec-cho-phep-truong-dai-hoc-thang-long-dao-tao-ng.docx",
+  "meta_path": "docs/quy-che-quy-dinh/2026/b05369e11db5__quyet-dinh-ve-viec-cho-phep-truong-dai-hoc-thang-long-dao-tao-ng.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1ST4w9aw9WzzAESK1n6mUrMpaYwhGDBQU",
+  "final_url": "https://drive.usercontent.google.com/download?id=1ST4w9aw9WzzAESK1n6mUrMpaYwhGDBQU&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T10:51:05+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pdf2docx_low_text_length",
+  "error": ""
+}

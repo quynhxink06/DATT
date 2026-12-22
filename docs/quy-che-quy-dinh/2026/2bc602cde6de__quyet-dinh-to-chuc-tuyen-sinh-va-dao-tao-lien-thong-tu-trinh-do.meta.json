@@ -1,0 +1,29 @@
+{
+  "doc_id": "2bc602cde6de",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1RegY3HyvlkGK3o6xGk_AnHjp6eFPfB2e",
+  "target_url": "https://drive.google.com/file/d/1RegY3HyvlkGK3o6xGk_AnHjp6eFPfB2e/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-to-chuc-tuyen-sinh-va-dao-tao-lien-thong-tu-trinh-do-cao-dang-len-trinh-do-dai-hoc-nganh-thanh-nhac-he-chinh-quy-va-he-vua-hoc-vua-lam",
+  "source_title": "Quyết định Tổ chức tuyển sinh và đào tạo liên thông từ trình độ cao đẳng lên trình độ đại học ngành Thanh nhạc hệ chính quy và hệ vừa học vừa làm - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-to-chuc-tuyen-sinh-va-dao-tao-lien-thong-tu-trinh-do-cao-dang-len-trinh-do-dai-hoc-nganh-thanh-nhac-he-chinh-quy-va-he-vua-hoc-vua-lam",
+      "source_title": "Quyết định Tổ chức tuyển sinh và đào tạo liên thông từ trình độ cao đẳng lên trình độ đại học ngành Thanh nhạc hệ chính quy và hệ vừa học vừa làm - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "quy chế",
+  "topic_slug": "quy-che-quy-dinh",
+  "year": "2026",
+  "discovered_at": "2026-12-09T23:40:05+07:00",
+  "docx_path": "docs/quy-che-quy-dinh/2026/2bc602cde6de__quyet-dinh-to-chuc-tuyen-sinh-va-dao-tao-lien-thong-tu-trinh-do.docx",
+  "meta_path": "docs/quy-che-quy-dinh/2026/2bc602cde6de__quyet-dinh-to-chuc-tuyen-sinh-va-dao-tao-lien-thong-tu-trinh-do.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1RegY3HyvlkGK3o6xGk_AnHjp6eFPfB2e",
+  "final_url": "https://drive.usercontent.google.com/download?id=1RegY3HyvlkGK3o6xGk_AnHjp6eFPfB2e&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T09:44:37+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pdf2docx_low_text_length",
+  "error": ""
+}

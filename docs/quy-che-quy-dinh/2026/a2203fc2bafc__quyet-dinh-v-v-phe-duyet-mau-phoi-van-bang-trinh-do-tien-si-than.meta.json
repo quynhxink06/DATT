@@ -1,0 +1,29 @@
+{
+  "doc_id": "a2203fc2bafc",
+  "drive_kind": "gdoc",
+  "drive_file_id": "1q_0Epo32CPG4r7sWviMoEPsoP7dUWRho",
+  "target_url": "https://docs.google.com/document/d/1q_0Epo32CPG4r7sWviMoEPsoP7dUWRho/edit?usp=sharing&ouid=112771084637634554364&rtpof=true&sd=true",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-v-v-phe-duyet-mau-phoi-van-bang-trinh-do-tien-si",
+  "source_title": "QUYẾT ĐỊNH V/v phê duyệt mẫu phôi văn bằng trình độ Tiến sĩ - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-v-v-phe-duyet-mau-phoi-van-bang-trinh-do-tien-si",
+      "source_title": "QUYẾT ĐỊNH V/v phê duyệt mẫu phôi văn bằng trình độ Tiến sĩ - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "quy chế",
+  "topic_slug": "quy-che-quy-dinh",
+  "year": "2026",
+  "discovered_at": "2026-12-09T23:15:11+07:00",
+  "docx_path": "docs/quy-che-quy-dinh/2026/a2203fc2bafc__quyet-dinh-v-v-phe-duyet-mau-phoi-van-bang-trinh-do-tien-si-than.docx",
+  "meta_path": "docs/quy-che-quy-dinh/2026/a2203fc2bafc__quyet-dinh-v-v-phe-duyet-mau-phoi-van-bang-trinh-do-tien-si-than.meta.json",
+  "download_url": "https://docs.google.com/document/d/1q_0Epo32CPG4r7sWviMoEPsoP7dUWRho/export?format=docx",
+  "final_url": "https://doc-0g-9o-docstext.googleusercontent.com/export/dr04igesal9pftlk9arelf1tq8/usrrlvuuq4tkmeovbfeg04l9as/1796867735000/112771084637634554364/*/1q_0Epo32CPG4r7sWviMoEPsoP7dUWRho?format=docx",
+  "detected_type": "docx",
+  "converted_at": "2026-12-10T08:55:35+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "direct_docx",
+  "error": "QA FAIL-1: 0 ký tự văn bản thực (Google Doc chỉ dán ảnh phôi bằng), chuyển sang needs_ocr"
+}

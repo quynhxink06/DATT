@@ -1,0 +1,29 @@
+{
+  "doc_id": "56757eb1b307",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1ckwZMIHYumxWR4L9k3oNSE2P4-f-8BmE",
+  "target_url": "https://drive.google.com/file/d/1ckwZMIHYumxWR4L9k3oNSE2P4-f-8BmE/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-ban-hanh-chuan-chuong-trinh-dao-tao-linh-vuc-phap-luat-trinh-do-dai-hoc",
+  "source_title": "QUYẾT ĐỊNH Ban hành Chuẩn chương trình đào tạo lĩnh vực Pháp luật trình độ đại học - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-ban-hanh-chuan-chuong-trinh-dao-tao-linh-vuc-phap-luat-trinh-do-dai-hoc",
+      "source_title": "QUYẾT ĐỊNH Ban hành Chuẩn chương trình đào tạo lĩnh vực Pháp luật trình độ đại học - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "quy chế",
+  "topic_slug": "quy-che-quy-dinh",
+  "year": "2026",
+  "discovered_at": "2026-12-09T00:03:00+07:00",
+  "docx_path": "docs/quy-che-quy-dinh/2026/56757eb1b307__quyet-dinh-ban-hanh-chuan-chuong-trinh-dao-tao-linh-vuc-phap-lua.docx",
+  "meta_path": "docs/quy-che-quy-dinh/2026/56757eb1b307__quyet-dinh-ban-hanh-chuan-chuong-trinh-dao-tao-linh-vuc-phap-lua.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1ckwZMIHYumxWR4L9k3oNSE2P4-f-8BmE",
+  "final_url": "https://drive.usercontent.google.com/download?id=1ckwZMIHYumxWR4L9k3oNSE2P4-f-8BmE&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-09T21:53:45+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pdf2docx_garbage_ocr_layer(vi_ratio=0.0004,garbage=98/5216)",
+  "error": ""
+}

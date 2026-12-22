@@ -1,0 +1,29 @@
+{
+  "doc_id": "ce41ebeca9d9",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1tVnSOl_CiK-JCM8cKNFk66vrBoMFrMbx",
+  "target_url": "https://drive.google.com/file/d/1tVnSOl_CiK-JCM8cKNFk66vrBoMFrMbx/preview",
+  "target_title": "Legacy embedded document",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-ctdt-va-de-an-mo-nganh-nghe-thuat-am-nhac-trinh-do-thac-si",
+  "source_title": "Quyết định CTĐT và đề án mở ngành Nghệ thuật âm nhạc trình độ Thạc sĩ - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-ctdt-va-de-an-mo-nganh-nghe-thuat-am-nhac-trinh-do-thac-si",
+      "source_title": "Quyết định CTĐT và đề án mở ngành Nghệ thuật âm nhạc trình độ Thạc sĩ - Thang Long University"
+    }
+  ],
+  "link_type": "document",
+  "topic": "quy chế",
+  "topic_slug": "quy-che-quy-dinh",
+  "year": "2026",
+  "discovered_at": "2026-12-09T21:17:33+07:00",
+  "docx_path": "docs/quy-che-quy-dinh/2026/ce41ebeca9d9__quyet-dinh-ctdt-va-de-an-mo-nganh-nghe-thuat-am-nhac-trinh-do-th.docx",
+  "meta_path": "docs/quy-che-quy-dinh/2026/ce41ebeca9d9__quyet-dinh-ctdt-va-de-an-mo-nganh-nghe-thuat-am-nhac-trinh-do-th.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1tVnSOl_CiK-JCM8cKNFk66vrBoMFrMbx",
+  "final_url": "https://drive.usercontent.google.com/download?id=1tVnSOl_CiK-JCM8cKNFk66vrBoMFrMbx&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T08:18:46+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pypdf_low_text_length",
+  "error": ""
+}

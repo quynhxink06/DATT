@@ -1,0 +1,29 @@
+{
+  "doc_id": "bea6deb3ff88",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1lq5GWdfeK8F0kjhSr4cszahEH6p0hNUM",
+  "target_url": "https://drive.google.com/file/d/1lq5GWdfeK8F0kjhSr4cszahEH6p0hNUM/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-v-v-phe-duyet-danh-sach-trung-tuyen-trinh-do-thac-si-nam-2026",
+  "source_title": "QUYẾT ĐỊNH V/v Phê duyệt danh sách trúng tuyển trình độ thạc sĩ năm 2026 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-v-v-phe-duyet-danh-sach-trung-tuyen-trinh-do-thac-si-nam-2026",
+      "source_title": "QUYẾT ĐỊNH V/v Phê duyệt danh sách trúng tuyển trình độ thạc sĩ năm 2026 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "quy chế",
+  "topic_slug": "quy-che-quy-dinh",
+  "year": "2026",
+  "discovered_at": "2026-12-09T00:04:00+07:00",
+  "docx_path": "docs/quy-che-quy-dinh/2026/bea6deb3ff88__quyet-dinh-v-v-phe-duyet-danh-sach-trung-tuyen-trinh-do-thac-si.docx",
+  "meta_path": "docs/quy-che-quy-dinh/2026/bea6deb3ff88__quyet-dinh-v-v-phe-duyet-danh-sach-trung-tuyen-trinh-do-thac-si.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1lq5GWdfeK8F0kjhSr4cszahEH6p0hNUM",
+  "final_url": "https://drive.usercontent.google.com/download?id=1lq5GWdfeK8F0kjhSr4cszahEH6p0hNUM&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-09T21:56:17+07:00",
+  "status": "ok",
+  "extraction_method": "pdf2docx",
+  "error": ""
+}

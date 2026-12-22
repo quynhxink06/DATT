@@ -1,0 +1,29 @@
+{
+  "doc_id": "5a4a51512f15",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1-YrDG1qHuPjC1kZ503eFrwMV8vsvHtH6",
+  "target_url": "https://drive.google.com/file/d/1-YrDG1qHuPjC1kZ503eFrwMV8vsvHtH6/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-v-v-canh-bao-hoc-tap-doi-voi-sinh-vien-he-chinh-quy-trinh-do-dai-hoc",
+  "source_title": "QUYẾT ĐỊNH V/v cảnh báo học tập đối với sinh viên hệ chính quy trình độ đại học - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-v-v-canh-bao-hoc-tap-doi-voi-sinh-vien-he-chinh-quy-trinh-do-dai-hoc",
+      "source_title": "QUYẾT ĐỊNH V/v cảnh báo học tập đối với sinh viên hệ chính quy trình độ đại học - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "quy chế",
+  "topic_slug": "quy-che-quy-dinh",
+  "year": "2026",
+  "discovered_at": "2026-12-09T00:07:00+07:00",
+  "docx_path": "docs/quy-che-quy-dinh/2026/5a4a51512f15__quyet-dinh-v-v-canh-bao-hoc-tap-doi-voi-sinh-vien-he-chinh-quy-t.docx",
+  "meta_path": "docs/quy-che-quy-dinh/2026/5a4a51512f15__quyet-dinh-v-v-canh-bao-hoc-tap-doi-voi-sinh-vien-he-chinh-quy-t.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1-YrDG1qHuPjC1kZ503eFrwMV8vsvHtH6",
+  "final_url": "https://drive.usercontent.google.com/download?id=1-YrDG1qHuPjC1kZ503eFrwMV8vsvHtH6&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-09T22:06:46+07:00",
+  "status": "ok",
+  "extraction_method": "pdf2docx",
+  "error": ""
+}

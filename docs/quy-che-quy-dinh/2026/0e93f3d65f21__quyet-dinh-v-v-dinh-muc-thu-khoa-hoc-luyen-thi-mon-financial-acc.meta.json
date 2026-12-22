@@ -1,0 +1,29 @@
+{
+  "doc_id": "0e93f3d65f21",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1tVWw6wqWzhe7iBvGtYr9lTRei0ik8HLa",
+  "target_url": "https://drive.google.com/file/d/1tVWw6wqWzhe7iBvGtYr9lTRei0ik8HLa/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-v-v-dinh-muc-thu-khoa-hoc-luyen-thi-mon-financial-accounting-acca",
+  "source_title": "QUYẾT ĐỊNH V/v định mức thu khoá học luyện thi môn Financial Accounting - ACCA - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-v-v-dinh-muc-thu-khoa-hoc-luyen-thi-mon-financial-accounting-acca",
+      "source_title": "QUYẾT ĐỊNH V/v định mức thu khoá học luyện thi môn Financial Accounting - ACCA - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "quy chế",
+  "topic_slug": "quy-che-quy-dinh",
+  "year": "2026",
+  "discovered_at": "2026-12-08T23:44:00+07:00",
+  "docx_path": "docs/quy-che-quy-dinh/2026/0e93f3d65f21__quyet-dinh-v-v-dinh-muc-thu-khoa-hoc-luyen-thi-mon-financial-acc.docx",
+  "meta_path": "docs/quy-che-quy-dinh/2026/0e93f3d65f21__quyet-dinh-v-v-dinh-muc-thu-khoa-hoc-luyen-thi-mon-financial-acc.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1tVWw6wqWzhe7iBvGtYr9lTRei0ik8HLa",
+  "final_url": "https://drive.usercontent.google.com/download?id=1tVWw6wqWzhe7iBvGtYr9lTRei0ik8HLa&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-09T21:42:31+07:00",
+  "status": "ok",
+  "extraction_method": "pdf2docx",
+  "error": ""
+}

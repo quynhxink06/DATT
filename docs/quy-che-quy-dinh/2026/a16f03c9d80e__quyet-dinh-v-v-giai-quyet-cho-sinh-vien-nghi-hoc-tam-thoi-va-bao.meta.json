@@ -1,0 +1,29 @@
+{
+  "doc_id": "a16f03c9d80e",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1R1uhSFx2vd_jGVXGEWJuu04kvA9Jpheb",
+  "target_url": "https://drive.google.com/file/d/1R1uhSFx2vd_jGVXGEWJuu04kvA9Jpheb/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-v-v-giai-quyet-cho-sinh-vien-nghi-hoc-tam-thoi-va-bao-luu-ket-qua-hoc-tap-1851",
+  "source_title": "QUYẾT ĐỊNH V/v giải quyết cho sinh viên nghỉ học tạm thời và bảo lưu kết quả học tập - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-v-v-giai-quyet-cho-sinh-vien-nghi-hoc-tam-thoi-va-bao-luu-ket-qua-hoc-tap-1851",
+      "source_title": "QUYẾT ĐỊNH V/v giải quyết cho sinh viên nghỉ học tạm thời và bảo lưu kết quả học tập - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "quy chế",
+  "topic_slug": "quy-che-quy-dinh",
+  "year": "2026",
+  "discovered_at": "2026-12-09T20:35:06+07:00",
+  "docx_path": "docs/quy-che-quy-dinh/2026/a16f03c9d80e__quyet-dinh-v-v-giai-quyet-cho-sinh-vien-nghi-hoc-tam-thoi-va-bao.docx",
+  "meta_path": "docs/quy-che-quy-dinh/2026/a16f03c9d80e__quyet-dinh-v-v-giai-quyet-cho-sinh-vien-nghi-hoc-tam-thoi-va-bao.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1R1uhSFx2vd_jGVXGEWJuu04kvA9Jpheb",
+  "final_url": "https://drive.usercontent.google.com/download?id=1R1uhSFx2vd_jGVXGEWJuu04kvA9Jpheb&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T06:44:04+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pdf2docx_low_text_length",
+  "error": ""
+}

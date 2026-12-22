@@ -1,0 +1,29 @@
+{
+  "doc_id": "30c3afdb6807",
+  "drive_kind": "drive_file",
+  "drive_file_id": "15JkexD9uLF9OnZaTbevTd0pVtTKXQfNA",
+  "target_url": "https://drive.google.com/file/d/15JkexD9uLF9OnZaTbevTd0pVtTKXQfNA/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-ho-tro-sinh-vien-co-hoan-canh-kho-khan-sinh-vien-co-gia-dinh-bi-anh-huong-cua-con-bao-so-3-yagi",
+  "source_title": "QUYẾT ĐỊNH Hỗ trợ sinh viên có hoàn cảnh khó khăn; sinh viên có gia đình bị ảnh hưởng của cơn bão số 3 YAGI - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-ho-tro-sinh-vien-co-hoan-canh-kho-khan-sinh-vien-co-gia-dinh-bi-anh-huong-cua-con-bao-so-3-yagi",
+      "source_title": "QUYẾT ĐỊNH Hỗ trợ sinh viên có hoàn cảnh khó khăn; sinh viên có gia đình bị ảnh hưởng của cơn bão số 3 YAGI - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "quy chế",
+  "topic_slug": "quy-che-quy-dinh",
+  "year": "2026",
+  "discovered_at": "2026-12-09T21:07:26+07:00",
+  "docx_path": "docs/quy-che-quy-dinh/2026/30c3afdb6807__quyet-dinh-ho-tro-sinh-vien-co-hoan-canh-kho-khan-sinh-vien-co-g.docx",
+  "meta_path": "docs/quy-che-quy-dinh/2026/30c3afdb6807__quyet-dinh-ho-tro-sinh-vien-co-hoan-canh-kho-khan-sinh-vien-co-g.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=15JkexD9uLF9OnZaTbevTd0pVtTKXQfNA",
+  "final_url": "https://drive.usercontent.google.com/download?id=15JkexD9uLF9OnZaTbevTd0pVtTKXQfNA&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T07:09:15+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pdf2docx_low_text_length",
+  "error": ""
+}

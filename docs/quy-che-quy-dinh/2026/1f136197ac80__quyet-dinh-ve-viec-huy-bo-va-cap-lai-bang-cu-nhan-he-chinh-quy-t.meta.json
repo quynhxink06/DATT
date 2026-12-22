@@ -1,0 +1,29 @@
+{
+  "doc_id": "1f136197ac80",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1fYm_ZnEiAQdhcs6QNQb7sKNZRUVTOmGq",
+  "target_url": "https://drive.google.com/file/d/1fYm_ZnEiAQdhcs6QNQb7sKNZRUVTOmGq/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-ve-viec-huy-bo-va-cap-lai-bang-cu-nhan-he-chinh-quy",
+  "source_title": "QUYẾT ĐỊNH Về việc huỷ bỏ và cấp lại bằng cử nhân hệ chính quy - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-ve-viec-huy-bo-va-cap-lai-bang-cu-nhan-he-chinh-quy",
+      "source_title": "QUYẾT ĐỊNH Về việc huỷ bỏ và cấp lại bằng cử nhân hệ chính quy - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "quy chế",
+  "topic_slug": "quy-che-quy-dinh",
+  "year": "2026",
+  "discovered_at": "2026-12-09T20:31:05+07:00",
+  "docx_path": "docs/quy-che-quy-dinh/2026/1f136197ac80__quyet-dinh-ve-viec-huy-bo-va-cap-lai-bang-cu-nhan-he-chinh-quy-t.docx",
+  "meta_path": "docs/quy-che-quy-dinh/2026/1f136197ac80__quyet-dinh-ve-viec-huy-bo-va-cap-lai-bang-cu-nhan-he-chinh-quy-t.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1fYm_ZnEiAQdhcs6QNQb7sKNZRUVTOmGq",
+  "final_url": "https://drive.usercontent.google.com/download?id=1fYm_ZnEiAQdhcs6QNQb7sKNZRUVTOmGq&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T06:40:23+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pdf2docx_low_text_length",
+  "error": ""
+}

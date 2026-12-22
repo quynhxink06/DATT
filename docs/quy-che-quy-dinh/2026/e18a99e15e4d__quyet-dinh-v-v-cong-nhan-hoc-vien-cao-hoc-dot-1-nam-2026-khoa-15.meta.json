@@ -1,0 +1,29 @@
+{
+  "doc_id": "e18a99e15e4d",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1SpU2wWlgh2LeN0LQ9JnKnbT-zVbFtbWX",
+  "target_url": "https://drive.google.com/file/d/1SpU2wWlgh2LeN0LQ9JnKnbT-zVbFtbWX/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-v-v-cong-nhan-hoc-vien-cao-hoc-dot-1-nam-2026-khoa-15-1",
+  "source_title": "QUYẾT ĐỊNH V/v Công nhận học viên cao học đợt 1 năm 2026 (Khoá 15.1) - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-v-v-cong-nhan-hoc-vien-cao-hoc-dot-1-nam-2026-khoa-15-1",
+      "source_title": "QUYẾT ĐỊNH V/v Công nhận học viên cao học đợt 1 năm 2026 (Khoá 15.1) - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "quy chế",
+  "topic_slug": "quy-che-quy-dinh",
+  "year": "2026",
+  "discovered_at": "2026-12-09T00:03:00+07:00",
+  "docx_path": "docs/quy-che-quy-dinh/2026/e18a99e15e4d__quyet-dinh-v-v-cong-nhan-hoc-vien-cao-hoc-dot-1-nam-2026-khoa-15.docx",
+  "meta_path": "docs/quy-che-quy-dinh/2026/e18a99e15e4d__quyet-dinh-v-v-cong-nhan-hoc-vien-cao-hoc-dot-1-nam-2026-khoa-15.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1SpU2wWlgh2LeN0LQ9JnKnbT-zVbFtbWX",
+  "final_url": "https://drive.usercontent.google.com/download?id=1SpU2wWlgh2LeN0LQ9JnKnbT-zVbFtbWX&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-09T21:54:58+07:00",
+  "status": "ok",
+  "extraction_method": "pdf2docx",
+  "error": ""
+}

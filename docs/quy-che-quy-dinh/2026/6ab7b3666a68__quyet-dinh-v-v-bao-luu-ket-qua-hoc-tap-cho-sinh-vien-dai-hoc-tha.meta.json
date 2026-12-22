@@ -1,0 +1,29 @@
+{
+  "doc_id": "6ab7b3666a68",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1dyKEmFO6M_42vPh79p2uqneKCCrblB-E",
+  "target_url": "https://drive.google.com/file/d/1dyKEmFO6M_42vPh79p2uqneKCCrblB-E/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-v-v-bao-luu-ket-qua-hoc-tap-cho-sinh-vien-dai-hoc-1757",
+  "source_title": "QUYẾT ĐỊNH V/v Bảo lưu kết quả học tập cho sinh viên đại học - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-v-v-bao-luu-ket-qua-hoc-tap-cho-sinh-vien-dai-hoc-1757",
+      "source_title": "QUYẾT ĐỊNH V/v Bảo lưu kết quả học tập cho sinh viên đại học - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "quy chế",
+  "topic_slug": "quy-che-quy-dinh",
+  "year": "2026",
+  "discovered_at": "2026-12-09T20:54:45+07:00",
+  "docx_path": "docs/quy-che-quy-dinh/2026/6ab7b3666a68__quyet-dinh-v-v-bao-luu-ket-qua-hoc-tap-cho-sinh-vien-dai-hoc-tha.docx",
+  "meta_path": "docs/quy-che-quy-dinh/2026/6ab7b3666a68__quyet-dinh-v-v-bao-luu-ket-qua-hoc-tap-cho-sinh-vien-dai-hoc-tha.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1dyKEmFO6M_42vPh79p2uqneKCCrblB-E",
+  "final_url": "https://drive.usercontent.google.com/download?id=1dyKEmFO6M_42vPh79p2uqneKCCrblB-E&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T07:00:14+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pdf2docx_low_text_length",
+  "error": ""
+}

@@ -1,0 +1,29 @@
+{
+  "doc_id": "3aa25a2750cf",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1j_hesrh97yqnMyQVEQct9-jnifpgzRvB",
+  "target_url": "https://drive.google.com/file/d/1j_hesrh97yqnMyQVEQct9-jnifpgzRvB/preview",
+  "target_title": "Legacy embedded document",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-ban-hanh-ban-mo-ta-chuong-trinh-dao-tao-trinh-do-thac-si-nganh-y-te-cong-cong",
+  "source_title": "QUYẾT ĐỊNH Ban hành Bản mô tả chương trình đào tạo trình độ Thạc sĩ ngành Y tế công cộng - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-ban-hanh-ban-mo-ta-chuong-trinh-dao-tao-trinh-do-thac-si-nganh-y-te-cong-cong",
+      "source_title": "QUYẾT ĐỊNH Ban hành Bản mô tả chương trình đào tạo trình độ Thạc sĩ ngành Y tế công cộng - Thang Long University"
+    }
+  ],
+  "link_type": "document",
+  "topic": "quy chế",
+  "topic_slug": "quy-che-quy-dinh",
+  "year": "2026",
+  "discovered_at": "2026-12-09T22:48:19+07:00",
+  "docx_path": "docs/quy-che-quy-dinh/2026/3aa25a2750cf__quyet-dinh-ban-hanh-ban-mo-ta-chuong-trinh-dao-tao-trinh-do-thac.docx",
+  "meta_path": "docs/quy-che-quy-dinh/2026/3aa25a2750cf__quyet-dinh-ban-hanh-ban-mo-ta-chuong-trinh-dao-tao-trinh-do-thac.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1j_hesrh97yqnMyQVEQct9-jnifpgzRvB",
+  "final_url": "https://drive.usercontent.google.com/download?id=1j_hesrh97yqnMyQVEQct9-jnifpgzRvB&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T09:30:55+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pypdf_garbage_ocr_layer(vi_ratio=0.0002,garbage=412/15080)",
+  "error": ""
+}

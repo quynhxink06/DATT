@@ -1,0 +1,29 @@
+{
+  "doc_id": "33c9a7490d59",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1qB0LckzVpCw4fnDc-tTD3NGfmzPkaNgF",
+  "target_url": "https://drive.google.com/file/d/1qB0LckzVpCw4fnDc-tTD3NGfmzPkaNgF/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-ve-dinh-muc-thu-khoa-hoc-thiet-ke-co-ban-bang-canva-mo-rong-cua-truong-dai-hoc-thang-long",
+  "source_title": "QUYẾT ĐỊNH Về định mức thu khoá học Thiết kế cơ bản bằng Canva mở rộng của Trường Đại học Thăng Long",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-ve-dinh-muc-thu-khoa-hoc-thiet-ke-co-ban-bang-canva-mo-rong-cua-truong-dai-hoc-thang-long",
+      "source_title": "QUYẾT ĐỊNH Về định mức thu khoá học Thiết kế cơ bản bằng Canva mở rộng của Trường Đại học Thăng Long"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "quy-che-quy-dinh",
+  "year": "2026",
+  "discovered_at": "2026-12-09T00:31:00+07:00",
+  "docx_path": "docs/quy-che-quy-dinh/2026/33c9a7490d59__quyet-dinh-ve-dinh-muc-thu-khoa-hoc-thiet-ke-co-ban-bang-canva-m.docx",
+  "meta_path": "docs/quy-che-quy-dinh/2026/33c9a7490d59__quyet-dinh-ve-dinh-muc-thu-khoa-hoc-thiet-ke-co-ban-bang-canva-m.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1qB0LckzVpCw4fnDc-tTD3NGfmzPkaNgF",
+  "final_url": "https://drive.usercontent.google.com/download?id=1qB0LckzVpCw4fnDc-tTD3NGfmzPkaNgF&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-09T22:45:57+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pdf2docx_low_text_length",
+  "error": ""
+}

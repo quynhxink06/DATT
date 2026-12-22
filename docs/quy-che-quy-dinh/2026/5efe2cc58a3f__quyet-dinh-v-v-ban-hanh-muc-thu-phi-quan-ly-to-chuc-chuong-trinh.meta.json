@@ -1,0 +1,29 @@
+{
+  "doc_id": "5efe2cc58a3f",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1UWehAa3UqKrq1pNKzagksjQZBEayJANE",
+  "target_url": "https://drive.google.com/file/d/1UWehAa3UqKrq1pNKzagksjQZBEayJANE/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-vv-ban-hanh-muc-thu-phi-quan-ly-to-chuc-chuong-trinh-du-hoc-thuc-tap-quoc-te-cho-sinh-vien",
+  "source_title": "QUYẾT ĐỊNH V/v Ban hành mức thu phí quản lý tổ chức chương trình du học, thực tập quốc tế cho sinh viên - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-vv-ban-hanh-muc-thu-phi-quan-ly-to-chuc-chuong-trinh-du-hoc-thuc-tap-quoc-te-cho-sinh-vien",
+      "source_title": "QUYẾT ĐỊNH V/v Ban hành mức thu phí quản lý tổ chức chương trình du học, thực tập quốc tế cho sinh viên - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "quy chế",
+  "topic_slug": "quy-che-quy-dinh",
+  "year": "2026",
+  "discovered_at": "2026-12-09T20:42:28+07:00",
+  "docx_path": "docs/quy-che-quy-dinh/2026/5efe2cc58a3f__quyet-dinh-v-v-ban-hanh-muc-thu-phi-quan-ly-to-chuc-chuong-trinh.docx",
+  "meta_path": "docs/quy-che-quy-dinh/2026/5efe2cc58a3f__quyet-dinh-v-v-ban-hanh-muc-thu-phi-quan-ly-to-chuc-chuong-trinh.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1UWehAa3UqKrq1pNKzagksjQZBEayJANE",
+  "final_url": "https://drive.usercontent.google.com/download?id=1UWehAa3UqKrq1pNKzagksjQZBEayJANE&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T06:52:58+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pdf2docx_low_text_length",
+  "error": ""
+}

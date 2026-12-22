@@ -1,0 +1,29 @@
+{
+  "doc_id": "fa9b59d844ae",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1pyW_oDNpZqfCqxjV20pM-ZT25ZrIkd3j",
+  "target_url": "https://drive.google.com/file/d/1pyW_oDNpZqfCqxjV20pM-ZT25ZrIkd3j/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-diem-trung-tuyen-vao-cac-nganh-dao-tao-trinh-do-thac-si-nam-2026",
+  "source_title": "QUYẾT ĐỊNH Điểm trúng tuyển vào các ngành đào tạo trình độ thạc sĩ năm 2026 - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-diem-trung-tuyen-vao-cac-nganh-dao-tao-trinh-do-thac-si-nam-2026",
+      "source_title": "QUYẾT ĐỊNH Điểm trúng tuyển vào các ngành đào tạo trình độ thạc sĩ năm 2026 - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "quy chế",
+  "topic_slug": "quy-che-quy-dinh",
+  "year": "2026",
+  "discovered_at": "2026-12-09T00:04:00+07:00",
+  "docx_path": "docs/quy-che-quy-dinh/2026/fa9b59d844ae__quyet-dinh-diem-trung-tuyen-vao-cac-nganh-dao-tao-trinh-do-thac.docx",
+  "meta_path": "docs/quy-che-quy-dinh/2026/fa9b59d844ae__quyet-dinh-diem-trung-tuyen-vao-cac-nganh-dao-tao-trinh-do-thac.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1pyW_oDNpZqfCqxjV20pM-ZT25ZrIkd3j",
+  "final_url": "https://drive.usercontent.google.com/download?id=1pyW_oDNpZqfCqxjV20pM-ZT25ZrIkd3j&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-09T21:56:46+07:00",
+  "status": "ok",
+  "extraction_method": "pdf2docx",
+  "error": ""
+}

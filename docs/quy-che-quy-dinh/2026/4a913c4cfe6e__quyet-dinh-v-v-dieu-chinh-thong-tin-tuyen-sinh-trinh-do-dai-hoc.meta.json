@@ -1,0 +1,29 @@
+{
+  "doc_id": "4a913c4cfe6e",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1372ZewHe1ds66-8izE7G8oBu0k5GO2Uk",
+  "target_url": "https://drive.google.com/file/d/1372ZewHe1ds66-8izE7G8oBu0k5GO2Uk/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-v-v-dieu-chinh-thong-tin-tuyen-sinh-trinh-do-dai-hoc-chinh-quy-nam-2026-cua-truong-dai-hoc-thang-long",
+  "source_title": "QUYẾT ĐỊNH V/v Điều chỉnh Thông tin tuyển sinh trình độ đại học chính quy năm 2026 của Trường Đại học Thăng Long - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-v-v-dieu-chinh-thong-tin-tuyen-sinh-trinh-do-dai-hoc-chinh-quy-nam-2026-cua-truong-dai-hoc-thang-long",
+      "source_title": "QUYẾT ĐỊNH V/v Điều chỉnh Thông tin tuyển sinh trình độ đại học chính quy năm 2026 của Trường Đại học Thăng Long - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "quy chế",
+  "topic_slug": "quy-che-quy-dinh",
+  "year": "2026",
+  "discovered_at": "2026-12-09T00:05:00+07:00",
+  "docx_path": "docs/quy-che-quy-dinh/2026/4a913c4cfe6e__quyet-dinh-v-v-dieu-chinh-thong-tin-tuyen-sinh-trinh-do-dai-hoc.docx",
+  "meta_path": "docs/quy-che-quy-dinh/2026/4a913c4cfe6e__quyet-dinh-v-v-dieu-chinh-thong-tin-tuyen-sinh-trinh-do-dai-hoc.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1372ZewHe1ds66-8izE7G8oBu0k5GO2Uk",
+  "final_url": "https://drive.usercontent.google.com/download?id=1372ZewHe1ds66-8izE7G8oBu0k5GO2Uk&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-09T22:04:29+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pdf2docx_low_text_length",
+  "error": ""
+}

@@ -1,0 +1,29 @@
+{
+  "doc_id": "509c30e80176",
+  "drive_kind": "drive_file",
+  "drive_file_id": "1iL8-NxvJsz0Z6rFD7OxQgbWjPAGrjFKz",
+  "target_url": "https://drive.google.com/file/d/1iL8-NxvJsz0Z6rFD7OxQgbWjPAGrjFKz/preview",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-vv-phe-duyet-de-an-lien-ket-dao-tao-thac-sy-dieu-hanh-quan-tri-kinh-doanh-emba",
+  "source_title": "Quyết định vv phê duyệt đề án liên kết đào tạo thạc sỹ Điều hành Quản trị kinh doanh (EMBA) - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/quyet-dinh-vv-phe-duyet-de-an-lien-ket-dao-tao-thac-sy-dieu-hanh-quan-tri-kinh-doanh-emba",
+      "source_title": "Quyết định vv phê duyệt đề án liên kết đào tạo thạc sỹ Điều hành Quản trị kinh doanh (EMBA) - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "quy chế",
+  "topic_slug": "quy-che-quy-dinh",
+  "year": "2026",
+  "discovered_at": "2026-12-09T20:33:42+07:00",
+  "docx_path": "docs/quy-che-quy-dinh/2026/509c30e80176__quyet-dinh-vv-phe-duyet-de-an-lien-ket-dao-tao-thac-sy-dieu-hanh.docx",
+  "meta_path": "docs/quy-che-quy-dinh/2026/509c30e80176__quyet-dinh-vv-phe-duyet-de-an-lien-ket-dao-tao-thac-sy-dieu-hanh.meta.json",
+  "download_url": "https://drive.google.com/uc?export=download&id=1iL8-NxvJsz0Z6rFD7OxQgbWjPAGrjFKz",
+  "final_url": "https://drive.usercontent.google.com/download?id=1iL8-NxvJsz0Z6rFD7OxQgbWjPAGrjFKz&export=download",
+  "detected_type": "pdf",
+  "converted_at": "2026-12-10T06:43:30+07:00",
+  "status": "needs_ocr",
+  "extraction_method": "pdf2docx_low_text_length",
+  "error": ""
+}

@@ -1,0 +1,29 @@
+{
+  "doc_id": "f146b32c0840",
+  "drive_kind": "gsheet",
+  "drive_file_id": "1FqFg8LpC78HKdYAf18p1ux0_j__xE2pP",
+  "target_url": "https://docs.google.com/spreadsheets/d/1FqFg8LpC78HKdYAf18p1ux0_j__xE2pP/edit?usp=drive_link&ouid=112771084637634554364&rtpof=true&sd=true",
+  "target_title": "",
+  "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/danh-sach-giao-vien-huong-dan-bao-cao-thuc-tap-ki-2-nhom-1-khoa-kinh-te-quan-ly",
+  "source_title": "DANH SÁCH GIÁO VIÊN HƯỚNG DẪN BÁO CÁO THỰC TẬP KÌ 2 NHÓM 1 KHOA KINH TẾ QUẢN LÝ - Thang Long University",
+  "source_pages": [
+    {
+      "source_page_url": "https://thanglong.edu.vn/vi/thong-bao/danh-sach-giao-vien-huong-dan-bao-cao-thuc-tap-ki-2-nhom-1-khoa-kinh-te-quan-ly",
+      "source_title": "DANH SÁCH GIÁO VIÊN HƯỚNG DẪN BÁO CÁO THỰC TẬP KÌ 2 NHÓM 1 KHOA KINH TẾ QUẢN LÝ - Thang Long University"
+    }
+  ],
+  "link_type": "embed",
+  "topic": "học vụ",
+  "topic_slug": "quy-che-quy-dinh",
+  "year": "2026",
+  "discovered_at": "2026-12-09T21:58:44+07:00",
+  "docx_path": "docs/quy-che-quy-dinh/2026/f146b32c0840__danh-sach-giao-vien-huong-dan-bao-cao-thuc-tap-ki-2-nhom-1-khoa.docx",
+  "meta_path": "docs/quy-che-quy-dinh/2026/f146b32c0840__danh-sach-giao-vien-huong-dan-bao-cao-thuc-tap-ki-2-nhom-1-khoa.meta.json",
+  "download_url": "https://docs.google.com/spreadsheets/d/1FqFg8LpC78HKdYAf18p1ux0_j__xE2pP/export?format=xlsx",
+  "final_url": "https://doc-10-9c-sheets.googleusercontent.com/export/3ropqptqom1b57lc45egbob1oo/67l9ne5cepsd877jopue3hdnck/1796867605000/112771084637634554364/*/1FqFg8LpC78HKdYAf18p1ux0_j__xE2pP?format=xlsx",
+  "detected_type": "xlsx",
+  "converted_at": "2026-12-10T08:53:27+07:00",
+  "status": "ok",
+  "extraction_method": "openpyxl_compact_text",
+  "error": ""
+}
