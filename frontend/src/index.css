@@ -1,0 +1,151 @@
+@import "./styles/tokens.css";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  *,
+  *::before,
+  *::after {
+    border-color: var(--border-default);
+  }
+
+  body {
+    margin: 0;
+    min-height: 100dvh;
+    background-color: var(--bg-app);
+    color: var(--text-primary);
+    font-family: var(--font-sans);
+  }
+
+  button:focus-visible,
+  a:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible {
+    outline: none;
+    box-shadow: var(--focus-ring);
+  }
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border-strong);
+  border-radius: 9999px;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Rich enhancements for .tlu-prose */
+.tlu-prose > *:first-child {
+  margin-top: 0;
+}
+.tlu-prose > *:last-child {
+  margin-bottom: 0;
+}
+.tlu-prose ul {
+  list-style-type: disc;
+  padding-left: 1.35rem;
+}
+.tlu-prose ol {
+  list-style-type: decimal;
+  padding-left: 1.35rem;
+}
+.tlu-prose li {
+  margin-bottom: 0.35rem;
+}
+.tlu-prose strong {
+  font-weight: 600;
+  color: var(--text-primary);
+}
+.tlu-prose a {
+  color: var(--text-link);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  font-weight: 500;
+}
+.tlu-prose a:hover {
+  color: var(--text-link-hover);
+}
+.tlu-prose blockquote {
+  border-left: 3px solid var(--brand-primary);
+  background: var(--bg-surface-subtle);
+  padding: 0.625rem 0.875rem;
+  margin: 0.75rem 0;
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+  color: var(--text-secondary);
+}
+.tlu-prose pre {
+  background: var(--bg-code);
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-md);
+  padding: 0.75rem 1rem;
+  overflow-x: auto;
+  margin: 0.75rem 0;
+}
+.tlu-prose pre code {
+  background: transparent;
+  padding: 0;
+}
+.tlu-prose hr {
+  border: 0;
+  border-top: 1px solid var(--border-default);
+  margin: 1rem 0;
+}
+
+/* Citation highlight flash when clicking inline [1], [2]... */
+@keyframes citationFlash {
+  0% {
+    border-color: var(--citation-border-hover);
+    box-shadow: 0 0 0 4px rgba(59, 102, 212, 0.28);
+  }
+  70% {
+    border-color: var(--citation-border-hover);
+    box-shadow: 0 0 0 3px rgba(59, 102, 212, 0.18);
+  }
+  100% {
+    border-color: var(--citation-border);
+    box-shadow: none;
+  }
+}
+
+.citation-highlight-flash {
+  animation: citationFlash 1.6s ease-out forwards;
+}
+
+/* Shimmer skeleton effect */
+@keyframes tluShimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+.tlu-skeleton {
+  background: linear-gradient(
+    90deg,
+    var(--bg-surface-subtle) 25%,
+    var(--bg-surface-hover) 50%,
+    var(--bg-surface-subtle) 75%
+  );
+  background-size: 200% 100%;
+  animation: tluShimmer 1.5s infinite linear;
+}

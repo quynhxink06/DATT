@@ -1,0 +1,38 @@
+# Git & IDE
+.git
+.gitignore
+.DS_Store
+
+# Local environment, secrets & Python virtualenvs
+**/.env
+**/.env.*
+**/secrets
+**/gcp-sa.json
+**/tttn-2005-18caf66a0e17.json
+**/*.pem
+**/*.key
+**/*.p12
+**/*.pfx
+.venv
+venv
+__pycache__
+*.py[cod]
+*.egg-info
+
+# Pipeline state & heavy DOCX corpus (mounted read-only via volume during ingest)
+.state
+docs
+metadata
+
+# Local RAG outputs & on-disk Qdrant DB (persisted in Docker volumes)
+rag
+rag/qdrant_db
+
+# Frontend & Design assets (served separately, not needed inside Python rag-api image)
+frontend
+design
+
+# Private Windows deployment archives and working state
+deploy/windows/.state
+tlu-rag-windows-*.tar.gz
+tlu-rag-images-*.tar.gz

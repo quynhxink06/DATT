@@ -1,0 +1,9 @@
+# Thư viện mở rộng cho Auth, SQLite/MySQL/Postgres ORM, Google Cloud Vertex AI & HTTP test
+sqlalchemy>=2.0.30
+bcrypt>=4.1.2
+PyJWT>=2.8.0
+google-genai>=1.2.0
+httpx>=0.27.0
+psycopg2-binary>=2.9.9
+pymysql>=1.1.0
+cryptography>=42.0.0

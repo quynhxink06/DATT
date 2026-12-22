@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.DS_Store
+
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+secrets/*
+!secrets/.gitkeep
+gcp-sa.json
+tttn-2005-18caf66a0e17.json
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Pipeline runtime state & raw cache (keep only converted DOCX + metadata in git)
+.state/
+
+# Local RAG generated chunks, reports, app SQLite DB & vector DB
+rag/
+
+# Frontend build & dependencies
+node_modules/
+frontend/dist/
+frontend/.vite/
+*.local
+
+# Private Windows deployment archives
+tlu-rag-windows-*.tar.gz
+tlu-rag-images-*.tar.gz
+
+# Local thesis draft exports & Word lock files
+~$*.docx
+chuong_3_da_sua*.docx
+chuong_3_images/
+

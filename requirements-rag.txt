@@ -1,0 +1,10 @@
+# Thư viện chạy Embedding, Truy vấn & API RAG 100% LOCAL (không dùng API ngoài)
+torch>=2.2.0
+qdrant-client>=1.11.0
+sentence-transformers>=3.0.0
+# Cài thêm FlagEmbedding để bật Hybrid Dense + Sparse với BAAI/bge-m3
+FlagEmbedding>=1.2.11
+# FastAPI service cho truy vấn RAG qua Docker Compose
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.0
+pydantic>=2.7.0

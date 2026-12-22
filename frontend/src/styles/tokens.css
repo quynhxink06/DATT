@@ -1,0 +1,372 @@
+/**
+ * THANG LONG UNIVERSITY — ACADEMIC ADVISOR RAG & ADMIN PORTAL
+ * Design Tokens (Light & Dark Mode)
+ * File: design/tokens.css
+ *
+ * Hướng dẫn tích hợp Frontend (React + Vite + Tailwind CSS):
+ * 1. Import trực tiếp trong `src/index.css` hoặc `src/main.tsx`:
+ *      @import "../../design/tokens.css";
+ * 2. Chuyển đổi giao diện Sáng / Tối bằng cách gắn class `.dark` hoặc
+ *    thuộc tính `data-theme="dark"` lên thẻ `<html>`.
+ * 3. Đã kiểm tra độ tương phản chữ tiếng Việt có dấu (WCAG 2.1 AA >= 4.5:1).
+ */
+
+/* Google Fonts khuyến nghị nhúng trong index.html:
+   <link rel="preconnect" href="https://fonts.googleapis.com">
+   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+   <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+*/
+
+:root,
+[data-theme="light"] {
+  color-scheme: light;
+
+  /* ==========================================================================
+     1. PRIMITIVE PALETTE — THANG LONG CRIMSON & ACADEMIC ZINC/SLATE
+     ========================================================================== */
+
+  /* Brand Burgundy / Crimson (Cảm hứng nhận diện Đại học Thăng Long — tiết chế, học thuật) */
+  --tlu-crimson-50:  #fff1f2;
+  --tlu-crimson-100: #ffe4e6;
+  --tlu-crimson-200: #fecdd3;
+  --tlu-crimson-300: #fda4af;
+  --tlu-crimson-400: #fb7185;
+  --tlu-crimson-500: #e11d48;
+  --tlu-crimson-600: #be123c;
+  --tlu-crimson-700: #9f1239; /* Primary Brand Light */
+  --tlu-crimson-800: #881337; /* Primary Hover Light */
+  --tlu-crimson-900: #6b102c;
+  --tlu-crimson-950: #4c0519;
+
+  /* Academic Navy / Slate Accent (Dùng cho trích dẫn tài liệu & liên kết học vụ) */
+  --tlu-navy-50:  #f0f5ff;
+  --tlu-navy-100: #e0ebff;
+  --tlu-navy-200: #c7d9fe;
+  --tlu-navy-500: #3b66d4;
+  --tlu-navy-600: #284fb5;
+  --tlu-navy-700: #1e3a8a;
+  --tlu-navy-900: #172554;
+
+  /* Neutral Zinc-Slate (Tối ưu đọc văn bản quy chế dài, không lóa mắt) */
+  --tlu-neutral-0:   #ffffff;
+  --tlu-neutral-25:  #fcfcfd;
+  --tlu-neutral-50:  #f8fafc;
+  --tlu-neutral-100: #f1f5f9;
+  --tlu-neutral-150: #eaeff5;
+  --tlu-neutral-200: #e2e8f0;
+  --tlu-neutral-300: #cbd5e1;
+  --tlu-neutral-400: #94a3b8;
+  --tlu-neutral-500: #64748b;
+  --tlu-neutral-600: #475569;
+  --tlu-neutral-700: #334155;
+  --tlu-neutral-800: #1e293b;
+  --tlu-neutral-900: #0f172a;
+  --tlu-neutral-950: #090d16;
+
+  /* ==========================================================================
+     2. SEMANTIC SURFACE & BACKGROUND TOKENS
+     ========================================================================== */
+  --bg-app:              var(--tlu-neutral-50);   /* Nền tổng thể trang & khung chat */
+  --bg-surface:          var(--tlu-neutral-0);    /* Thẻ, bảng, khung nhập chat, bong bóng AI */
+  --bg-surface-raised:   var(--tlu-neutral-0);    /* Modal, Drawer, Dropdown, Popover */
+  --bg-surface-subtle:   var(--tlu-neutral-100);  /* Sidebar lịch sử, Header bảng, Chip mặc định */
+  --bg-surface-hover:    var(--tlu-neutral-150);  /* Hover dòng hội thoại / dòng bảng */
+  --bg-surface-active:   var(--tlu-crimson-50);   /* Hội thoại đang chọn / Tab active */
+  --bg-code:             #f4f6f9;                 /* Nền code / mã học phần / công thức */
+  --bg-overlay:          rgba(15, 23, 42, 0.48);  /* Backdrop cho Modal & Mobile Drawer */
+
+  /* Chat Message Bubbles */
+  --bg-bubble-user:      var(--tlu-crimson-700);  /* Bong bóng câu hỏi sinh viên */
+  --text-bubble-user:    #ffffff;
+  --bg-bubble-ai:        var(--tlu-neutral-0);    /* Khối trả lời RAG Markdown */
+  --border-bubble-ai:    var(--tlu-neutral-200);
+
+  /* ==========================================================================
+     3. SEMANTIC TEXT & ICON TOKENS
+     ========================================================================== */
+  --text-primary:        var(--tlu-neutral-900);  /* Tiêu đề, nội dung chính (15.8:1) */
+  --text-secondary:      var(--tlu-neutral-600);  /* Phụ đề, metadata, đoạn trích dẫn (7.1:1) */
+  --text-tertiary:       var(--tlu-neutral-500);  /* Placeholder, timestamp, nhãn phụ (4.7:1) */
+  --text-disabled:       var(--tlu-neutral-400);
+  --text-inverse:        #ffffff;
+  --text-brand:          var(--tlu-crimson-700);
+  --text-link:           var(--tlu-navy-600);
+  --text-link-hover:     var(--tlu-navy-700);
+
+  /* ==========================================================================
+     4. BRAND & INTERACTIVE ACTION TOKENS
+     ========================================================================== */
+  --brand-primary:        var(--tlu-crimson-700); /* #9F1239 */
+  --brand-primary-hover:  var(--tlu-crimson-800); /* #881337 */
+  --brand-primary-active: var(--tlu-crimson-900); /* #6B102C */
+  --brand-primary-soft:   var(--tlu-crimson-50);
+  --brand-primary-border: var(--tlu-crimson-200);
+  --brand-on-primary:     #ffffff;
+
+  /* ==========================================================================
+     5. BORDER & FOCUS RING TOKENS
+     ========================================================================== */
+  --border-subtle:       var(--tlu-neutral-150);
+  --border-default:      var(--tlu-neutral-200);
+  --border-strong:       var(--tlu-neutral-300);
+  --border-brand:        var(--tlu-crimson-600);
+  --focus-ring-color:    rgba(159, 18, 57, 0.24);
+  --focus-ring:          0 0 0 3px var(--focus-ring-color);
+
+  /* ==========================================================================
+     6. STATUS, MOCK BANNER & ACADEMIC BADGE TOKENS
+     ========================================================================== */
+  /* Success: Tài khoản hoạt động / Qdrant Ready / Vertex AI Connected */
+  --status-success-bg:     #ecfdf5;
+  --status-success-border: #a7f3d0;
+  --status-success-text:   #065f46;
+  --status-success-dot:    #10b981;
+
+  /* Warning: Chế độ chạy thử (Mock Vertex AI chưa gắn key) / Văn bản cũ trước 2023 */
+  --status-warning-bg:     #fffbeb;
+  --status-warning-border: #fde68a;
+  --status-warning-text:   #92400e;
+  --status-warning-dot:    #f59e0b;
+
+  /* Danger: Lỗi hệ thống / Tài khoản bị khóa / Xóa hội thoại & người dùng */
+  --status-danger-bg:      #fef2f2;
+  --status-danger-border:  #fecaca;
+  --status-danger-text:    #991b1b;
+  --status-danger-solid:   #dc2626;
+  --status-danger-hover:   #b91c1c;
+
+  /* Info & Citation Relevance: Thẻ trích dẫn nguồn & Bộ lọc Năm học / Khóa */
+  --status-info-bg:        var(--tlu-navy-50);
+  --status-info-border:    var(--tlu-navy-200);
+  --status-info-text:      var(--tlu-navy-700);
+
+  /* Citation Card Tokens */
+  --citation-bg:           #fcfdff;
+  --citation-bg-hover:     #f5f8ff;
+  --citation-border:       var(--tlu-neutral-200);
+  --citation-border-hover: var(--tlu-navy-500);
+  --citation-index-bg:     var(--tlu-crimson-700);
+  --citation-index-text:   #ffffff;
+
+  /* ==========================================================================
+     7. TYPOGRAPHY SCALE (TỐI ƯU TIẾNG VIỆT & VĂN BẢN QUY CHẾ)
+     ========================================================================== */
+  --font-sans: "Be Vietnam Pro", "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  --text-xs:   0.75rem;    /* 12px — Badge, timestamp, score */
+  --text-sm:   0.875rem;   /* 14px — Bảng Admin, Sidebar, Citation snippet, Filter chip */
+  --text-base: 0.9375rem;  /* 15px — Nội dung chat RAG chuẩn (dễ đọc đoạn dài) */
+  --text-md:   1rem;       /* 16px — Input form (chống auto-zoom trên iOS Safari) */
+  --text-lg:   1.125rem;   /* 18px — Tiêu đề thẻ / Drawer / Modal */
+  --text-xl:   1.25rem;    /* 20px — Tiêu đề trang Admin / H2 Markdown */
+  --text-2xl:  1.5rem;     /* 24px — KPI Số liệu & Lời chào Empty State */
+  --text-3xl:  1.875rem;   /* 30px — Tiêu đề Auth Hero */
+
+  --leading-tight:   1.3;
+  --leading-snug:    1.45;
+  --leading-normal:  1.6;
+  --leading-relaxed: 1.72; /* Dành riêng cho câu trả lời quy chế tiếng Việt nhiều dấu */
+
+  /* ==========================================================================
+     8. SPACING, RADIUS, ELEVATION & LAYOUT DIMENSIONS
+     ========================================================================== */
+  --space-1:  0.25rem;  /* 4px */
+  --space-2:  0.5rem;   /* 8px */
+  --space-3:  0.75rem;  /* 12px */
+  --space-4:  1rem;     /* 16px */
+  --space-5:  1.25rem;  /* 20px */
+  --space-6:  1.5rem;   /* 24px */
+  --space-8:  2rem;     /* 32px */
+  --space-10: 2.5rem;   /* 40px */
+  --space-12: 3rem;     /* 48px */
+
+  --radius-xs:   4px;
+  --radius-sm:   6px;
+  --radius-md:   10px;
+  --radius-lg:   14px;
+  --radius-xl:   18px;
+  --radius-full: 9999px;
+
+  --shadow-xs: 0 1px 2px rgba(15, 23, 42, 0.04);
+  --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.07), 0 1px 2px rgba(15, 23, 42, 0.04);
+  --shadow-md: 0 6px 16px -4px rgba(15, 23, 42, 0.08), 0 2px 6px -2px rgba(15, 23, 42, 0.04);
+  --shadow-lg: 0 16px 32px -8px rgba(15, 23, 42, 0.14), 0 4px 12px -4px rgba(15, 23, 42, 0.06);
+
+  /* Fixed Layout Tokens */
+  --sidebar-chat-width:   280px;
+  --sidebar-admin-width:  248px;
+  --topbar-height:        56px;
+  --filterbar-min-height: 48px;
+  --chat-column-max:      820px;
+  --admin-container-max:  1280px;
+  --drawer-detail-width:  540px;
+
+  /* Z-Index Scale */
+  --z-sticky:   20;
+  --z-dropdown: 30;
+  --z-drawer:   40;
+  --z-modal:    50;
+  --z-toast:    60;
+
+  /* Motion */
+  --ease-standard: cubic-bezier(0.2, 0, 0, 1);
+  --duration-fast: 140ms;
+  --duration-base: 220ms;
+}
+
+/* ==========================================================================
+   DARK MODE OVERRIDES (.dark hoặc [data-theme="dark"])
+   ========================================================================== */
+.dark,
+[data-theme="dark"] {
+  color-scheme: dark;
+
+  --bg-app:              #0b0f17;
+  --bg-surface:          #111827;
+  --bg-surface-raised:   #182234;
+  --bg-surface-subtle:   #151d2c;
+  --bg-surface-hover:    #1e293b;
+  --bg-surface-active:   rgba(225, 29, 72, 0.16);
+  --bg-code:             #1a2333;
+  --bg-overlay:          rgba(2, 6, 23, 0.72);
+
+  /* Chat Message Bubbles (Dark) */
+  --bg-bubble-user:      #be123c;
+  --text-bubble-user:    #ffffff;
+  --bg-bubble-ai:        #111827;
+  --border-bubble-ai:    #243044;
+
+  /* Text & Icons (Dark — Chống chói, độ tương phản >= 4.6:1) */
+  --text-primary:        #f1f5f9;
+  --text-secondary:      #cbd5e1;
+  --text-tertiary:       #94a3b8;
+  --text-disabled:       #64748b;
+  --text-inverse:        #0f172a;
+  --text-brand:          #fb7185;
+  --text-link:           #7da2ff;
+  --text-link-hover:     #a5c0ff;
+
+  /* Brand & Interactive (Nâng độ sáng 1 bậc trên nền tối để dễ đọc) */
+  --brand-primary:        #e11d48;
+  --brand-primary-hover:  #f43f5e;
+  --brand-primary-active: #be123c;
+  --brand-primary-soft:   rgba(225, 29, 72, 0.15);
+  --brand-primary-border: rgba(251, 113, 133, 0.35);
+  --brand-on-primary:     #ffffff;
+
+  /* Borders & Focus */
+  --border-subtle:       #1b2537;
+  --border-default:      #243044;
+  --border-strong:       #334155;
+  --border-brand:        #fb7185;
+  --focus-ring-color:    rgba(244, 63, 94, 0.32);
+
+  /* Semantic Status (Dark) */
+  --status-success-bg:     rgba(16, 185, 129, 0.12);
+  --status-success-border: rgba(52, 211, 153, 0.3);
+  --status-success-text:   #6ee7b7;
+  --status-success-dot:    #34d399;
+
+  --status-warning-bg:     rgba(245, 158, 11, 0.13);
+  --status-warning-border: rgba(251, 191, 36, 0.32);
+  --status-warning-text:   #fcd34d;
+  --status-warning-dot:    #fbbf24;
+
+  --status-danger-bg:      rgba(239, 68, 68, 0.14);
+  --status-danger-border:  rgba(248, 113, 113, 0.32);
+  --status-danger-text:    #fca5a5;
+  --status-danger-solid:   #ef4444;
+  --status-danger-hover:   #dc2626;
+
+  --status-info-bg:        rgba(59, 102, 212, 0.16);
+  --status-info-border:    rgba(125, 162, 255, 0.3);
+  --status-info-text:      #93bbfd;
+
+  /* Citation Card (Dark) */
+  --citation-bg:           #141c2b;
+  --citation-bg-hover:     #1a2538;
+  --citation-border:       #263248;
+  --citation-border-hover: #5b85f5;
+  --citation-index-bg:     #e11d48;
+  --citation-index-text:   #ffffff;
+
+  /* Elevation Shadows (Dark) */
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.32);
+  --shadow-sm: 0 2px 6px rgba(0, 0, 0, 0.4);
+  --shadow-md: 0 8px 20px -4px rgba(0, 0, 0, 0.5);
+  --shadow-lg: 0 20px 38px -8px rgba(0, 0, 0, 0.65);
+}
+
+/* ==========================================================================
+   BASE UTILITY & MARKDOWN RAG TYPOGRAPHY HELPERS (READY TO USE)
+   ========================================================================== */
+html {
+  font-family: var(--font-sans);
+  background-color: var(--bg-app);
+  color: var(--text-primary);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.tlu-tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Định dạng sẵn cho nội dung Markdown quy chế học vụ trả về từ POST /api/chat */
+.tlu-prose {
+  font-size: var(--text-base);
+  line-height: var(--leading-relaxed);
+  color: var(--text-primary);
+}
+
+.tlu-prose h2,
+.tlu-prose h3,
+.tlu-prose h4 {
+  font-weight: 600;
+  line-height: var(--leading-snug);
+  letter-spacing: -0.01em;
+  margin-top: var(--space-4);
+  margin-bottom: var(--space-2);
+}
+
+.tlu-prose p,
+.tlu-prose ul,
+.tlu-prose ol {
+  margin-bottom: var(--space-3);
+}
+
+.tlu-prose table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--text-sm);
+  font-variant-numeric: tabular-nums;
+  margin: var(--space-3) 0;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+}
+
+.tlu-prose th {
+  background: var(--bg-surface-subtle);
+  color: var(--text-primary);
+  font-weight: 600;
+  text-align: left;
+  padding: 8px 12px;
+  border-bottom: 1px solid var(--border-default);
+}
+
+.tlu-prose td {
+  padding: 8px 12px;
+  border-bottom: 1px solid var(--border-subtle);
+  vertical-align: top;
+}
+
+.tlu-prose code {
+  font-family: var(--font-mono);
+  font-size: 0.85em;
+  background: var(--bg-code);
+  padding: 2px 6px;
+  border-radius: var(--radius-xs);
+}
